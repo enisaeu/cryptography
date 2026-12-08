@@ -1,0 +1,20 @@
+services:
+  pycryptodome:
+    build:
+      context: .
+      dockerfile: "Dockerfile_pycryptodome"
+    hostname: "sogis-pycryptodome"
+    image: sogis-pycryptodome
+    volumes:
+      - ./logs:/sogis/logs/:rw
+
+  botan:
+    build:
+      context: .
+      dockerfile: "Dockerfile_botan"
+    hostname: "sogis-botan"
+    image: sogis-botan
+    volumes:
+      - ./logs:/sogis/logs/:rw
+
+
