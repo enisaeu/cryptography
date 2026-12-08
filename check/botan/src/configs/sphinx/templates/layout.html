@@ -1,0 +1,25 @@
+{% extends "!layout.html" %}
+{% block header %}
+    <div class="header-wrapper">
+      <div class="header">
+        <h1>{{ shorttitle|e }}</h1>
+      </div>
+    </div>
+{% endblock %}
+
+{% block footer %} {{ super() }}  
+  <style>
+    /* Sidebar header */
+    .wy-side-nav-search, .wy-nav-top {
+      background-color: #B8AFAC;
+    }
+    /* Sidebar */
+    .wy-nav-side {
+      background-color: #746660;
+    }
+    /* Background */
+    .wy-nav-content-wrap {
+      background-color: #E4DEDC;
+    }
+  </style>
+{% endblock %}
