@@ -1,0 +1,8 @@
+LOG_FOLDER = /sogis/logs
+
+all:
+	./botan-test                            \
+	 --data-dir=./KATs_botan_sogis		\
+		--run-long-tests                    \
+		`cat sogis-test-names.txt`          \
+		| tee $(LOG_FOLDER)/logs.botan.txt
