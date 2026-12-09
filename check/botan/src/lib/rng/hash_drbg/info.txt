@@ -1,0 +1,19 @@
+<defines>
+HASH_DRBG -> 20140319
+</defines>
+
+<module_info>
+name -> "HASH DRBG"
+brief -> "As defined in NIST SP800-90A Rev 1"
+</module_info>
+
+<requires>
+hmac
+stateful_rng
+sha2_32
+sha2_64
+</requires>
+
+<header:public>
+hash_drbg.h
+</header:public>

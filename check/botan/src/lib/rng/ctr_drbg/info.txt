@@ -1,0 +1,17 @@
+<defines>
+CTR_DRBG -> 20230801
+</defines>
+
+<module_info>
+name -> "CTR DRBG"
+brief -> "As defined in NIST SP800-90A"
+</module_info>
+
+<requires>
+aes
+stateful_rng
+</requires>
+
+<header:public>
+ctr_drbg.h
+</header:public>
