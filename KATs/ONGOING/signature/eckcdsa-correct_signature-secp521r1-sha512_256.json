@@ -1,0 +1,262 @@
+{
+    "test 0001": {
+        "inputs": {
+            "public_key": {
+                "Q": {
+                    "xQ": "571fb64661e45b6ff89331921da80f4c34aff78ae80e463e19ec69d3d625182436db19e6e9a542fc0f15b0fcebb910c6eced41f69f7bb1b606824b4d4585ad857d",
+                    "yQ": "12c449c0b17150e69a11e55bc1b6d1bbc6356f24ea4e8c73e266ad1ada34298ff240d65305ec5fec0fa2abda5c447ae8035b435c200ce6e1477e333db15d43d601a"
+                },
+                "z": "00571fb64661e45b6ff89331921da80f4c34aff78ae80e463e19ec69d3d625182436db19e6e9a542fc0f15b0fcebb910c6eced41f69f7bb1b606824b4d4585ad857d012c449c0b17150e69a11e55bc1b6d1bbc6356f24ea4e8c73e266ad1ada34298ff240d65305ec5fec0fa2abda5c447ae8035b435c200ce6e1477e333db15"
+            },
+            "plaintext": "",
+            "signature": {
+                "r": "adf28155ae82bf3d0acf88f505cfe4435b88f9bcf8be0cd761a0be1666023715",
+                "s": "2631b6e8f495f58d804d1f7e9f1960c383efdc20cb09c2ea07f1742c0a470d5c6bbf1dd577cd4b08ddbdd1d0b82cd5489c184bc03c9588593c10a1ff69c8c9d6b1"
+            }
+        },
+        "outputs": {
+            "output": "valid"
+        },
+        "debug_information": {
+            "test_description": "Test representing a regular use case (empty message)",
+            "private_key": {
+                "d": "1cdc1dd610d52d66810bf6f4774499cc54967487c33ff01e4a364b990608be967b6d757af64891cf85f3359dc00dfab108b2caca5683e6c726a7b5f073a0d479cd5"
+            },
+            "k": "fd4bdf777b647aaefd6e0cf68490926671235293528e8735d2f19cc5b9da92ef8a204ebf3e6c29db1aae8c242ad3bb2a0d8af08114fd12752c8b5a67bb16eec24"
+        }
+    },
+    "test 0002": {
+        "inputs": {
+            "public_key": {
+                "Q": {
+                    "xQ": "1db171f0f73fa7e930deca327593e80e73ae09805b3d3671a4538485d98301bd27c12d4a5fc0cae4e00aba13043fec77789efe3b23df031fb7558dac3ecb46fbb47",
+                    "yQ": "3c355793669514faae04f1558d2cb74fea63c82e5627c7f2f7d6e63167b612fdee9745916861cf0cb2e6328cb5e052ba71b1e55ee66db0b3a8c94066b90f27a08c"
+                },
+                "z": "01db171f0f73fa7e930deca327593e80e73ae09805b3d3671a4538485d98301bd27c12d4a5fc0cae4e00aba13043fec77789efe3b23df031fb7558dac3ecb46fbb47003c355793669514faae04f1558d2cb74fea63c82e5627c7f2f7d6e63167b612fdee9745916861cf0cb2e6328cb5e052ba71b1e55ee66db0b3a8c94066b9"
+            },
+            "plaintext": "54657374206d657373616765",
+            "signature": {
+                "r": "7cfcf5d203b67dec3ca96ef81bba4e95c65eda679406f654abb5ca80ad5d52a0",
+                "s": "164423c28052ea79f993160d881f91dfb7de2113bbbe0c6f86fe8fc603ca495975486f05cd15c8de565d7bb9e8f1df00d092176423ae8eaa4cf9ca7fc0a354c51ee"
+            }
+        },
+        "outputs": {
+            "output": "valid"
+        },
+        "debug_information": {
+            "test_description": "Test representing a regular use case (12-byte ASCII message).",
+            "private_key": {
+                "d": "e3488dfba623ecd0615e78dcae0717df4b8253b19a26478bf75584b72d97d434a1f71c7498071175affc2c29450a58cbf8d1295abf6d1dca186186a8b169501a57"
+            },
+            "k": "130f48a243d54ac49a3b8cbdf5df5f94ed1e55abb82033448931a39308d5132daa7dd4ed55ad7294658b94b1ed34aa55e6afd1d126c07fe72f85335fd314d6885d"
+        }
+    },
+    "test 0003": {
+        "inputs": {
+            "public_key": {
+                "Q": {
+                    "xQ": "1000e696096fa4528b54e80d81e46026d52fe36a94050cda7a33e5e36a1d7c49657cd194636c409428f03041461eb8df627110162c0184fd473c68349cc91a7f5ec",
+                    "yQ": "4195c4fe84187f6a5dc6f486524ad9c0a89e970550e57e5982fa8e1a18394add07f28c89501e7b9986be5166c15a3a618e0a6b2b5860c8e293d5319a847637e54"
+                },
+                "z": "01000e696096fa4528b54e80d81e46026d52fe36a94050cda7a33e5e36a1d7c49657cd194636c409428f03041461eb8df627110162c0184fd473c68349cc91a7f5ec0004195c4fe84187f6a5dc6f486524ad9c0a89e970550e57e5982fa8e1a18394add07f28c89501e7b9986be5166c15a3a618e0a6b2b5860c8e293d5319a8"
+            },
+            "plaintext": "fe",
+            "signature": {
+                "r": "dfa7b0c28c37e114c8160cac5ad462b85bbc0dfba95215832534e5d89de97aa4",
+                "s": "185fc015444f6c2e80536e83c32f180727bddf8323362c9165201c091aa8556d6f292566283b14fd6ea25bfac5b4ffc3fcb4b35c8b729597cb2df6fd961197d8a19"
+            }
+        },
+        "outputs": {
+            "output": "valid"
+        },
+        "debug_information": {
+            "test_description": "Test representing a regular use case (1-byte message).",
+            "private_key": {
+                "d": "192b752084cd6535d7a7c7bd99bf4bd072bc6089f363d665e3de79c82adbe83d7a52fe6db1f872235d113ca034afd7b6997992a7feff4e2b8369aeb2a1fe9c8d2b5"
+            },
+            "k": "613b467e1d729d3341c0195809d9f6a1d40c5bb31b49d377c978bca43cc7effe2f9be035fecef7934a17aa3d90e85ce981d95bc374c8728c82236fce00673c2aba"
+        }
+    },
+    "test 0004": {
+        "inputs": {
+            "public_key": {
+                "Q": {
+                    "xQ": "12a3d97c614797e4b1918b187e806c7fa008b6aeac88377f9113727affc5ded25e670ad10d3e63fb8aca7dc4d7576b7038cd1180a478897a06f6367b51a0494b77b",
+                    "yQ": "908b292649a0ae0699f8a000d2aa1cc63329f21f9c58e040a4ad81ca79f084cfa5b48fe4072e9e255ceeba85896091d5ff526e75fa31f68d31ea10ccaf7d506046"
+                },
+                "z": "012a3d97c614797e4b1918b187e806c7fa008b6aeac88377f9113727affc5ded25e670ad10d3e63fb8aca7dc4d7576b7038cd1180a478897a06f6367b51a0494b77b00908b292649a0ae0699f8a000d2aa1cc63329f21f9c58e040a4ad81ca79f084cfa5b48fe4072e9e255ceeba85896091d5ff526e75fa31f68d31ea10ccaf"
+            },
+            "plaintext": "3cba",
+            "signature": {
+                "r": "3ba09a1737337b86eefac294ac668d9a855d6c993f948ae767700728e79e5e8e",
+                "s": "1ee74ca1e88d1c4919777a6e61e438099387bc6a9d2f5ee4e9e07ff758cb96db1b4527769199da87ac1da9a9b263e7bf32ca06a54e4052866519182ed299a7ab982"
+            }
+        },
+        "outputs": {
+            "output": "valid"
+        },
+        "debug_information": {
+            "test_description": "Test representing a regular use case (2-byte message).",
+            "private_key": {
+                "d": "d9cf2913b8538a1f2ede6d3fb409001608a35b39ffd39848cfca3c58e32f4366d0e1f1525ffdcda1b598fce3e0fcf6289a9241d15a0f3b4ab0e301c0a7bd835e75"
+            },
+            "k": "1490f201cbe9ee84d702b082ed93020bf5cb60dec5cc1a483518e2c2c9270976aa3522123fe9a7e69b0b055816590e8c15fcb6495cbbd8649a7bf0417c41e88928f"
+        }
+    },
+    "test 0005": {
+        "inputs": {
+            "public_key": {
+                "Q": {
+                    "xQ": "d223cdc75f70d645366570da951dd1a7c57521fc995ce4814f772322325928297faaf9f4958ce709712d1106fac510b168c6be94cbd2b38142bff0ba9a163ab2c2",
+                    "yQ": "105880afe358cd94fd96ab48ef406cf4677d14aabf443d4555d535f07707e6aebda50b91ad1e949a32f8d321c7aeafb471d1065a9b535c27717a23d870fbebe1588"
+                },
+                "z": "00d223cdc75f70d645366570da951dd1a7c57521fc995ce4814f772322325928297faaf9f4958ce709712d1106fac510b168c6be94cbd2b38142bff0ba9a163ab2c20105880afe358cd94fd96ab48ef406cf4677d14aabf443d4555d535f07707e6aebda50b91ad1e949a32f8d321c7aeafb471d1065a9b535c27717a23d870f"
+            },
+            "plaintext": "74521c504142f988",
+            "signature": {
+                "r": "e2fea71e749c37526bd17d703194f68572101a619375590535796ab5d8a1df31",
+                "s": "1b4bcb594c19fe858cb2e5c52c69e502677b3ab003e3132a47317303973354f18b57c324db1cfafe2b7e611e91e406b80f6eefc2bc09501955f90444720908a56bd"
+            }
+        },
+        "outputs": {
+            "output": "valid"
+        },
+        "debug_information": {
+            "test_description": "Test representing a regular use case (8-byte message).",
+            "private_key": {
+                "d": "13fbac853e72f4a12eba8b35a05d1669478d449527724cb953f0dd747a850b110e607fa583ecc941218db8a8c49555f16a3a76161cf4d1e88d09cb7c77f8654adc0"
+            },
+            "k": "a9684656ecd0fe14a72684eb5a05fce7a78d5178a6bc6bef5b784ac4b8f8484da706a4abcd4048885caa42183eb3fd138d3f2404cb8cc66f8547e5c6bd6e53b98f"
+        }
+    },
+    "test 0006": {
+        "inputs": {
+            "public_key": {
+                "Q": {
+                    "xQ": "13e4caddbb71430149c4f5a9efa7faa4e952b599ace38153fb83baa220dbe15842552f18913f31c8d04e753f67e706288f2eae129b31a21d80272482a047cef8604",
+                    "yQ": "1f8d0d52358df71dcb8de1200aff3f71939801acf402bc58c02abc373c4c99c2c576efac14287c5c3c9f1a3326703651471b612f1b12b976be79b356792eba10d2d"
+                },
+                "z": "013e4caddbb71430149c4f5a9efa7faa4e952b599ace38153fb83baa220dbe15842552f18913f31c8d04e753f67e706288f2eae129b31a21d80272482a047cef860401f8d0d52358df71dcb8de1200aff3f71939801acf402bc58c02abc373c4c99c2c576efac14287c5c3c9f1a3326703651471b612f1b12b976be79b356792"
+            },
+            "plaintext": "b78d0710cf81c237790a5a8fe0c39a4f",
+            "signature": {
+                "r": "606ccc425ee7876c800ea9baf39445f70753315e05c754697a6eecc81dee2054",
+                "s": "12fcae68f515fa6829aa0e1c0fe6d32f13380f3e86bba36f265a6df0ea5cc5857e31b55763e7662c6aa848fd7dc3a41bff000bd2c3b75631c3b57d04edea933eea5"
+            }
+        },
+        "outputs": {
+            "output": "valid"
+        },
+        "debug_information": {
+            "test_description": "Test representing a regular use case (16-byte message).",
+            "private_key": {
+                "d": "59d6f0380b50a240f1fc9252da5ff7d85b6b4f24ea5369ab1b1bfb5f51bda4749d7b0afa8fb0b737125803587b3b017e15b856c81ede607359050e8f787c5fdadb"
+            },
+            "k": "c5c37dbe119d4e07e60429d6a3395165e06ccac1545c32b13e22c31460ce98fe84b631ae10118639c224424af832f0a68746598cc5dc5fc2ef2246f26acf00c677"
+        }
+    },
+    "test 0007": {
+        "inputs": {
+            "public_key": {
+                "Q": {
+                    "xQ": "bd8b1edd2e0b741d8f456d4b82e8a5d6f4d8d1849cc07e75da79343db78499f75f4051523094854e799e344fc83e48334a746b2444726f896e1db1f02e160a46a5",
+                    "yQ": "1c2f5307f19de9f177153b5e923610ab7cd42a285c428c0046a65d9e7a4834b0bc997628e956c5b47a2456cb5d3e850819280ddbed76e526d261c656a0f2c6c867"
+                },
+                "z": "00bd8b1edd2e0b741d8f456d4b82e8a5d6f4d8d1849cc07e75da79343db78499f75f4051523094854e799e344fc83e48334a746b2444726f896e1db1f02e160a46a5001c2f5307f19de9f177153b5e923610ab7cd42a285c428c0046a65d9e7a4834b0bc997628e956c5b47a2456cb5d3e850819280ddbed76e526d261c656a0"
+            },
+            "plaintext": "9623c4d7a7980b08650d054c3d127204eb89289ea310a034d32e364eadd5dfce",
+            "signature": {
+                "r": "5dc1c52921d5b22470221534147ad77d87567a95d014920f3d73eb43e6d58b09",
+                "s": "e525c74aee672371bf02881540593949c6c7e043e8a761a90dd9cdf76cc14c4f286c2b1341d11b3a915b51c8e00ca20703f3a554eadf2e137f33818047012a561d"
+            }
+        },
+        "outputs": {
+            "output": "valid"
+        },
+        "debug_information": {
+            "test_description": "Test representing a regular use case (32-byte message).",
+            "private_key": {
+                "d": "1074df6d12a36867f1c9e9a44dd25c14eae29040fb3ae4df54494c68187e2989c448789eaea8d574e64b200250bac92a1435f262486188b1cae99b7edb22f1640cf"
+            },
+            "k": "ed958d9b3a026c9c364fd8aa31841091bb9bc5d3cd0c2ee51806c4d84235c9cd30705f853c9f1f79f36eb41c5206b5da402f4a2f81b0f2ab5bca264d282cdb2092"
+        }
+    },
+    "test 0008": {
+        "inputs": {
+            "public_key": {
+                "Q": {
+                    "xQ": "92259733513cf789bfea6afc0c71d885dae7e808d1d3ef3cae852e7a8efdea89082e33af74db648862e27748e8330ff09088f8db1c959b8b0c4f8161980673b4c5",
+                    "yQ": "160a876ec437775d665a7827eb48b5907c94a25c136541478266fcbfcaea37c3332a41d52d1d1d65cfa9778782394aa644cb656bb727bfd8fd87783a5c2c063367d"
+                },
+                "z": "0092259733513cf789bfea6afc0c71d885dae7e808d1d3ef3cae852e7a8efdea89082e33af74db648862e27748e8330ff09088f8db1c959b8b0c4f8161980673b4c50160a876ec437775d665a7827eb48b5907c94a25c136541478266fcbfcaea37c3332a41d52d1d1d65cfa9778782394aa644cb656bb727bfd8fd87783a5c2"
+            },
+            "plaintext": "e6d4ac7ba58ec5eb3aebf4959440ffa5a3897bec4c72926c8a9fc413962cbe",
+            "signature": {
+                "r": "58c873b8a64acd8c6f49808d6470d4294f339c56809b1f80e5728629ddf63172",
+                "s": "95724267a8a479984192a95171c5b569dd280f5920d8a53f42f9797101045c587e74238b693983915ed9669fd6c79603460cbefb78036d01258d4a52f8ff33b2a0"
+            }
+        },
+        "outputs": {
+            "output": "valid"
+        },
+        "debug_information": {
+            "test_description": "Test representing a regular use case (31-byte message).",
+            "private_key": {
+                "d": "1242120cb943bc82d814aa05165bb313cdc814772466c30031b06c536df9c1b597199d5905c22f73b6d514ac5eee2d35b63b3968f7f71f1672a2f9164081e001ed0"
+            },
+            "k": "1be3fead2ce3bd1524ce8b81bdfe91e2e69caa7c6d0553102bc04b8fa9f26ac8b0f3dd32d21636d86087252106c49ff0d5ebfb3be6636ea3e420d1b525fcb4411ed"
+        }
+    },
+    "test 0009": {
+        "inputs": {
+            "public_key": {
+                "Q": {
+                    "xQ": "1c271b80d15c19ecbb27a5e22b9ad588fa9bd01d3ac8d7977420c395082af72f18163b66c310aac203d88958806b95ec716f667eac6f0ea3e68966a08ba4575f1de",
+                    "yQ": "13e369d9fdc1bc7eb38e4c44f5680c04e3eef223ce585040f5f3dee59bc5e40dc22563fe325a35ba9012a2c2a0706c6046dc5153fb687da78ed800db60d4b98b84d"
+                },
+                "z": "01c271b80d15c19ecbb27a5e22b9ad588fa9bd01d3ac8d7977420c395082af72f18163b66c310aac203d88958806b95ec716f667eac6f0ea3e68966a08ba4575f1de013e369d9fdc1bc7eb38e4c44f5680c04e3eef223ce585040f5f3dee59bc5e40dc22563fe325a35ba9012a2c2a0706c6046dc5153fb687da78ed800db60d"
+            },
+            "plaintext": "df0a30ef46b8871f4feb42ba90fb934de1e6a9572e728e99d63430fb4be62c5e7d",
+            "signature": {
+                "r": "f4d76c202c34ab962adde0f4e1b163a1aa69158066920eed416e463685d7bbeb",
+                "s": "f6e15499b7308e5f3f70eee15bf5b06d0b195160a6c02d83094a36f1109545ade4e1483938f067740787c17ea8a7fea3e622b112bbe0d1a0b299b3421d43992735"
+            }
+        },
+        "outputs": {
+            "output": "valid"
+        },
+        "debug_information": {
+            "test_description": "Test representing a regular use case (33-byte message).",
+            "private_key": {
+                "d": "1801ebc57b5817d0535b86308bd4f4fc25bcf2e6b2d9245c0c7abec5bc0d6dd3e8bd2254ecd97c5e720a16b2a48093837c5f3cd02bcc2ba172314fd2efa92990e3a"
+            },
+            "k": "5d13853f79d3015b02e2e187a9976f2709efa60ed615eaa0f8afc750afa0d5752fbeedfa64f4329fce8a8772e55b3364c315248fb567099eaaf9d8bba018e31173"
+        }
+    },
+    "test 0010": {
+        "inputs": {
+            "public_key": {
+                "Q": {
+                    "xQ": "32b06080f6cc9dc00328852b9fd0df50ed882308b4b9e7eccd628957d72fbd2125ec69fccc3ccaf2c2c18836f03a9e4e72809fa321acbad81361c8112039996a63",
+                    "yQ": "905014358f490f89f526349d2a36665746091064c6d69061bb462f38d065af1065bd79b04b5d16dc7b72b0a183281a0e19c6bd84bc954b8ea5874b66f5c5ffe9f6"
+                },
+                "z": "0032b06080f6cc9dc00328852b9fd0df50ed882308b4b9e7eccd628957d72fbd2125ec69fccc3ccaf2c2c18836f03a9e4e72809fa321acbad81361c8112039996a6300905014358f490f89f526349d2a36665746091064c6d69061bb462f38d065af1065bd79b04b5d16dc7b72b0a183281a0e19c6bd84bc954b8ea5874b66f5"
+            },
+            "plaintext": "bddcc561b55eab3c1bbdb4d4776a3ece6be452e345996805c9cb8972c03c037245bb09cf110fbb3e10f041f40eef27672a9d7595d65d16c96f1b01a48bc6fe1e",
+            "signature": {
+                "r": "1a25412df16c734dd8f86bb26b972d43a64783e0ae260b979b43b016649c91e2",
+                "s": "1ab767b8e76019e3c2e712aea28253a807c7826430597fd8dfe9234c92fe94126aa12858519dc6ab7d35c3d30badbc826cfb32de04ddd64f66b1e5005f9833640fa"
+            }
+        },
+        "outputs": {
+            "output": "valid"
+        },
+        "debug_information": {
+            "test_description": "Test representing a regular use case (64-byte message).",
+            "private_key": {
+                "d": "1638d5a7a1c5c2dd3aee8ba70b9b8b4a68d96673dacd22d40fb42fb729fe6c2f7e459fa2908b749e6b19730e54cc637a553df0ada7ee1ad4024adee65f6b4117c20"
+            },
+            "k": "183f30bb5405504291ba986b045e88fe94294a209bdce4152c13bb0e1903416bdd4cdae652bfdff075be6545e5648efd5bdd3eca769723e90f52721d50e7afcab27"
+        }
+    }
+}

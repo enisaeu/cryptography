@@ -1,0 +1,210 @@
+{
+    "test 0001": {
+        "inputs": {
+            "public_key": {
+                "Q": {
+                    "xQ": "a08017c3038d25e8506eded87971c8602c0d661cd15a60ce3e72cb401a83187b880cead3f740d572ca5c200bb69a9867b33e50b114f70cadad82367e12967e4ab",
+                    "yQ": "d1048f15212140401e64c1ef9e99f9871ffd2e89b0e7a1a95781bf10e33722b1239a58d7ef2b20a21f134baf15c31707e92ffb53b8d47be7d1028e6e286213c170"
+                },
+                "z": "000a08017c3038d25e8506eded87971c8602c0d661cd15a60ce3e72cb401a83187b880cead3f740d572ca5c200bb69a9867b33e50b114f70cadad82367e12967"
+            },
+            "plaintext": "54657374206d657373616765",
+            "signature": {
+                "r": "21322091d66cc6c05ee4df8d14f0df750d4d11559da81535dca125be2153a4207ef7e22485ee2cf7ac0467e46cdd672006ed78d5a59bc1d24c76087fd2e8c7827f",
+                "s": "1b97b72b87aa8605b93dceb11e321be27a89f64ffb561c9a81fe5f4a2acd3263590b4bf096d8a95333ccc526c98ac15bc9f1f5b8b83b527c6576c4870c84c07bf2c"
+            }
+        },
+        "outputs": {
+            "output": "invalid"
+        },
+        "debug_information": {
+            "test_description": "The signature is invalid because (r, s) has been randomly drawn.",
+            "private_key": {
+                "d": "1de7be4723bcfcd80fa2383e51ffa090b5293049362e4febb6e0e0370c32b9001504e796eaf8192ad23a6c54adeff32583b21ec42829b4cb6e38bd8ac045fc29b8a"
+            },
+            "k": "11fd9dee821babc3d84df3846c513d686a9abb89af5a9814de479e64ecaf0cce0864698b558b158fd4bc6d703ed05352b836facb736cc9f2021b85f59a3109e3d7b"
+        }
+    },
+    "test 0002": {
+        "inputs": {
+            "public_key": {
+                "Q": {
+                    "xQ": "a08017c3038d25e8506eded87971c8602c0d661cd15a60ce3e72cb401a83187b880cead3f740d572ca5c200bb69a9867b33e50b114f70cadad82367e12967e4ab",
+                    "yQ": "d1048f15212140401e64c1ef9e99f9871ffd2e89b0e7a1a95781bf10e33722b1239a58d7ef2b20a21f134baf15c31707e92ffb53b8d47be7d1028e6e286213c170"
+                },
+                "z": "000a08017c3038d25e8506eded87971c8602c0d661cd15a60ce3e72cb401a83187b880cead3f740d572ca5c200bb69a9867b33e50b114f70cadad82367e12967"
+            },
+            "plaintext": "54657374206d657373616765",
+            "signature": {
+                "r": "ed1b593924f1ee4642be90357cb1e1ff002fc0852247383ec09bf41",
+                "s": "352a3fc9f9fd43d1e24589df2633afa02680321d680e7ef2e8afd6519d489f02183ba3b21630076d4cb312196ee961b93499bee01362f916234c982ae83c789a07b"
+            }
+        },
+        "outputs": {
+            "output": "invalid"
+        },
+        "debug_information": {
+            "test_description": "q has been added to s. The signature is invalid because s >= q.",
+            "private_key": {
+                "d": "1de7be4723bcfcd80fa2383e51ffa090b5293049362e4febb6e0e0370c32b9001504e796eaf8192ad23a6c54adeff32583b21ec42829b4cb6e38bd8ac045fc29b8a"
+            },
+            "k": "5dc2961c8faa2e26110be2ab2ef28073b0a43c808b7fb2c2bd1c221c4ee470f4e8d4127f74627308af54ce65104c84a37087822e976afbf4f7c2226d14514abe1f"
+        }
+    },
+    "test 0003": {
+        "inputs": {
+            "public_key": {
+                "Q": {
+                    "xQ": "a08017c3038d25e8506eded87971c8602c0d661cd15a60ce3e72cb401a83187b880cead3f740d572ca5c200bb69a9867b33e50b114f70cadad82367e12967e4ab",
+                    "yQ": "d1048f15212140401e64c1ef9e99f9871ffd2e89b0e7a1a95781bf10e33722b1239a58d7ef2b20a21f134baf15c31707e92ffb53b8d47be7d1028e6e286213c170"
+                },
+                "z": "000a08017c3038d25e8506eded87971c8602c0d661cd15a60ce3e72cb401a83187b880cead3f740d572ca5c200bb69a9867b33e50b114f70cadad82367e12967"
+            },
+            "plaintext": "54657374206d657373616765",
+            "signature": {
+                "r": "b47e932f2a3b668a423b3bf1edf95bfafecd3687d587596c8c95a7db",
+                "s": "1fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffa51868783bf2f966b7fcc0148f709a5d03bb5c9b8899c47aebb6fb71e91386409"
+            }
+        },
+        "outputs": {
+            "output": "invalid"
+        },
+        "debug_information": {
+            "test_description": "The signature is invalid because s = q.",
+            "private_key": {
+                "d": "1de7be4723bcfcd80fa2383e51ffa090b5293049362e4febb6e0e0370c32b9001504e796eaf8192ad23a6c54adeff32583b21ec42829b4cb6e38bd8ac045fc29b8a"
+            },
+            "k": "9c392e1ab51a10508e4c923a3dbef8b37d345222a90a899ba28e6b66a108d435b292cef615552e8e2bfc8701634eef9a50db51ea513a5ebfe4e1d64fc61a6fd69e"
+        }
+    },
+    "test 0004": {
+        "inputs": {
+            "public_key": {
+                "Q": {
+                    "xQ": "a08017c3038d25e8506eded87971c8602c0d661cd15a60ce3e72cb401a83187b880cead3f740d572ca5c200bb69a9867b33e50b114f70cadad82367e12967e4ab",
+                    "yQ": "d1048f15212140401e64c1ef9e99f9871ffd2e89b0e7a1a95781bf10e33722b1239a58d7ef2b20a21f134baf15c31707e92ffb53b8d47be7d1028e6e286213c170"
+                },
+                "z": "000a08017c3038d25e8506eded87971c8602c0d661cd15a60ce3e72cb401a83187b880cead3f740d572ca5c200bb69a9867b33e50b114f70cadad82367e12967"
+            },
+            "plaintext": "54657374206d657373616765",
+            "signature": {
+                "r": "a6ea413d6b5206451f554d7e07b1aef6365c40501ce96e95f17a5289",
+                "s": "0"
+            }
+        },
+        "outputs": {
+            "output": "invalid"
+        },
+        "debug_information": {
+            "test_description": "The signature is invalid because s = 0.",
+            "private_key": {
+                "d": "1de7be4723bcfcd80fa2383e51ffa090b5293049362e4febb6e0e0370c32b9001504e796eaf8192ad23a6c54adeff32583b21ec42829b4cb6e38bd8ac045fc29b8a"
+            },
+            "k": "13df48612cd7f101238e826f42c05e52c6210e9af1952734319b8982d39c0731dc53104def984c06d62efb175c1819671b799b1305a031405e85da8ca9b316520d8"
+        }
+    },
+    "test 0005": {
+        "inputs": {
+            "public_key": {
+                "Q": {
+                    "xQ": "a08017c3038d25e8506eded87971c8602c0d661cd15a60ce3e72cb401a83187b880cead3f740d572ca5c200bb69a9867b33e50b114f70cadad82367e12967e4ab",
+                    "yQ": "d1048f15212140401e64c1ef9e99f9871ffd2e89b0e7a1a95781bf10e33722b1239a58d7ef2b20a21f134baf15c31707e92ffb53b8d47be7d1028e6e286213c170"
+                },
+                "z": "000a08017c3038d25e8506eded87971c8602c0d661cd15a60ce3e72cb401a83187b880cead3f740d572ca5c200bb69a9867b33e50b114f70cadad82367e12967"
+            },
+            "plaintext": "54657374206d657373616765",
+            "signature": {
+                "r": "100000000000000000000000000000000000000000000000000000000",
+                "s": "bbe91292c6b8e7acf77420a77ac28eabaa3c85967ce7352854547d8a33a6426490fa4f69664e547a273913a22b9eed12d931fd9497d523e2b28b1cacf794a8882b"
+            }
+        },
+        "outputs": {
+            "output": "invalid"
+        },
+        "debug_information": {
+            "test_description": "The signature is invalid because r = 2^224.",
+            "private_key": {
+                "d": "1de7be4723bcfcd80fa2383e51ffa090b5293049362e4febb6e0e0370c32b9001504e796eaf8192ad23a6c54adeff32583b21ec42829b4cb6e38bd8ac045fc29b8a"
+            },
+            "k": "1d6d6388505c4ea4a3cee3d73508c521874a1ac9777d8f1747e37afeebbd36a3926fc34df664f4793960d77d79945cbde1f0d3e040b0d708774d06ee2b752772804"
+        }
+    },
+    "test 0006": {
+        "inputs": {
+            "public_key": {
+                "Q": {
+                    "xQ": "0",
+                    "yQ": "1"
+                },
+                "z": "000a08017c3038d25e8506eded87971c8602c0d661cd15a60ce3e72cb401a83187b880cead3f740d572ca5c200bb69a9867b33e50b114f70cadad82367e12967"
+            },
+            "plaintext": "54657374206d657373616765",
+            "signature": {
+                "r": "848a1e6c56e744fcb6de081ebfb01343812a2bae55bf9ec089bf5b7e",
+                "s": "2525c66a7cd2b67f63d20719a3c85a6ea8da0b47aef22afed0392db3b6392c9b3d243c2afb6cf03343a95a3411c8dd4ec8516e79512bbd06693faa4da7d68192ab"
+            }
+        },
+        "outputs": {
+            "output": "invalid"
+        },
+        "debug_information": {
+            "test_description": "The signature is invalid because Q = O.",
+            "private_key": {
+                "d": "1de7be4723bcfcd80fa2383e51ffa090b5293049362e4febb6e0e0370c32b9001504e796eaf8192ad23a6c54adeff32583b21ec42829b4cb6e38bd8ac045fc29b8a"
+            },
+            "k": "1eb5d0db45d3e2e7df9b6aa14a998e439d8171ceb1a4dfd0bfd505d14686242a65f7ac86171a3dcaf4183aca51cce4b204340709ca9b27e67810b8093d5f202a45f"
+        }
+    },
+    "test 0007": {
+        "inputs": {
+            "public_key": {
+                "Q": {
+                    "xQ": "d1048f15212140401e64c1ef9e99f9871ffd2e89b0e7a1a95781bf10e33722b1239a58d7ef2b20a21f134baf15c31707e92ffb53b8d47be7d1028e6e286213c170",
+                    "yQ": "a08017c3038d25e8506eded87971c8602c0d661cd15a60ce3e72cb401a83187b880cead3f740d572ca5c200bb69a9867b33e50b114f70cadad82367e12967e4ab"
+                },
+                "z": "000a08017c3038d25e8506eded87971c8602c0d661cd15a60ce3e72cb401a83187b880cead3f740d572ca5c200bb69a9867b33e50b114f70cadad82367e12967"
+            },
+            "plaintext": "54657374206d657373616765",
+            "signature": {
+                "r": "cca7dce8aef58861e0736f356e8fef50febdd2654a8cf14bce35bc4",
+                "s": "1b233504daf814712ccae1205ee5573bdf8162c8ead6667e284d74b75503cba953fed4959c97edd417a64fdc0b8ced5f516f159f3a59bdca16011f891882ebb76ea"
+            }
+        },
+        "outputs": {
+            "output": "invalid"
+        },
+        "debug_information": {
+            "test_description": "The signature is invalid because public point is not on the curve.",
+            "private_key": {
+                "d": "1de7be4723bcfcd80fa2383e51ffa090b5293049362e4febb6e0e0370c32b9001504e796eaf8192ad23a6c54adeff32583b21ec42829b4cb6e38bd8ac045fc29b8a"
+            },
+            "k": "129e7fb4bff236f06906bcca336185af4a3577b331bc6881a7c37b3ba668c8a63b46aad5a343ad631e87e335f0655d4cacbcc28395b3c491d0755cef07e5ef69e39"
+        }
+    },
+    "test 0008": {
+        "inputs": {
+            "public_key": {
+                "Q": {
+                    "xQ": "a08017c3038d25e8506eded87971c8602c0d661cd15a60ce3e72cb401a83187b880cead3f740d572ca5c200bb69a9867b33e50b114f70cadad82367e12967e4ab",
+                    "yQ": "d1048f15212140401e64c1ef9e99f9871ffd2e89b0e7a1a95781bf10e33722b1239a58d7ef2b20a21f134baf15c31707e92ffb53b8d47be7d1028e6e286213c170"
+                },
+                "z": "000a08017c3038d25e8506eded87971c8602c0d661cd15a60ce3e72cb401a83187b880cead3f740d572ca5c200bb69a9867b33e50b114f70cadad82367e12967"
+            },
+            "plaintext": "54657374206d657373616765",
+            "signature": {
+                "r": "a97f6604b9ac7ec45577f82a7439f9131ae5b0d5fbc79dfdc7e0cf63",
+                "s": "1d789a56a7185183da7b2bd361c05c748dfc9265645876f14c54d10932d7f924e09a214645ef2e086481d3498d66e9872dc4dec8030f11fa4dbc25857e5657b1347"
+            }
+        },
+        "outputs": {
+            "output": "invalid"
+        },
+        "debug_information": {
+            "test_description": "The intermediate point w * G + s * Q is the point at infinity (s = -w * d mod q).",
+            "private_key": {
+                "d": "1de7be4723bcfcd80fa2383e51ffa090b5293049362e4febb6e0e0370c32b9001504e796eaf8192ad23a6c54adeff32583b21ec42829b4cb6e38bd8ac045fc29b8a"
+            },
+            "k": "18338068a2d18b743308914be55f47a7e0b26e378f787d3b7802da0b69fdcbe1a8af6767868306fd22877c56b34a323d6db50611822ac3a5fbb4177d19877f919b1"
+        }
+    }
+}
