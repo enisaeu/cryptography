@@ -1,0 +1,407 @@
+{
+    "test 001": {
+        "inputs": {
+            "key": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+            "iv": "505152535455565758595a5b5c5d5e5f",
+            "data": "",
+            "ciphertext": "059e01599f94b38f2435b47a0c7b5c59",
+            "tag": "e976fdd461c0a0a49971db8d9678acb8"
+        },
+        "outputs": {
+            "plaintext": "202122232425262728292a2b2c2d2e2f"
+        },
+        "debug_information": {
+            "test_description": "(Wycheproof) Flipped bit 0 in tag"
+        }
+    },
+    "test 002": {
+        "inputs": {
+            "key": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+            "iv": "505152535455565758595a5b5c5d5e5f",
+            "data": "",
+            "ciphertext": "059e01599f94b38f2435b47a0c7b5c59",
+            "tag": "ea76fdd461c0a0a49971db8d9678acb8"
+        },
+        "outputs": {
+            "plaintext": "202122232425262728292a2b2c2d2e2f"
+        },
+        "debug_information": {
+            "test_description": "(Wycheproof) Flipped bit 1 in tag"
+        }
+    },
+    "test 003": {
+        "inputs": {
+            "key": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+            "iv": "505152535455565758595a5b5c5d5e5f",
+            "data": "",
+            "ciphertext": "059e01599f94b38f2435b47a0c7b5c59",
+            "tag": "6876fdd461c0a0a49971db8d9678acb8"
+        },
+        "outputs": {
+            "plaintext": "202122232425262728292a2b2c2d2e2f"
+        },
+        "debug_information": {
+            "test_description": "(Wycheproof) Flipped bit 7 in tag"
+        }
+    },
+    "test 004": {
+        "inputs": {
+            "key": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+            "iv": "505152535455565758595a5b5c5d5e5f",
+            "data": "",
+            "ciphertext": "059e01599f94b38f2435b47a0c7b5c59",
+            "tag": "e877fdd461c0a0a49971db8d9678acb8"
+        },
+        "outputs": {
+            "plaintext": "202122232425262728292a2b2c2d2e2f"
+        },
+        "debug_information": {
+            "test_description": "(Wycheproof) Flipped bit 8 in tag"
+        }
+    },
+    "test 005": {
+        "inputs": {
+            "key": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+            "iv": "505152535455565758595a5b5c5d5e5f",
+            "data": "",
+            "ciphertext": "059e01599f94b38f2435b47a0c7b5c59",
+            "tag": "e876fd5461c0a0a49971db8d9678acb8"
+        },
+        "outputs": {
+            "plaintext": "202122232425262728292a2b2c2d2e2f"
+        },
+        "debug_information": {
+            "test_description": "(Wycheproof) Flipped bit 31 in tag"
+        }
+    },
+    "test 006": {
+        "inputs": {
+            "key": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+            "iv": "505152535455565758595a5b5c5d5e5f",
+            "data": "",
+            "ciphertext": "059e01599f94b38f2435b47a0c7b5c59",
+            "tag": "e876fdd460c0a0a49971db8d9678acb8"
+        },
+        "outputs": {
+            "plaintext": "202122232425262728292a2b2c2d2e2f"
+        },
+        "debug_information": {
+            "test_description": "(Wycheproof) Flipped bit 32 in tag"
+        }
+    },
+    "test 007": {
+        "inputs": {
+            "key": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+            "iv": "505152535455565758595a5b5c5d5e5f",
+            "data": "",
+            "ciphertext": "059e01599f94b38f2435b47a0c7b5c59",
+            "tag": "e876fdd463c0a0a49971db8d9678acb8"
+        },
+        "outputs": {
+            "plaintext": "202122232425262728292a2b2c2d2e2f"
+        },
+        "debug_information": {
+            "test_description": "(Wycheproof) Flipped bit 33 in tag"
+        }
+    },
+    "test 008": {
+        "inputs": {
+            "key": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+            "iv": "505152535455565758595a5b5c5d5e5f",
+            "data": "",
+            "ciphertext": "059e01599f94b38f2435b47a0c7b5c59",
+            "tag": "e876fdd461c0a0249971db8d9678acb8"
+        },
+        "outputs": {
+            "plaintext": "202122232425262728292a2b2c2d2e2f"
+        },
+        "debug_information": {
+            "test_description": "(Wycheproof) Flipped bit 63 in tag"
+        }
+    },
+    "test 009": {
+        "inputs": {
+            "key": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+            "iv": "505152535455565758595a5b5c5d5e5f",
+            "data": "",
+            "ciphertext": "059e01599f94b38f2435b47a0c7b5c59",
+            "tag": "e876fdd461c0a0a49871db8d9678acb8"
+        },
+        "outputs": {
+            "plaintext": "202122232425262728292a2b2c2d2e2f"
+        },
+        "debug_information": {
+            "test_description": "(Wycheproof) Flipped bit 64 in tag"
+        }
+    },
+    "test 010": {
+        "inputs": {
+            "key": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+            "iv": "505152535455565758595a5b5c5d5e5f",
+            "data": "",
+            "ciphertext": "059e01599f94b38f2435b47a0c7b5c59",
+            "tag": "e876fdd461c0a0a41971db8d9678acb8"
+        },
+        "outputs": {
+            "plaintext": "202122232425262728292a2b2c2d2e2f"
+        },
+        "debug_information": {
+            "test_description": "(Wycheproof) Flipped bit 71 in tag"
+        }
+    },
+    "test 011": {
+        "inputs": {
+            "key": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+            "iv": "505152535455565758595a5b5c5d5e5f",
+            "data": "",
+            "ciphertext": "059e01599f94b38f2435b47a0c7b5c59",
+            "tag": "e876fdd461c0a0a49951db8d9678acb8"
+        },
+        "outputs": {
+            "plaintext": "202122232425262728292a2b2c2d2e2f"
+        },
+        "debug_information": {
+            "test_description": "(Wycheproof) Flipped bit 77 in tag"
+        }
+    },
+    "test 012": {
+        "inputs": {
+            "key": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+            "iv": "505152535455565758595a5b5c5d5e5f",
+            "data": "",
+            "ciphertext": "059e01599f94b38f2435b47a0c7b5c59",
+            "tag": "e876fdd461c0a0a49971da8d9678acb8"
+        },
+        "outputs": {
+            "plaintext": "202122232425262728292a2b2c2d2e2f"
+        },
+        "debug_information": {
+            "test_description": "(Wycheproof) Flipped bit 80 in tag"
+        }
+    },
+    "test 013": {
+        "inputs": {
+            "key": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+            "iv": "505152535455565758595a5b5c5d5e5f",
+            "data": "",
+            "ciphertext": "059e01599f94b38f2435b47a0c7b5c59",
+            "tag": "e876fdd461c0a0a49971db8d9778acb8"
+        },
+        "outputs": {
+            "plaintext": "202122232425262728292a2b2c2d2e2f"
+        },
+        "debug_information": {
+            "test_description": "(Wycheproof) Flipped bit 96 in tag"
+        }
+    },
+    "test 014": {
+        "inputs": {
+            "key": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+            "iv": "505152535455565758595a5b5c5d5e5f",
+            "data": "",
+            "ciphertext": "059e01599f94b38f2435b47a0c7b5c59",
+            "tag": "e876fdd461c0a0a49971db8d9478acb8"
+        },
+        "outputs": {
+            "plaintext": "202122232425262728292a2b2c2d2e2f"
+        },
+        "debug_information": {
+            "test_description": "(Wycheproof) Flipped bit 97 in tag"
+        }
+    },
+    "test 015": {
+        "inputs": {
+            "key": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+            "iv": "505152535455565758595a5b5c5d5e5f",
+            "data": "",
+            "ciphertext": "059e01599f94b38f2435b47a0c7b5c59",
+            "tag": "e876fdd461c0a0a49971db8d1678acb8"
+        },
+        "outputs": {
+            "plaintext": "202122232425262728292a2b2c2d2e2f"
+        },
+        "debug_information": {
+            "test_description": "(Wycheproof) Flipped bit 103 in tag"
+        }
+    },
+    "test 016": {
+        "inputs": {
+            "key": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+            "iv": "505152535455565758595a5b5c5d5e5f",
+            "data": "",
+            "ciphertext": "059e01599f94b38f2435b47a0c7b5c59",
+            "tag": "e876fdd461c0a0a49971db8d9678acb9"
+        },
+        "outputs": {
+            "plaintext": "202122232425262728292a2b2c2d2e2f"
+        },
+        "debug_information": {
+            "test_description": "(Wycheproof) Flipped bit 120 in tag"
+        }
+    },
+    "test 017": {
+        "inputs": {
+            "key": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+            "iv": "505152535455565758595a5b5c5d5e5f",
+            "data": "",
+            "ciphertext": "059e01599f94b38f2435b47a0c7b5c59",
+            "tag": "e876fdd461c0a0a49971db8d9678acba"
+        },
+        "outputs": {
+            "plaintext": "202122232425262728292a2b2c2d2e2f"
+        },
+        "debug_information": {
+            "test_description": "(Wycheproof) Flipped bit 121 in tag"
+        }
+    },
+    "test 018": {
+        "inputs": {
+            "key": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+            "iv": "505152535455565758595a5b5c5d5e5f",
+            "data": "",
+            "ciphertext": "059e01599f94b38f2435b47a0c7b5c59",
+            "tag": "e876fdd461c0a0a49971db8d9678acf8"
+        },
+        "outputs": {
+            "plaintext": "202122232425262728292a2b2c2d2e2f"
+        },
+        "debug_information": {
+            "test_description": "(Wycheproof) Flipped bit 126 in tag"
+        }
+    },
+    "test 019": {
+        "inputs": {
+            "key": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+            "iv": "505152535455565758595a5b5c5d5e5f",
+            "data": "",
+            "ciphertext": "059e01599f94b38f2435b47a0c7b5c59",
+            "tag": "e876fdd461c0a0a49971db8d9678ac38"
+        },
+        "outputs": {
+            "plaintext": "202122232425262728292a2b2c2d2e2f"
+        },
+        "debug_information": {
+            "test_description": "(Wycheproof) Flipped bit 127 in tag"
+        }
+    },
+    "test 020": {
+        "inputs": {
+            "key": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+            "iv": "505152535455565758595a5b5c5d5e5f",
+            "data": "",
+            "ciphertext": "059e01599f94b38f2435b47a0c7b5c59",
+            "tag": "e976fdd461c0a0a49871db8d9678acb8"
+        },
+        "outputs": {
+            "plaintext": "202122232425262728292a2b2c2d2e2f"
+        },
+        "debug_information": {
+            "test_description": "(Wycheproof) Flipped bits 0 and 64 in tag"
+        }
+    },
+    "test 021": {
+        "inputs": {
+            "key": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+            "iv": "505152535455565758595a5b5c5d5e5f",
+            "data": "",
+            "ciphertext": "059e01599f94b38f2435b47a0c7b5c59",
+            "tag": "e876fd5461c0a0249971db8d9678acb8"
+        },
+        "outputs": {
+            "plaintext": "202122232425262728292a2b2c2d2e2f"
+        },
+        "debug_information": {
+            "test_description": "(Wycheproof) Flipped bits 31 and 63 in tag"
+        }
+    },
+    "test 022": {
+        "inputs": {
+            "key": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+            "iv": "505152535455565758595a5b5c5d5e5f",
+            "data": "",
+            "ciphertext": "059e01599f94b38f2435b47a0c7b5c59",
+            "tag": "e876fdd461c0a0249971db8d9678ac38"
+        },
+        "outputs": {
+            "plaintext": "202122232425262728292a2b2c2d2e2f"
+        },
+        "debug_information": {
+            "test_description": "(Wycheproof) Flipped bits 63 and 127 in tag"
+        }
+    },
+    "test 023": {
+        "inputs": {
+            "key": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+            "iv": "505152535455565758595a5b5c5d5e5f",
+            "data": "",
+            "ciphertext": "059e01599f94b38f2435b47a0c7b5c59",
+            "tag": "1789022b9e3f5f5b668e247269875347"
+        },
+        "outputs": {
+            "plaintext": "202122232425262728292a2b2c2d2e2f"
+        },
+        "debug_information": {
+            "test_description": "(Wycheproof) all bits of tag flipped"
+        }
+    },
+    "test 024": {
+        "inputs": {
+            "key": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+            "iv": "505152535455565758595a5b5c5d5e5f",
+            "data": "",
+            "ciphertext": "059e01599f94b38f2435b47a0c7b5c59",
+            "tag": "00000000000000000000000000000000"
+        },
+        "outputs": {
+            "plaintext": "202122232425262728292a2b2c2d2e2f"
+        },
+        "debug_information": {
+            "test_description": "(Wycheproof) Tag changed to all zero"
+        }
+    },
+    "test 025": {
+        "inputs": {
+            "key": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+            "iv": "505152535455565758595a5b5c5d5e5f",
+            "data": "",
+            "ciphertext": "059e01599f94b38f2435b47a0c7b5c59",
+            "tag": "ffffffffffffffffffffffffffffffff"
+        },
+        "outputs": {
+            "plaintext": "202122232425262728292a2b2c2d2e2f"
+        },
+        "debug_information": {
+            "test_description": "(Wycheproof) tag changed to all 1"
+        }
+    },
+    "test 026": {
+        "inputs": {
+            "key": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+            "iv": "505152535455565758595a5b5c5d5e5f",
+            "data": "",
+            "ciphertext": "059e01599f94b38f2435b47a0c7b5c59",
+            "tag": "68f67d54e140202419f15b0d16f82c38"
+        },
+        "outputs": {
+            "plaintext": "202122232425262728292a2b2c2d2e2f"
+        },
+        "debug_information": {
+            "test_description": "(Wycheproof) msbs changed in tag"
+        }
+    },
+    "test 027": {
+        "inputs": {
+            "key": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+            "iv": "505152535455565758595a5b5c5d5e5f",
+            "data": "",
+            "ciphertext": "059e01599f94b38f2435b47a0c7b5c59",
+            "tag": "e977fcd560c1a1a59870da8c9779adb9"
+        },
+        "outputs": {
+            "plaintext": "202122232425262728292a2b2c2d2e2f"
+        },
+        "debug_information": {
+            "test_description": "(Wycheproof) lsbs changed in tag"
+        }
+    }
+}

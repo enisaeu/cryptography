@@ -1,0 +1,572 @@
+{
+    "test 001": {
+        "inputs": {
+            "key": "80ba3192c803ce965ea371d5ff073cf0f43b6a2ab576b208426e11409c09b9b0",
+            "iv": "4da5bf8dfd5852c1ea12379d",
+            "data": "",
+            "ciphertext": "",
+            "tag": "6dc4ef59a73ebcabb5e34c0d34d9f2d7"
+        },
+        "outputs": {
+            "plaintext": ""
+        },
+        "debug_information": {
+            "test_description": "(Wycheproof) Associated data of 0 bytes with plaintext of 0 bytes."
+        }
+    },
+    "test 002": {
+        "inputs": {
+            "key": "cc56b680552eb75008f5484b4cb803fa5063ebd6eab91f6ab6aef4916a766273",
+            "iv": "99e23ec48985bccdeeab60f1",
+            "data": "",
+            "ciphertext": "06",
+            "tag": "85ca1f6c46283cb5dd5960bd34a8dc36"
+        },
+        "outputs": {
+            "plaintext": "2a"
+        },
+        "debug_information": {
+            "test_description": "(Wycheproof) Associated data of 0 bytes with plaintext of 1 bytes."
+        }
+    },
+    "test 003": {
+        "inputs": {
+            "key": "51e4bf2bad92b7aff1a4bc05550ba81df4b96fabf41c12c7b00e60e48db7e152",
+            "iv": "4f07afedfdc3b6c2361823d3",
+            "data": "",
+            "ciphertext": "7fd4b5d3095235a3",
+            "tag": "f64d10b41e3d6928741947c50ca0391f"
+        },
+        "outputs": {
+            "plaintext": "be3308f72a2c6aed"
+        },
+        "debug_information": {
+            "test_description": "(Wycheproof) Associated data of 0 bytes with plaintext of 8 bytes."
+        }
+    },
+    "test 004": {
+        "inputs": {
+            "key": "59d4eafb4de0cfc7d3db99a8f54b15d7b39f0acc8da69763b019c1699f87674a",
+            "iv": "2fcb1b38a99e71b84740ad9b",
+            "data": "",
+            "ciphertext": "48dd9589a47e638bbbc2aa3e232fa529",
+            "tag": "df69fbe1f099f0134fe2869156ab07db"
+        },
+        "outputs": {
+            "plaintext": "549b365af913f3b081131ccb6b825588"
+        },
+        "debug_information": {
+            "test_description": "(Wycheproof) Associated data of 0 bytes with plaintext of 16 bytes."
+        }
+    },
+    "test 005": {
+        "inputs": {
+            "key": "3b2458d8176e1621c0cc24c0c0e24c1e80d72f7ee9149a4b166176629616d011",
+            "iv": "45aaa3e5d16d2d42dc03445d",
+            "data": "",
+            "ciphertext": "202297d36ca62c5a1d4437fafc7b50e764",
+            "tag": "665f05a96bf8de45361dbf33c98b0905"
+        },
+        "outputs": {
+            "plaintext": "3ff1514b1c503915918f0c0c31094a6e1f"
+        },
+        "debug_information": {
+            "test_description": "(Wycheproof) Associated data of 0 bytes with plaintext of 17 bytes."
+        }
+    },
+    "test 006": {
+        "inputs": {
+            "key": "0212a8de5007ed87b33f1a7090b6114f9e08cefd9607f2c276bdcfdbc5ce9cd7",
+            "iv": "e6b1adf2fd58a8762c65f31b",
+            "data": "",
+            "ciphertext": "3c0a0b3494d75ccbcffaa917d6159294fd93e8a2ee66447a",
+            "tag": "b0b07ba05167e88c24e54824a07061b9"
+        },
+        "outputs": {
+            "plaintext": "10f1ecf9c60584665d9ae5efe279e7f7377eea6916d2b111"
+        },
+        "debug_information": {
+            "test_description": "(Wycheproof) Associated data of 0 bytes with plaintext of 24 bytes."
+        }
+    },
+    "test 007": {
+        "inputs": {
+            "key": "2eb51c469aa8eb9e6c54a8349bae50a20f0e382711bba1152c424f03b6671d71",
+            "iv": "04a9be03508a5f31371a6fd2",
+            "data": "",
+            "ciphertext": "0e29b2335b900758fad278aefb9b3afa07fd42b5d2f7d387e3ea0e0ca416e0",
+            "tag": "6ed7e1e1278c40ce2e781d1005de88dd"
+        },
+        "outputs": {
+            "plaintext": "b053999286a2824f42cc8c203ab24e2c97a685adcc2ad32662558e55a5c729"
+        },
+        "debug_information": {
+            "test_description": "(Wycheproof) Associated data of 0 bytes with plaintext of 31 bytes."
+        }
+    },
+    "test 008": {
+        "inputs": {
+            "key": "5155dee9aade1cc61ee7e3f92660f7590f5e5ba82f1b59b850e3fa453d2fa6b3",
+            "iv": "c26c4b3bfdb97ee6b0f63ca1",
+            "data": "",
+            "ciphertext": "aed24e0082e13ee15ba0506a836c78b97ef2faa3c6e8eb378dc64dd4adc998ad68",
+            "tag": "5ba1b48a701684d940be244c3de938d2"
+        },
+        "outputs": {
+            "plaintext": "2734e08eff8f5c4f84fa0c207f49c7fd78af1ad5123ff81f83f500edf4eda09edf"
+        },
+        "debug_information": {
+            "test_description": "(Wycheproof) Associated data of 0 bytes with plaintext of 33 bytes."
+        }
+    },
+    "test 009": {
+        "inputs": {
+            "key": "95e87eda64d0dc2d4e851030c3e1b27cca2265b3464c2c572bd8fc8cfb282d1b",
+            "iv": "ce03bbb56778f25d4528350b",
+            "data": "",
+            "ciphertext": "2fa0bd2cdfe9e8d7919b97ba05d59e3389fdcba728ec124d0f2849484f635a000e734c8c80941b3da32d23eea51edce8d6617b16ebb43ac8113a092e9ddaa3721ae9",
+            "tag": "a9252a50ddbbf18cd3e43adc0ba1a481"
+        },
+        "outputs": {
+            "plaintext": "2e5acc19acb9940bb74d414b45e71386a409b641490b139493d7d632cbf1674fdf2511c3fad6c27359e6137b4cd52efc4bf871e6623451517d6a3c68240f2a79916a"
+        },
+        "debug_information": {
+            "test_description": "(Wycheproof) Associated data of 0 bytes with plaintext of 66 bytes."
+        }
+    },
+    "test 010": {
+        "inputs": {
+            "key": "7a4cd759172e02eb204db2c3f5c746227df584fc1345196391dbb9577a250742",
+            "iv": "a92ef0ac991dd516a3c6f689",
+            "data": "bd506764f2d2c410",
+            "ciphertext": "",
+            "tag": "569d82691892e103e627407c95f08a0e"
+        },
+        "outputs": {
+            "plaintext": ""
+        },
+        "debug_information": {
+            "test_description": "(Wycheproof) Associated data of 8 bytes with plaintext of 0 bytes."
+        }
+    },
+    "test 011": {
+        "inputs": {
+            "key": "b907a45075513fe8a8019edee3f2591487b2a030b03c6e1d771c862571d2ea1e",
+            "iv": "118a6964c2d3e380071f5266",
+            "data": "034585621af8d7ff",
+            "ciphertext": "ab01f92db4f210bdb5edaf0a1bd19eba",
+            "tag": "621630c505d24e3b29294977d8ffa4b4"
+        },
+        "outputs": {
+            "plaintext": "55a465644f5b650928cbee7c063214d6"
+        },
+        "debug_information": {
+            "test_description": "(Wycheproof) Associated data of 8 bytes with plaintext of 16 bytes."
+        }
+    },
+    "test 012": {
+        "inputs": {
+            "key": "f60c6a1b625725f76c7037b48fe3577fa7f7b87b1bd5a982176d182306ffb870",
+            "iv": "f0384fb876121410633d993d",
+            "data": "9aaf299eeea78f79",
+            "ciphertext": "f05e290bbbc61927fa65760648dcca88b0",
+            "tag": "b721be96a6b95c0931fb243dd1287c70"
+        },
+        "outputs": {
+            "plaintext": "63858ca3e2ce69887b578a3c167b421c9c"
+        },
+        "debug_information": {
+            "test_description": "(Wycheproof) Associated data of 8 bytes with plaintext of 17 bytes."
+        }
+    },
+    "test 013": {
+        "inputs": {
+            "key": "af1ac19b3b84eaaf2603379cdd1dc1aee4a484fdc2c190691afcc5b762f9b526",
+            "iv": "daf98f1bd4c071c6b100f9c4",
+            "data": "14",
+            "ciphertext": "",
+            "tag": "e772cc7714efcefbd11508de489f7c61"
+        },
+        "outputs": {
+            "plaintext": ""
+        },
+        "debug_information": {
+            "test_description": "(Wycheproof) Associated data of 1 bytes with plaintext of 0 bytes."
+        }
+    },
+    "test 014": {
+        "inputs": {
+            "key": "95fb7861f8c75e1424d8401ca3b3452c563b99b002c24afad4cf5e828f2353ed",
+            "iv": "c1ac608d1fda28eb4034079c",
+            "data": "fbc8",
+            "ciphertext": "",
+            "tag": "54f2d2a54cbe6e959d51ba4ffa8e0e9e"
+        },
+        "outputs": {
+            "plaintext": ""
+        },
+        "debug_information": {
+            "test_description": "(Wycheproof) Associated data of 2 bytes with plaintext of 0 bytes."
+        }
+    },
+    "test 015": {
+        "inputs": {
+            "key": "d30e682b584d416088a81bd6f85551ec1f2e1189388a7a9c0521e25b725f7dbe",
+            "iv": "927214f64336701a3b4db603",
+            "data": "5cdb707008b065",
+            "ciphertext": "",
+            "tag": "2c6b6bef6ba082baa72415aaaa883c75"
+        },
+        "outputs": {
+            "plaintext": ""
+        },
+        "debug_information": {
+            "test_description": "(Wycheproof) Associated data of 7 bytes with plaintext of 0 bytes."
+        }
+    },
+    "test 016": {
+        "inputs": {
+            "key": "ac5a038caea8475e71ca41039388b861f008b60c62ff2e914ff08339862fb850",
+            "iv": "ac38117b396aa0684331fe74",
+            "data": "02d1d00a8f1f052c083575eb0c2a09",
+            "ciphertext": "",
+            "tag": "d2e3aadf9ed60d91da5a1dc121dbfd24"
+        },
+        "outputs": {
+            "plaintext": ""
+        },
+        "debug_information": {
+            "test_description": "(Wycheproof) Associated data of 15 bytes with plaintext of 0 bytes."
+        }
+    },
+    "test 017": {
+        "inputs": {
+            "key": "efa5c5053b452002fc345312a3be650e9ff4244a1e44557d8a415570d2dbe902",
+            "iv": "1abfb6e318995ea022b1d369",
+            "data": "01a10bc71a88c94a3ff924fe74cca229",
+            "ciphertext": "",
+            "tag": "8e9780cca86d3ca402e1dfaa03a72d77"
+        },
+        "outputs": {
+            "plaintext": ""
+        },
+        "debug_information": {
+            "test_description": "(Wycheproof) Associated data of 16 bytes with plaintext of 0 bytes."
+        }
+    },
+    "test 018": {
+        "inputs": {
+            "key": "bdf2994dd0feb3c870b39f52bcc76d28eed712d911d956c042e4701c4b20e5d5",
+            "iv": "0a823c801d057e843af7ca55",
+            "data": "03f3d0fc23dd8f3e20884d3c6fff2608b1",
+            "ciphertext": "",
+            "tag": "36886d89cdcce157497fd09dcd67f329"
+        },
+        "outputs": {
+            "plaintext": ""
+        },
+        "debug_information": {
+            "test_description": "(Wycheproof) Associated data of 17 bytes with plaintext of 0 bytes."
+        }
+    },
+    "test 019": {
+        "inputs": {
+            "key": "5ae3c3ff78cedc192ca7044b3f41a242432b0ea7d3488c680cd422515b093b5b",
+            "iv": "7c62042869a2e59701481614",
+            "data": "7ba3f3bbba5dff637488064b6a5249d2ad461717278719fe71febf7100828e",
+            "ciphertext": "",
+            "tag": "3f8b8f904ceb304505f942f36ccac5f8"
+        },
+        "outputs": {
+            "plaintext": ""
+        },
+        "debug_information": {
+            "test_description": "(Wycheproof) Associated data of 31 bytes with plaintext of 0 bytes."
+        }
+    },
+    "test 020": {
+        "inputs": {
+            "key": "a8108c33da059fedf6022a6ec49527be0ab64002472cb2f703b97e0179a34312",
+            "iv": "bce636ca401a88fac2361ed1",
+            "data": "35eac16526c2f10a1271b3a8f810bbf239eeb961e1a7e9205beae60045f008e6",
+            "ciphertext": "",
+            "tag": "430ccbb1f75de06b71637d1a76b35cf5"
+        },
+        "outputs": {
+            "plaintext": ""
+        },
+        "debug_information": {
+            "test_description": "(Wycheproof) Associated data of 32 bytes with plaintext of 0 bytes."
+        }
+    },
+    "test 021": {
+        "inputs": {
+            "key": "4c8e95a7361bb37849b16f0e5f9a6eab87391339d951d7404ff5cd829c087a6b",
+            "iv": "b4a8de71fb0fe172ff6d89b6",
+            "data": "94d06edcfa5ae3d27b9953fe5df0cca6194ff6dfa94d82b7359cb387dd5e80c6186fbf1748c192bb0c688ebb471b9020fe8fbfaee3dee8787ace3c20dd50be083e",
+            "ciphertext": "",
+            "tag": "da7fe2a4469e391c205b6de8e182a914"
+        },
+        "outputs": {
+            "plaintext": ""
+        },
+        "debug_information": {
+            "test_description": "(Wycheproof) Associated data of 65 bytes with plaintext of 0 bytes."
+        }
+    },
+    "test 022": {
+        "inputs": {
+            "key": "7d00b48095adfa3272050607b264185002ba99957c498be022770f2ce2f3143c",
+            "iv": "87345f1055fd9e2102d50656",
+            "data": "02",
+            "ciphertext": "6fe87884b94eac041cb4c78c23f283a3",
+            "tag": "7eeb30082549637224e926e527b69aea"
+        },
+        "outputs": {
+            "plaintext": "e5ccaa441bc814688f8f6e8f28b500b2"
+        },
+        "debug_information": {
+            "test_description": "(Wycheproof) Associated data of 1 bytes with plaintext of 16 bytes."
+        }
+    },
+    "test 023": {
+        "inputs": {
+            "key": "6432717f1db85e41ac7836bce25185a080d5762b9e2b18444b6ec72c3bd8e4dc",
+            "iv": "87a3163ec0598ad95b3aa713",
+            "data": "b648",
+            "ciphertext": "e017bf1ddd279886f7545365f1465cc7",
+            "tag": "6dcab79d1ddab4f3ad8b4af72318eb1b"
+        },
+        "outputs": {
+            "plaintext": "02cde168fba3f544bbd0332f7adeada8"
+        },
+        "debug_information": {
+            "test_description": "(Wycheproof) Associated data of 2 bytes with plaintext of 16 bytes."
+        }
+    },
+    "test 024": {
+        "inputs": {
+            "key": "dacd51a8a8e4d5905b4cbb947ef4013eb296889353f3c9ee35f5577b26737a51",
+            "iv": "3fa378a1befdddd61ae68cf4",
+            "data": "bb5a3812f0aefd",
+            "ciphertext": "ddf8ade13d69f3649e36c669d25b4d81",
+            "tag": "01861557d43ab014c4ede19fcd7548ea"
+        },
+        "outputs": {
+            "plaintext": "e148313883a77da121124d06b1c77dca"
+        },
+        "debug_information": {
+            "test_description": "(Wycheproof) Associated data of 7 bytes with plaintext of 16 bytes."
+        }
+    },
+    "test 025": {
+        "inputs": {
+            "key": "8e34cf73d245a1082a920b86364eb896c4946467bcb3d58929fcb36690e6394f",
+            "iv": "6f573aa86baa492ba46596df",
+            "data": "bd4cd02fc7502bbdbdf6c9a3cbe8f0",
+            "ciphertext": "c60d2a92e60a1a73a9ce4b2269e13a45",
+            "tag": "71fa665b611fed6ef5e67ee827ac206d"
+        },
+        "outputs": {
+            "plaintext": "16ddd23ff53f3d23c06334487040eb47"
+        },
+        "debug_information": {
+            "test_description": "(Wycheproof) Associated data of 15 bytes with plaintext of 16 bytes."
+        }
+    },
+    "test 026": {
+        "inputs": {
+            "key": "cb5575f5c7c45c91cf320b139fb594237560d0a3e6f865a67d4f633f2c08f016",
+            "iv": "1a6518f02ede1da6809266d9",
+            "data": "89cce9fb47441d07e0245a66fe8b778b",
+            "ciphertext": "722ac6a226f49c90ab22527a5138b401",
+            "tag": "2e4ee997c752783e743b366bb6b350a5"
+        },
+        "outputs": {
+            "plaintext": "623b7850c321e2cf0c6fbcc8dfd1aff2"
+        },
+        "debug_information": {
+            "test_description": "(Wycheproof) Associated data of 16 bytes with plaintext of 16 bytes."
+        }
+    },
+    "test 027": {
+        "inputs": {
+            "key": "a5569e729a69b24ba6e0ff15c4627897436824c941e9d00b2e93fddc4ba77657",
+            "iv": "564dee49ab00d240fc1068c3",
+            "data": "d19f2d989095f7ab03a5fde84416e00c0e",
+            "ciphertext": "2fadf16ad16a21c317af9d0bc187f136",
+            "tag": "88caf70f6b5d8f3ef6a39d1ae413772b"
+        },
+        "outputs": {
+            "plaintext": "87b3a4d7b26d8d3203a0de1d64ef82e3"
+        },
+        "debug_information": {
+            "test_description": "(Wycheproof) Associated data of 17 bytes with plaintext of 16 bytes."
+        }
+    },
+    "test 028": {
+        "inputs": {
+            "key": "077433022ab34d380fc192fc24c2edc6301fec6f24442f572a1087ff2e05b39a",
+            "iv": "28adcbc74364f26dd4b3108b",
+            "data": "e0100eb116cdc5e22a3b9f9b4126c149595e75107f6e237c69e82960052270",
+            "ciphertext": "136f049ea851c6dfd2e87312d82f0882",
+            "tag": "fdf9bc0412cfca2b035c5ae68ac6da79"
+        },
+        "outputs": {
+            "plaintext": "03c874eeaaa6fa9f0da62c758fb0ad04"
+        },
+        "debug_information": {
+            "test_description": "(Wycheproof) Associated data of 31 bytes with plaintext of 16 bytes."
+        }
+    },
+    "test 029": {
+        "inputs": {
+            "key": "3937986af86dafc1ba0c4672d8abc46c207062682d9c264ab06d6c5807205130",
+            "iv": "8df4b15a888c33286a7b7651",
+            "data": "ba446f6f9a0ced22450feb10737d9007fd69abc19b1d4d9049a5551e86ec2b37",
+            "ciphertext": "2ced0d04323db20aa8b8b9000d2c33a5",
+            "tag": "48b81cb70d555b7c38492ba2c0a3b1b8"
+        },
+        "outputs": {
+            "plaintext": "dc9e9eaf11e314182df6a4eba17aec9c"
+        },
+        "debug_information": {
+            "test_description": "(Wycheproof) Associated data of 32 bytes with plaintext of 16 bytes."
+        }
+    },
+    "test 030": {
+        "inputs": {
+            "key": "3f494fd8f1b50692de9ce33f6d451ef0c58c6b2c6ffba3b41710ff63e67eda68",
+            "iv": "9e628e5803519290e6b2c68a",
+            "data": "d02ec892d3b03eacb2f1d8a60a028485776af0fd6665cb6f74fba5ef897e2cf54b32e80bddeec938ab530b45ed971234804fa84a191dc11ae660f5a8662a4651e9",
+            "ciphertext": "1d9f4256e08466560ab271de3621a03f",
+            "tag": "81dbe38ac751127efc11caedeca9c93b"
+        },
+        "outputs": {
+            "plaintext": "f2c41a26a438e9ff733b7828f24a2449"
+        },
+        "debug_information": {
+            "test_description": "(Wycheproof) Associated data of 65 bytes with plaintext of 16 bytes."
+        }
+    },
+    "test 031": {
+        "inputs": {
+            "key": "c180c12e6af8cc0719049efe99d4df2de241efec5a013145b2b75e15dba16fe5",
+            "iv": "126fbbd699beb374f67baa7b",
+            "data": "",
+            "ciphertext": "",
+            "tag": "15dc4b8122b0e5ad13dbea7096e81868"
+        },
+        "outputs": {
+            "plaintext": ""
+        },
+        "debug_information": {
+            "test_description": "(Wycheproof) Associated data of 0 bytes with plaintext of 0 bytes."
+        }
+    },
+    "test 032": {
+        "inputs": {
+            "key": "8003e6547a964cd5c28441c9b1a3c083ccb96c7e138385a5294a1c306b05f9f4",
+            "iv": "f251c4a2625c612f86ec1650",
+            "data": "8c6eea9756155d6ea9595cc49e8a74e1",
+            "ciphertext": "",
+            "tag": "e6e91bfe5518b76e0a2dca79c64d232b"
+        },
+        "outputs": {
+            "plaintext": ""
+        },
+        "debug_information": {
+            "test_description": "(Wycheproof) Associated data of 16 bytes with plaintext of 0 bytes."
+        }
+    },
+    "test 033": {
+        "inputs": {
+            "key": "a420e4f9a616bf631a949b324ae9016a77d943a0fd1da2b3e9742e2ee50fa097",
+            "iv": "77f67199ab7b96f6f4832c01",
+            "data": "",
+            "ciphertext": "1355cd0e1b42b1788183009a11cad538",
+            "tag": "59d35f9a12bed5b5ca870b28badb27f4"
+        },
+        "outputs": {
+            "plaintext": "fcaf04e333d876ae34fcab93afd7baa7"
+        },
+        "debug_information": {
+            "test_description": "(Wycheproof) Associated data of 0 bytes with plaintext of 16 bytes."
+        }
+    },
+    "test 034": {
+        "inputs": {
+            "key": "6905f2c4d63a7ba7e9366ba6c3bbf6e3552d569eb55321beba3f8d98a182b97d",
+            "iv": "49e08c06dbae3ff5cb7d9ecd",
+            "data": "aba0c44e9f9399748f4a7e919ceb8a62",
+            "ciphertext": "68e66f433c3cf9e4247225682f4c73a4",
+            "tag": "07f53a76b84460ecf4aa1813e5170b2f"
+        },
+        "outputs": {
+            "plaintext": "b56254e221cf558ea7d9194eecd63ed5"
+        },
+        "debug_information": {
+            "test_description": "(Wycheproof) Associated data of 16 bytes with plaintext of 16 bytes."
+        }
+    },
+    "test 035": {
+        "inputs": {
+            "key": "770b39741c56d46700a9f3cc231d1acb174498702c0f2d0eec20db57494bb49e",
+            "iv": "9384a1ecbee1de2b5ae70684",
+            "data": "",
+            "ciphertext": "4052c0fc816346c86921db57646feb2943",
+            "tag": "a19a585310ceb2df767ec1724d52e39d"
+        },
+        "outputs": {
+            "plaintext": "ea0b3228b83ca66150a79aba159e506b75"
+        },
+        "debug_information": {
+            "test_description": "(Wycheproof) Associated data of 0 bytes with plaintext of 17 bytes."
+        }
+    },
+    "test 036": {
+        "inputs": {
+            "key": "41d6c6babb7241539ac1664748dd1cf29ce7940e29153cd8180ed197dab5c73f",
+            "iv": "0005dea12eb69850647c7ad9",
+            "data": "675f31d76bf483d2d2ab57cbe93cf2f1",
+            "ciphertext": "99a49bde03728c479daf4c67d307f1285e",
+            "tag": "f0f3859d12cd4148b9e84d22ba7ad966"
+        },
+        "outputs": {
+            "plaintext": "e5c444a0458dcaf789c8f35666f15bccb4"
+        },
+        "debug_information": {
+            "test_description": "(Wycheproof) Associated data of 16 bytes with plaintext of 17 bytes."
+        }
+    },
+    "test 037": {
+        "inputs": {
+            "key": "bc536d8d9b4340cd14147fca7ca36573ba45bff5b0a7cb8091a550cf2b4bb945",
+            "iv": "178694eb62d7773b0f0fbe8b",
+            "data": "",
+            "ciphertext": "b6ce6d86ab7eee1fdd7dcb955b8324360839eb2bddd821ecc1efe129182689",
+            "tag": "72fd997bf0589aa2d60721654f552e3a"
+        },
+        "outputs": {
+            "plaintext": "fb822033c4437680301f72ffc74ba3bd467a9ab7465ae45ec87ab4befd7cc9"
+        },
+        "debug_information": {
+            "test_description": "(Wycheproof) Associated data of 0 bytes with plaintext of 31 bytes."
+        }
+    },
+    "test 038": {
+        "inputs": {
+            "key": "f59abcbf4218bd5c7601f080b5fbd3ae088733702c8fbef0c5296a406f563827",
+            "iv": "a5eb0e6fe669e68239ace550",
+            "data": "d603491fbf0950d36489abb40dd8d42b",
+            "ciphertext": "c0b27edd6533cfba81323ac78d0aeb0371b1d7b89938e04c319148961513fb",
+            "tag": "56aabbde47ab2c53db48703033f8ca68"
+        },
+        "outputs": {
+            "plaintext": "97dcbacd70a678cfaed13c942cf920e851ec3e6fb1f6c6eb95f1c965fb1a13"
+        },
+        "debug_information": {
+            "test_description": "(Wycheproof) Associated data of 16 bytes with plaintext of 31 bytes."
+        }
+    }
+}
