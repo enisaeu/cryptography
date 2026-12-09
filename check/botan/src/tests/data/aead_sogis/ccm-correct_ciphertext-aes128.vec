@@ -1,0 +1,308 @@
+Correct = true
+[AES-128/CCM]
+
+Correct = true
+# Test 1
+# Description: (Wycheproof) Associated data of 0 bytes with plaintext of 0 bytes.
+Key = bedcfb5a011ebc84600fcb296c15af0d
+Nonce = 438a547a94ea88dce46c6c85
+AD = 
+In = 
+Out = 25d1a38495a7dea45bda049705627d10
+
+# Test 2
+# Description: (Wycheproof) Associated data of 0 bytes with plaintext of 1 bytes.
+Key = 384ea416ac3c2f51a76e7d8226346d4e
+Nonce = b30c084727ad1c592ac21d12
+AD = 
+In = 35
+Out = d76be3fd13b7065afc19e3b8a3b96b39fb
+
+# Test 3
+# Description: (Wycheproof) Associated data of 0 bytes with plaintext of 8 bytes.
+Key = cae31cd9f55526eb038241fc44cac1e5
+Nonce = b5e006ded553110e6dc56529
+AD = 
+In = d10989f2c52e94ad
+Out = e64d0b64ebb381ec25409c795d491d804e583917227b73c7
+
+# Test 4
+# Description: (Wycheproof) Associated data of 0 bytes with plaintext of 16 bytes.
+Key = ffdf4228361ea1f8165852136b3480f7
+Nonce = 0e1666f2dc652f7708fb8f0d
+AD = 
+In = 25b12e28ac0ef6ead0226a3b2288c800
+Out = aaf596fa5b00aaac27700146aec932a9848b6735d32c96e4a0532bcdfaf33582
+
+# Test 5
+# Description: (Wycheproof) Associated data of 0 bytes with plaintext of 17 bytes.
+Key = c15ed227dd2e237ecd087eaaaad19ea4
+Nonce = 965ff6643116ac1443a2dec7
+AD = 
+In = fee62fde973fe025ad6b322dcdf3c63fc7
+Out = 0333df2a86d7f094dd8bce75da6c38c5c1417da29df85a1d134feee8aa35569081
+
+# Test 6
+# Description: (Wycheproof) Associated data of 0 bytes with plaintext of 24 bytes.
+Key = a8ee11b26d7ceb7f17eaa1e4b83a2cf6
+Nonce = fbbc04fd6e025b7193eb57f6
+AD = 
+In = c08f085e6a9e0ef3636280c11ecfadf0c1e72919ffc17eaf
+Out = fcaaa38feda3aca975ac76553c3e7ef36b887a8c4d8241f9c2c6dcaeaeb9f38a3a42d2f4e8a17de4
+
+# Test 7
+# Description: (Wycheproof) Associated data of 0 bytes with plaintext of 31 bytes.
+Key = 1655bf662f7ee685615701fd3779d628
+Nonce = 42b51388f6f9047a2a994575
+AD = 
+In = 857b2f6cd608c9cea0246c740caa4ca19c5f1c7d71cb9273f0d8c8bb65b70a
+Out = b3fb66d3f2cb7590ad5ef5604813c125020ee3d791cb0ec67eb5eb86709b6b155577b98a811e45324616043997bc03
+
+# Test 8
+# Description: (Wycheproof) Associated data of 0 bytes with plaintext of 33 bytes.
+Key = 3fd50741ec47ddbfc2fc090975d154f0
+Nonce = eef1a6e651321852f0b25a31
+AD = 
+In = d6f6a9a24db6a7a6176d4362639c4fd77f70f3e089dd940086e12a9becbaf97f82
+Out = 532694bb2851ea7f3bdd37c4e806be5b953ea79d08100e74af3fa67eca8890db289e1acee688848bca454c6d04753d3c7d
+
+# Test 9
+# Description: (Wycheproof) Associated data of 0 bytes with plaintext of 66 bytes.
+Key = 42e38abef2dd7573248c5aefb3ecca54
+Nonce = 064b3cfbe04d94d4d5c19b30
+AD = 
+In = 2c763b9ec84903bcbb8aec15e678a3a955e4870edbf62d9d3c81c4f9ed6154877875779ca33cce8f73a55ca7af1d8d817fc6baac00ef962c5a0da339ce81427a3d59
+Out = 4ca01b5b2a5e57bcc1a4b7f63f049dc477e3ee2e5c268efb346ff95b7dcd67f86ed0f11bb17c1dd7fb511d2f37b9684550c0d84be0f10030ccc4e0de5b74ef92ea54c5a57dd6fa16aa9de8de20e6bd321396
+
+# Test 10
+# Description: (Wycheproof) Associated data of 8 bytes with plaintext of 0 bytes.
+Key = 59ab7ec1c02bb206af5a9131f1134311
+Nonce = 5508f5cea197386986d92dbe
+AD = a43d39f78a2e9a8a
+In = 
+Out = 09ec70faae333537a7314929ddfb525b
+
+# Test 11
+# Description: (Wycheproof) Associated data of 8 bytes with plaintext of 16 bytes.
+Key = 9415f925bcb41dc25e86c826dbc8bf68
+Nonce = bdffaa763b916ff0ee3f3ce4
+AD = 705d676cd8a94451
+In = feb36167eafc02c8e2bd6e13817686ba
+Out = 08db327a88be7b48f430fd7bfccdf502b7c249f810adacf99abded1f3b9130f2
+
+# Test 12
+# Description: (Wycheproof) Associated data of 8 bytes with plaintext of 17 bytes.
+Key = d97c9b043bdccfd59491a995e78f1696
+Nonce = ef423240358830df915506a3
+AD = 3ddba7b3ab69c8b2
+In = f047594a5cffda64303a80b2fa6a957169
+Out = e0caf2a9d50f70ecaa43b4a287c3b34a99cff4c61882b413b686ff35b63a3a73de
+
+# Test 13
+# Description: (Wycheproof) Associated data of 1 bytes with plaintext of 0 bytes.
+Key = 16be38c05c7bc5c68ee6203871799240
+Nonce = acca8ae916119e49d87c33a7
+AD = 28
+In = 
+Out = 217d40efd972701fcc33df5362e1ea9c
+
+# Test 14
+# Description: (Wycheproof) Associated data of 2 bytes with plaintext of 0 bytes.
+Key = 7c89680b4bca11a64314f4cac57a95df
+Nonce = 07c8ef981bea995257d3d65a
+AD = b8e8
+In = 
+Out = dea636ded8b9ef2a08ffdf58a05b7871
+
+# Test 15
+# Description: (Wycheproof) Associated data of 7 bytes with plaintext of 0 bytes.
+Key = 439fd5c3b76587d5a601ba6ef8fad214
+Nonce = ed1d316d0834d174c1b5b438
+AD = eae252f42d2c71
+In = 
+Out = e8530426cbabf63633ff373159247e38
+
+# Test 16
+# Description: (Wycheproof) Associated data of 15 bytes with plaintext of 0 bytes.
+Key = 1a44f3550688fddbc1e5041dc98952c0
+Nonce = 5d2904298f668ba95eaa1797
+AD = d55908958b70abee81054cdf3d3df5
+In = 
+Out = 5c71b4f069cfa13b7634db4b13e7be7d
+
+# Test 17
+# Description: (Wycheproof) Associated data of 16 bytes with plaintext of 0 bytes.
+Key = 7db6d8e58e3c552a644520aa805e2f48
+Nonce = e98693e9f6632d115b5d5a74
+AD = 6fc1ca24e69786aa26bfb5d46ef8cb56
+In = 
+Out = b9a8a6d461a441fbd5bb6a8ac0d47e9d
+
+# Test 18
+# Description: (Wycheproof) Associated data of 17 bytes with plaintext of 0 bytes.
+Key = de6ed169d396cfb7378e892c7faf1d5d
+Nonce = efc1870282e77ca8063f1beb
+AD = eedf6e776ad37dc610825a6168e21356c2
+In = 
+Out = 0d650a974ebea22fed077d229e0c9e65
+
+# Test 19
+# Description: (Wycheproof) Associated data of 31 bytes with plaintext of 0 bytes.
+Key = 6cf09599181c07aeb21d7820bf706595
+Nonce = 4c4c525a8c7ee6879aefa79e
+AD = bd913967db07b9eb5907f0be71ce886c41ff923c296c0ef3f704e98f649e59
+In = 
+Out = 806e48e7d452b63b6126f576efbdf4c4
+
+# Test 20
+# Description: (Wycheproof) Associated data of 32 bytes with plaintext of 0 bytes.
+Key = ef35b5c797bb6beedb513ba3d8aebd25
+Nonce = 0576a1017ac00e49110c4cac
+AD = a386d5c44de8c6a5063adf5ba9f0b75e9ad1f239a530dd76d797554d7b037d7d
+In = 
+Out = 6966a1cf5729332b26fd3e3850b74865
+
+# Test 21
+# Description: (Wycheproof) Associated data of 65 bytes with plaintext of 0 bytes.
+Key = 649f3dfddbf1af6087674568e2e6d7c3
+Nonce = 6ca6f87b7a8584df4f4687b9
+AD = 35312ca23e4eb36cb0a66c6f386b8ec29f6d11e82fbfcaadfd6cbc9b59d51a6c0270868274d91f60978d1f0f37280930d3fdcb3e90ea461eccc83fa0d975548816
+In = 
+Out = 3daa0003de384d78443ffd3a5ea48179
+
+# Test 22
+# Description: (Wycheproof) Associated data of 1 bytes with plaintext of 16 bytes.
+Key = a5b5b6bae45b741fe4663890098f326a
+Nonce = 4bad10c6d84fd43fd13ad36f
+AD = 30
+In = 127b150080ec0bc7704e26f4ab11abb6
+Out = 75e6ffcb6114833b67cd93bdf2c22b55c90e18eaf810b7bcefe7a526b1783b20
+
+# Test 23
+# Description: (Wycheproof) Associated data of 2 bytes with plaintext of 16 bytes.
+Key = 0cecb9f512932d68e2c7c0bc4bd621c8
+Nonce = 2186a3091237adae83540e24
+AD = 743e
+In = 437aeb94d842283ba57bb758e3d229f0
+Out = 646cef72906e2b8f69ac3134b496598e9dab1ee9314a0430abf54c37c88c790f
+
+# Test 24
+# Description: (Wycheproof) Associated data of 7 bytes with plaintext of 16 bytes.
+Key = a3fd2fdcce8a63bfe4eb2db7e42adbe1
+Nonce = 690e7ad1e05d0d4ab4552cf7
+AD = ab91ec8cc73373
+In = be0231b5c7861f0af7b6381479d25b77
+Out = a884f769fcc727839d59711fa3cb5ee0f2017e3bd10bb1b43fdcc0feeffc9c68
+
+# Test 25
+# Description: (Wycheproof) Associated data of 15 bytes with plaintext of 16 bytes.
+Key = 55e04c122780be52ed9328928039008c
+Nonce = 0c908e58cddad69dea1a32c3
+AD = 25591707c004f506f4b51e85e29f6a
+In = 26eb70672eef03667b34cc7d0df05872
+Out = 89166dcd7d74a445dfd3526c5180d8258b8ed5f97a168881c3b6efe91cfe7043
+
+# Test 26
+# Description: (Wycheproof) Associated data of 16 bytes with plaintext of 16 bytes.
+Key = 5f0a1b5f8f8673d566ec7f54e7dca4f2
+Nonce = c30968c967e53505621628db
+AD = c07092d799dac2b4c05fbddd04743c34
+In = f6538476daf04524cf134309dd84e187
+Out = 2315110f7ec64e7a23e5a762822f71abdc7b12fa2dbfbdc6d85faa77a2eb767e
+
+# Test 27
+# Description: (Wycheproof) Associated data of 17 bytes with plaintext of 16 bytes.
+Key = 671a70e883fb0611dffd0b1dd9b8cca2
+Nonce = a51c37f467893c1608e56274
+AD = 3ea12d80f40f34f812479d2ecc13d2d6df
+In = 3baf3edf04dc0c97aae081cdeb08021d
+Out = 5d5630fc728ffb08ce693f7299e6728b00023f11a023c0786c105fe4c003af6e
+
+# Test 28
+# Description: (Wycheproof) Associated data of 31 bytes with plaintext of 16 bytes.
+Key = 20bbf74c1e63982c472c4743569e4c84
+Nonce = 459fc7c004bf46323a02d846
+AD = 4f2285ce3dafa528c694a5272d3b7b929097db398772653bd9bbbdb3b2c8e1
+In = 6db50992e8fbbee15d4979d3e322dacd
+Out = 8703e44697138c58532d97ee99231d94f14c2f39a4871a4a16c42f6fe878deef
+
+# Test 29
+# Description: (Wycheproof) Associated data of 32 bytes with plaintext of 16 bytes.
+Key = 63f03172505d90e94900125cb8a4b0dd
+Nonce = 52c20979cdaaade573dba650
+AD = 5189ea6f39b2a78c0202fdff146c5cc6bdc7491d4786f80c6c6aef65634c05da
+In = 602c98997ee03fd11ce00e92de193977
+Out = 5590155f3e701b4a960989d0251bac65fd6a2c9273d124b5553be42e78931465
+
+# Test 30
+# Description: (Wycheproof) Associated data of 65 bytes with plaintext of 16 bytes.
+Key = 5bf008f6f27cc21f5ae82fb7907b1d92
+Nonce = 580af48bc1108604d5551343
+AD = 482da24bb4fb9eaa0dbf403733597f5b3ee8338b5d09a1d6f9070bb069264abbcacc5657aa6353f179d1bb4c7fa00526789eaf08e0da258cbdb39e9877c68b4a75
+In = ca89d6ae284afb6792cd894e07aa8336
+Out = 1b89c6bcddefbe9233ee4093468a5f61a49c7747dad42df6d729a01f4c50cf34
+
+# Test 31
+# Description: (Wycheproof) Associated data of 0 bytes with plaintext of 0 bytes.
+Key = 30d8692eb3b62db6144f74ee9dec5296
+Nonce = fe9f6fb4415cfb4189f9c76d
+AD = 
+In = 
+Out = 804f915fc7fea2ca7d8baf1350c5227b
+
+# Test 32
+# Description: (Wycheproof) Associated data of 16 bytes with plaintext of 0 bytes.
+Key = 21517fd9ebfd387dff2a0c0518ab8267
+Nonce = 61f6c4ec9e2091d4a031804a
+AD = 76d332ba081b3d3cfba271167ba108cd
+In = 
+Out = 2cc4b905a4d39e35d4beaebded9b5966
+
+# Test 33
+# Description: (Wycheproof) Associated data of 0 bytes with plaintext of 16 bytes.
+Key = a716f931c8f9d977f7da8573bc65f2bf
+Nonce = 91773659adac8f12e5526316
+AD = 
+In = 9c98038c5e8d1af597b3b9188b3624fb
+Out = 99ae76cfff552ce37b210e26e810787c2bdab5e6f008b0cc751d5b067487eb2b
+
+# Test 34
+# Description: (Wycheproof) Associated data of 16 bytes with plaintext of 16 bytes.
+Key = 875b0b4a84150524eb1f50f9d8de1388
+Nonce = fdc5014ed1ad706129d57322
+AD = 35a6d9829c8449c4402e385cc5c6fe98
+In = 2f575dfb2dbe9d238de576fc63e4ac32
+Out = 3469c3ff738aa32aacc1ac48d89b1d75fa68720a3171a54c4b3690bffde7b610
+
+# Test 35
+# Description: (Wycheproof) Associated data of 0 bytes with plaintext of 17 bytes.
+Key = d6298fff67dba1ec250308e0bc5f4fae
+Nonce = d96f9bbbfa14e9616c458df5
+AD = 
+In = 8eeb4445a34c81fdbc478b83df71116ce6
+Out = 476869a3ddb386bf42478d0c84179045be9136d994daa22ead4d0827e5825001ac
+
+# Test 36
+# Description: (Wycheproof) Associated data of 16 bytes with plaintext of 17 bytes.
+Key = e3d3ec41f28eb35fb53f5fa91804e051
+Nonce = 89d270fc8b583bc631cefd39
+AD = 3d2f458c67c5b6c794b1f12dad409e0f
+In = 847acf521995b33f8bc474c8befbca3bb2
+Out = 28aaec53493cd6252cf6410ed141bdafb747bf3e16c227ca11fd68a16d407c2cc3
+
+# Test 37
+# Description: (Wycheproof) Associated data of 0 bytes with plaintext of 31 bytes.
+Key = faf36a66f8e54f2fb2a02f3a30f0180b
+Nonce = 2ffa982a4784797cf46b07ab
+AD = 
+In = 50a59edc01b7bd0db6ec43fe23f72e70ed4d42337ab1926cc6956aa44dbebf
+Out = a789907aeb2344f025b1b426c9dee52b106ff2110cb200cfb85aea60fddf6a722e5c450c5ed9492859a3236a220f76
+
+# Test 38
+# Description: (Wycheproof) Associated data of 16 bytes with plaintext of 31 bytes.
+Key = 2c9b9ff47d742c4ab224e9ca1ed57c4c
+Nonce = 917962caf3932441c259282f
+AD = 72175bdfdb4a23e97fdcbd263baf4316
+In = b542c2f3f81670ddf74f15184ab7de17e057cde9eef92babdb837500774c19
+Out = 320ae0c11e92d10d5bf5485c854b2d8f6318e33f16b520cffd35ada381c967a4866908e664ee140c6ae2b9d2ab8416
+

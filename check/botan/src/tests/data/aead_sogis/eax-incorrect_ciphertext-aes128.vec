@@ -1,0 +1,220 @@
+Correct = false
+[AES-128/EAX]
+
+Correct = false
+# Test 1
+# Description: (Wycheproof) Flipped bit 0 in tag
+Key = 000102030405060708090a0b0c0d0e0f
+Nonce = 505152535455565758595a5b5c5d5e5f
+AD = 
+In = 202122232425262728292a2b2c2d2e2f
+Out = 29a0914fec4bef54babf6613a9f9cd70e70e7c5013a6dbf25298b1929bc356a7
+
+# Test 2
+# Description: (Wycheproof) Flipped bit 1 in tag
+Key = 000102030405060708090a0b0c0d0e0f
+Nonce = 505152535455565758595a5b5c5d5e5f
+AD = 
+In = 202122232425262728292a2b2c2d2e2f
+Out = 29a0914fec4bef54babf6613a9f9cd70e40e7c5013a6dbf25298b1929bc356a7
+
+# Test 3
+# Description: (Wycheproof) Flipped bit 7 in tag
+Key = 000102030405060708090a0b0c0d0e0f
+Nonce = 505152535455565758595a5b5c5d5e5f
+AD = 
+In = 202122232425262728292a2b2c2d2e2f
+Out = 29a0914fec4bef54babf6613a9f9cd70660e7c5013a6dbf25298b1929bc356a7
+
+# Test 4
+# Description: (Wycheproof) Flipped bit 8 in tag
+Key = 000102030405060708090a0b0c0d0e0f
+Nonce = 505152535455565758595a5b5c5d5e5f
+AD = 
+In = 202122232425262728292a2b2c2d2e2f
+Out = 29a0914fec4bef54babf6613a9f9cd70e60f7c5013a6dbf25298b1929bc356a7
+
+# Test 5
+# Description: (Wycheproof) Flipped bit 31 in tag
+Key = 000102030405060708090a0b0c0d0e0f
+Nonce = 505152535455565758595a5b5c5d5e5f
+AD = 
+In = 202122232425262728292a2b2c2d2e2f
+Out = 29a0914fec4bef54babf6613a9f9cd70e60e7cd013a6dbf25298b1929bc356a7
+
+# Test 6
+# Description: (Wycheproof) Flipped bit 32 in tag
+Key = 000102030405060708090a0b0c0d0e0f
+Nonce = 505152535455565758595a5b5c5d5e5f
+AD = 
+In = 202122232425262728292a2b2c2d2e2f
+Out = 29a0914fec4bef54babf6613a9f9cd70e60e7c5012a6dbf25298b1929bc356a7
+
+# Test 7
+# Description: (Wycheproof) Flipped bit 33 in tag
+Key = 000102030405060708090a0b0c0d0e0f
+Nonce = 505152535455565758595a5b5c5d5e5f
+AD = 
+In = 202122232425262728292a2b2c2d2e2f
+Out = 29a0914fec4bef54babf6613a9f9cd70e60e7c5011a6dbf25298b1929bc356a7
+
+# Test 8
+# Description: (Wycheproof) Flipped bit 63 in tag
+Key = 000102030405060708090a0b0c0d0e0f
+Nonce = 505152535455565758595a5b5c5d5e5f
+AD = 
+In = 202122232425262728292a2b2c2d2e2f
+Out = 29a0914fec4bef54babf6613a9f9cd70e60e7c5013a6db725298b1929bc356a7
+
+# Test 9
+# Description: (Wycheproof) Flipped bit 64 in tag
+Key = 000102030405060708090a0b0c0d0e0f
+Nonce = 505152535455565758595a5b5c5d5e5f
+AD = 
+In = 202122232425262728292a2b2c2d2e2f
+Out = 29a0914fec4bef54babf6613a9f9cd70e60e7c5013a6dbf25398b1929bc356a7
+
+# Test 10
+# Description: (Wycheproof) Flipped bit 71 in tag
+Key = 000102030405060708090a0b0c0d0e0f
+Nonce = 505152535455565758595a5b5c5d5e5f
+AD = 
+In = 202122232425262728292a2b2c2d2e2f
+Out = 29a0914fec4bef54babf6613a9f9cd70e60e7c5013a6dbf2d298b1929bc356a7
+
+# Test 11
+# Description: (Wycheproof) Flipped bit 77 in tag
+Key = 000102030405060708090a0b0c0d0e0f
+Nonce = 505152535455565758595a5b5c5d5e5f
+AD = 
+In = 202122232425262728292a2b2c2d2e2f
+Out = 29a0914fec4bef54babf6613a9f9cd70e60e7c5013a6dbf252b8b1929bc356a7
+
+# Test 12
+# Description: (Wycheproof) Flipped bit 80 in tag
+Key = 000102030405060708090a0b0c0d0e0f
+Nonce = 505152535455565758595a5b5c5d5e5f
+AD = 
+In = 202122232425262728292a2b2c2d2e2f
+Out = 29a0914fec4bef54babf6613a9f9cd70e60e7c5013a6dbf25298b0929bc356a7
+
+# Test 13
+# Description: (Wycheproof) Flipped bit 96 in tag
+Key = 000102030405060708090a0b0c0d0e0f
+Nonce = 505152535455565758595a5b5c5d5e5f
+AD = 
+In = 202122232425262728292a2b2c2d2e2f
+Out = 29a0914fec4bef54babf6613a9f9cd70e60e7c5013a6dbf25298b1929ac356a7
+
+# Test 14
+# Description: (Wycheproof) Flipped bit 97 in tag
+Key = 000102030405060708090a0b0c0d0e0f
+Nonce = 505152535455565758595a5b5c5d5e5f
+AD = 
+In = 202122232425262728292a2b2c2d2e2f
+Out = 29a0914fec4bef54babf6613a9f9cd70e60e7c5013a6dbf25298b19299c356a7
+
+# Test 15
+# Description: (Wycheproof) Flipped bit 103 in tag
+Key = 000102030405060708090a0b0c0d0e0f
+Nonce = 505152535455565758595a5b5c5d5e5f
+AD = 
+In = 202122232425262728292a2b2c2d2e2f
+Out = 29a0914fec4bef54babf6613a9f9cd70e60e7c5013a6dbf25298b1921bc356a7
+
+# Test 16
+# Description: (Wycheproof) Flipped bit 120 in tag
+Key = 000102030405060708090a0b0c0d0e0f
+Nonce = 505152535455565758595a5b5c5d5e5f
+AD = 
+In = 202122232425262728292a2b2c2d2e2f
+Out = 29a0914fec4bef54babf6613a9f9cd70e60e7c5013a6dbf25298b1929bc356a6
+
+# Test 17
+# Description: (Wycheproof) Flipped bit 121 in tag
+Key = 000102030405060708090a0b0c0d0e0f
+Nonce = 505152535455565758595a5b5c5d5e5f
+AD = 
+In = 202122232425262728292a2b2c2d2e2f
+Out = 29a0914fec4bef54babf6613a9f9cd70e60e7c5013a6dbf25298b1929bc356a5
+
+# Test 18
+# Description: (Wycheproof) Flipped bit 126 in tag
+Key = 000102030405060708090a0b0c0d0e0f
+Nonce = 505152535455565758595a5b5c5d5e5f
+AD = 
+In = 202122232425262728292a2b2c2d2e2f
+Out = 29a0914fec4bef54babf6613a9f9cd70e60e7c5013a6dbf25298b1929bc356e7
+
+# Test 19
+# Description: (Wycheproof) Flipped bit 127 in tag
+Key = 000102030405060708090a0b0c0d0e0f
+Nonce = 505152535455565758595a5b5c5d5e5f
+AD = 
+In = 202122232425262728292a2b2c2d2e2f
+Out = 29a0914fec4bef54babf6613a9f9cd70e60e7c5013a6dbf25298b1929bc35627
+
+# Test 20
+# Description: (Wycheproof) Flipped bits 0 and 64 in tag
+Key = 000102030405060708090a0b0c0d0e0f
+Nonce = 505152535455565758595a5b5c5d5e5f
+AD = 
+In = 202122232425262728292a2b2c2d2e2f
+Out = 29a0914fec4bef54babf6613a9f9cd70e70e7c5013a6dbf25398b1929bc356a7
+
+# Test 21
+# Description: (Wycheproof) Flipped bits 31 and 63 in tag
+Key = 000102030405060708090a0b0c0d0e0f
+Nonce = 505152535455565758595a5b5c5d5e5f
+AD = 
+In = 202122232425262728292a2b2c2d2e2f
+Out = 29a0914fec4bef54babf6613a9f9cd70e60e7cd013a6db725298b1929bc356a7
+
+# Test 22
+# Description: (Wycheproof) Flipped bits 63 and 127 in tag
+Key = 000102030405060708090a0b0c0d0e0f
+Nonce = 505152535455565758595a5b5c5d5e5f
+AD = 
+In = 202122232425262728292a2b2c2d2e2f
+Out = 29a0914fec4bef54babf6613a9f9cd70e60e7c5013a6db725298b1929bc35627
+
+# Test 23
+# Description: (Wycheproof) all bits of tag flipped
+Key = 000102030405060708090a0b0c0d0e0f
+Nonce = 505152535455565758595a5b5c5d5e5f
+AD = 
+In = 202122232425262728292a2b2c2d2e2f
+Out = 29a0914fec4bef54babf6613a9f9cd7019f183afec59240dad674e6d643ca958
+
+# Test 24
+# Description: (Wycheproof) Tag changed to all zero
+Key = 000102030405060708090a0b0c0d0e0f
+Nonce = 505152535455565758595a5b5c5d5e5f
+AD = 
+In = 202122232425262728292a2b2c2d2e2f
+Out = 29a0914fec4bef54babf6613a9f9cd7000000000000000000000000000000000
+
+# Test 25
+# Description: (Wycheproof) tag changed to all 1
+Key = 000102030405060708090a0b0c0d0e0f
+Nonce = 505152535455565758595a5b5c5d5e5f
+AD = 
+In = 202122232425262728292a2b2c2d2e2f
+Out = 29a0914fec4bef54babf6613a9f9cd70ffffffffffffffffffffffffffffffff
+
+# Test 26
+# Description: (Wycheproof) msbs changed in tag
+Key = 000102030405060708090a0b0c0d0e0f
+Nonce = 505152535455565758595a5b5c5d5e5f
+AD = 
+In = 202122232425262728292a2b2c2d2e2f
+Out = 29a0914fec4bef54babf6613a9f9cd70668efcd093265b72d21831121b43d627
+
+# Test 27
+# Description: (Wycheproof) lsbs changed in tag
+Key = 000102030405060708090a0b0c0d0e0f
+Nonce = 505152535455565758595a5b5c5d5e5f
+AD = 
+In = 202122232425262728292a2b2c2d2e2f
+Out = 29a0914fec4bef54babf6613a9f9cd70e70f7d5112a7daf35399b0939ac257a6
+
