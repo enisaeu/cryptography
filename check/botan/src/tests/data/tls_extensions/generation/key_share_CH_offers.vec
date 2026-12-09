@@ -1,0 +1,60 @@
+# KeyShareClientHello (variant of KeyShare extension) consists of:
+#     - Client Key Share Length (2 bytes)
+#     - vector of KeyShareEntry:
+#           - Group (2 bytes)
+#           - Key Exchange Length (2 bytes)
+#           - Key Exchange (vector of bytes[Key Exchange Length])
+#
+# Groups               - The list of groups to be supported
+# Offered_Groups (opt) - The list of groups to be offered in key exchange
+# Rng_Data             - Pool of random number generator output (for key generation)
+# Expected_Content     - The expected serialized output of the Key_Share extension
+#
+# Note: secp256r1 should always come last! If it finds an RNG that is still seeded after key generation,
+#       it will opportunistically pull additional data for some blinding mechanism. That would otherwise
+#       screw up the test case.
+
+[key_share_CH_offers]
+
+# INDIVIDUAL GROUPS (supported and offered)
+
+Groups           = x25519
+Rng_Data         = 49af42ba7f7994852d713ef2784bcbcaa7911de26adc5642cb634540e7ea5005
+Expected_Content = 0024001d002099381de560e4bd43d23d8e435a7dbafeb3c06e51c13cae4d5413691e529aaf2c
+
+Groups           = secp256r1
+Rng_Data         = 49af42ba7f7994852d713ef2784bcbcaa7911de26adc5642cb634540e7ea5005
+Expected_Content = 0045001700410486E8631CECD233F133F6FC99156D8BB504DB91DEC753C31AEA8AEC3C874221653C986F7B1D00FD4EBFD3F48BCC2CDE3E9C94442B4F53BF2F906B3ECEE6EA12F0
+
+# OFFER LESS GROUPS THAN SUPPORTED
+
+Groups           = secp256r1 x25519
+Offered_Groups   = secp256r1
+Rng_Data         = 49af42ba7f7994852d713ef2784bcbcaa7911de26adc5642cb634540e7ea5005
+Expected_Content = 0045001700410486E8631CECD233F133F6FC99156D8BB504DB91DEC753C31AEA8AEC3C874221653C986F7B1D00FD4EBFD3F48BCC2CDE3E9C94442B4F53BF2F906B3ECEE6EA12F0
+
+Groups           = secp256r1 x25519
+Offered_Groups   = x25519
+Rng_Data         = 49af42ba7f7994852d713ef2784bcbcaa7911de26adc5642cb634540e7ea5005
+Expected_Content = 0024001d002099381de560e4bd43d23d8e435a7dbafeb3c06e51c13cae4d5413691e529aaf2c
+
+# OFFER MULTIPLE GROUPS (implicitly supported)
+
+Groups           = x25519 secp256r1
+Rng_Data         = 49af42ba7f7994852d713ef2784bcbcaa7911de26adc5642cb634540e7ea500549af42ba7f7994852d713ef2784bcbcaa7911de26adc5642cb634540e7ea5005
+Expected_Content = 0069001d002099381de560e4bd43d23d8e435a7dbafeb3c06e51c13cae4d5413691e529aaf2c001700410486E8631CECD233F133F6FC99156D8BB504DB91DEC753C31AEA8AEC3C874221653C986F7B1D00FD4EBFD3F48BCC2CDE3E9C94442B4F53BF2F906B3ECEE6EA12F0
+
+# OFFER GROUPS THAT ARE NOT SUPPORTED
+# expected: unsupported groups are silently ignored 
+
+Groups           = secp256r1 x25519
+Offered_Groups   = x25519 secp384r1
+Rng_Data         = 49af42ba7f7994852d713ef2784bcbcaa7911de26adc5642cb634540e7ea5005
+Expected_Content = 0024001d002099381de560e4bd43d23d8e435a7dbafeb3c06e51c13cae4d5413691e529aaf2c
+
+# MAKE NO OFFERS
+
+Groups           = x25519 secp256r1
+Offered_Groups   = none
+Rng_Data         = 
+Expected_Content = 0000
