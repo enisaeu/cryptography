@@ -1,0 +1,110 @@
+{
+    "test 0001": {
+        "debug_information": {
+            "decrypted_blocks": "0d05ce4b5c866489e63b7dc91a0b48bf8100000000000000",
+            "test_description": "The byte number 0 (starting from the left) of the padding is incorrect."
+        },
+        "inputs": {
+            "ciphertext": "c211c820e249ad8aa2ead56a7d4688f47ccd5d4e4118d939",
+            "iv": "e684815b8a205abf",
+            "key": "274a2b45a8568bb46b760c32deefe59cdacdb13465"
+        },
+        "outputs": {}
+    },
+    "test 0002": {
+        "debug_information": {
+            "decrypted_blocks": "0d05ce4b5c866489e63b7dc91a0b48bf8001000000000000",
+            "test_description": "The byte number 1 (starting from the left) of the padding is incorrect."
+        },
+        "inputs": {
+            "ciphertext": "c211c820e249ad8aa2ead56a7d4688f459bae2ecdc7adfc5",
+            "iv": "e684815b8a205abf",
+            "key": "274a2b45a8568bb46b760c32deefe59cdacdb13465"
+        },
+        "outputs": {}
+    },
+    "test 0003": {
+        "debug_information": {
+            "decrypted_blocks": "0d05ce4b5c866489e63b7dc91a0b48bf8000010000000000",
+            "test_description": "The byte number 2 (starting from the left) of the padding is incorrect."
+        },
+        "inputs": {
+            "ciphertext": "c211c820e249ad8aa2ead56a7d4688f43f19124137863864",
+            "iv": "e684815b8a205abf",
+            "key": "274a2b45a8568bb46b760c32deefe59cdacdb13465"
+        },
+        "outputs": {}
+    },
+    "test 0004": {
+        "debug_information": {
+            "decrypted_blocks": "0d05ce4b5c866489e63b7dc91a0b48bf8000000100000000",
+            "test_description": "The byte number 3 (starting from the left) of the padding is incorrect."
+        },
+        "inputs": {
+            "ciphertext": "c211c820e249ad8aa2ead56a7d4688f4474536fdaa1ea61b",
+            "iv": "e684815b8a205abf",
+            "key": "274a2b45a8568bb46b760c32deefe59cdacdb13465"
+        },
+        "outputs": {}
+    },
+    "test 0005": {
+        "debug_information": {
+            "decrypted_blocks": "0d05ce4b5c866489e63b7dc91a0b48bf8000000001000000",
+            "test_description": "The byte number 4 (starting from the left) of the padding is incorrect."
+        },
+        "inputs": {
+            "ciphertext": "c211c820e249ad8aa2ead56a7d4688f4ce6990124363de34",
+            "iv": "e684815b8a205abf",
+            "key": "274a2b45a8568bb46b760c32deefe59cdacdb13465"
+        },
+        "outputs": {}
+    },
+    "test 0006": {
+        "debug_information": {
+            "decrypted_blocks": "0d05ce4b5c866489e63b7dc91a0b48bf8000000000010000",
+            "test_description": "The byte number 5 (starting from the left) of the padding is incorrect."
+        },
+        "inputs": {
+            "ciphertext": "c211c820e249ad8aa2ead56a7d4688f4dc072ecf26941aca",
+            "iv": "e684815b8a205abf",
+            "key": "274a2b45a8568bb46b760c32deefe59cdacdb13465"
+        },
+        "outputs": {}
+    },
+    "test 0007": {
+        "debug_information": {
+            "decrypted_blocks": "0d05ce4b5c866489e63b7dc91a0b48bf8000000000000100",
+            "test_description": "The byte number 6 (starting from the left) of the padding is incorrect."
+        },
+        "inputs": {
+            "ciphertext": "c211c820e249ad8aa2ead56a7d4688f4601c55aa44a2ec32",
+            "iv": "e684815b8a205abf",
+            "key": "274a2b45a8568bb46b760c32deefe59cdacdb13465"
+        },
+        "outputs": {}
+    },
+    "test 0008": {
+        "debug_information": {
+            "decrypted_blocks": "0d05ce4b5c866489e63b7dc91a0b48bf8000000000000001",
+            "test_description": "The byte number 7 (starting from the left) of the padding is incorrect."
+        },
+        "inputs": {
+            "ciphertext": "c211c820e249ad8aa2ead56a7d4688f408eda00bd80b7626",
+            "iv": "e684815b8a205abf",
+            "key": "274a2b45a8568bb46b760c32deefe59cdacdb13465"
+        },
+        "outputs": {}
+    },
+    "test 0009": {
+        "debug_information": {
+            "decrypted_blocks": "0000000000000000",
+            "test_description": "The decrypted blocks are formed of zero bytes. This is to test a possible overflow when all bytes are tested against the byte 0x80 or a byte different from 0x00."
+        },
+        "inputs": {
+            "ciphertext": "f83acbf337dca15b",
+            "iv": "31807411d7d84bf2",
+            "key": "589b9adfbf8e9e0faf2ca1b869bf9f604fa569b33b"
+        },
+        "outputs": {}
+    }
+}
