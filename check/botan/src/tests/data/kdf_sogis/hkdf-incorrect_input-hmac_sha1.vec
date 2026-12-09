@@ -1,0 +1,27 @@
+[HKDF(HMAC(SHA-160))]
+
+Correct = false
+# Test 1
+# Description: invalid output size
+Salt = 96b2e11fe817e1e40fba8aa5083cd490482b2abe
+Label = f3fecf4736e28862
+Secret = 7727bdfb91621dcd4ca5e8cea6b4e2eb
+Size = 5101
+Output = 
+
+# Test 2
+# Description: invalid output size
+Salt = cfe7614e2db108b12f077ff8e58e2b80718d981e
+Label = 26a8336ac6218c2b
+Secret = 7b5b2acc573537f4bbcca4bb02d06c902803ead7
+Size = 5101
+Output = 
+
+# Test 3
+# Description: invalid output size
+Salt = aac161c03b3d3cf4d94072a48fd6ca3619510888
+Label = 9824a5f84186c0ea
+Secret = ac106eababe3b8fcdfe44ed3f332695aa50833d5d110632b4215a86f9f4ceebb
+Size = 5101
+Output = 
+
