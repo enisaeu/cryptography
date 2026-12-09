@@ -1,0 +1,139 @@
+[AES-256/CBC-CS/NoPadding]
+
+Valid = 1
+# Test 1
+# Description: 16-byte long message to encrypt.
+# Decrypted blocks: c08a41e477ef97d80a691ef2d4c91522
+Key = e0d526c6f5fe8edd2a1711d56eb2b64d21318a444479a9b9414bdcffd4c2d11d
+Nonce = 079299c73f038a7d4a74d41df0751f31
+Plaintext = c08a41e477ef97d80a691ef2d4c91522
+Ciphertext = ad2f04a86c6701aca5986ffb5e35f5da
+
+# Test 2
+# Description: 17-byte long message to encrypt.
+# Decrypted blocks: 6015f9fb5678a9527813966c418e3a0405
+Key = e0d526c6f5fe8edd2a1711d56eb2b64d21318a444479a9b9414bdcffd4c2d11d
+Nonce = 079299c73f038a7d4a74d41df0751f31
+Plaintext = 6015f9fb5678a9527813966c418e3a0405
+Ciphertext = a9d7af5e09993b66c9ef2d4cc3946f5732
+
+# Test 3
+# Description: 18-byte long message to encrypt.
+# Decrypted blocks: 86454bdf5d3d1225c820811b2f915dc82bc1
+Key = e0d526c6f5fe8edd2a1711d56eb2b64d21318a444479a9b9414bdcffd4c2d11d
+Nonce = 079299c73f038a7d4a74d41df0751f31
+Plaintext = 86454bdf5d3d1225c820811b2f915dc82bc1
+Ciphertext = 1f9ac327a7f58491ec183f4dce7ae09726ce
+
+# Test 4
+# Description: 19-byte long message to encrypt.
+# Decrypted blocks: a91ec246f05e6b622d9ade5e16a3c2d4f52b77
+Key = e0d526c6f5fe8edd2a1711d56eb2b64d21318a444479a9b9414bdcffd4c2d11d
+Nonce = 079299c73f038a7d4a74d41df0751f31
+Plaintext = a91ec246f05e6b622d9ade5e16a3c2d4f52b77
+Ciphertext = 2e54c5a44a62faa11a57f510dff9df3e5e007a
+
+# Test 5
+# Description: 20-byte long message to encrypt.
+# Decrypted blocks: 0a4ea55d9e239647c34875a6b65c89d83801d2f2
+Key = e0d526c6f5fe8edd2a1711d56eb2b64d21318a444479a9b9414bdcffd4c2d11d
+Nonce = 079299c73f038a7d4a74d41df0751f31
+Plaintext = 0a4ea55d9e239647c34875a6b65c89d83801d2f2
+Ciphertext = 238a608b752f8039daf128117a7ff0b69def295f
+
+# Test 6
+# Description: 21-byte long message to encrypt.
+# Decrypted blocks: ab80fbf3b4cc6d54e8b9dfa79ee24ae1b83d31d798
+Key = e0d526c6f5fe8edd2a1711d56eb2b64d21318a444479a9b9414bdcffd4c2d11d
+Nonce = 079299c73f038a7d4a74d41df0751f31
+Plaintext = ab80fbf3b4cc6d54e8b9dfa79ee24ae1b83d31d798
+Ciphertext = f83ff49938f8a6b2c157a85dd1208c1e382e626d91
+
+# Test 7
+# Description: 22-byte long message to encrypt.
+# Decrypted blocks: 40f5979f1bfad826968da157cc547b49c8a37bbcac3e
+Key = e0d526c6f5fe8edd2a1711d56eb2b64d21318a444479a9b9414bdcffd4c2d11d
+Nonce = 079299c73f038a7d4a74d41df0751f31
+Plaintext = 40f5979f1bfad826968da157cc547b49c8a37bbcac3e
+Ciphertext = cced977c6de12b4f2803280a3e8252e35981554cdbaf
+
+# Test 8
+# Description: 23-byte long message to encrypt.
+# Decrypted blocks: f349536f45d9e21edb05843caca945bd6293daa3bdbdc2
+Key = e0d526c6f5fe8edd2a1711d56eb2b64d21318a444479a9b9414bdcffd4c2d11d
+Nonce = 079299c73f038a7d4a74d41df0751f31
+Plaintext = f349536f45d9e21edb05843caca945bd6293daa3bdbdc2
+Ciphertext = bc1a08508f5b60de4fc11a36d7e094df6c0e254256d877
+
+# Test 9
+# Description: 24-byte long message to encrypt.
+# Decrypted blocks: b0e7bde880d44f0c4aef85934b4b1f8c6f6130dd3f149004
+Key = e0d526c6f5fe8edd2a1711d56eb2b64d21318a444479a9b9414bdcffd4c2d11d
+Nonce = 079299c73f038a7d4a74d41df0751f31
+Plaintext = b0e7bde880d44f0c4aef85934b4b1f8c6f6130dd3f149004
+Ciphertext = 7936b05f54b0e98f63d341fb4378cf34369a214e429bd7e0
+
+# Test 10
+# Description: 25-byte long message to encrypt.
+# Decrypted blocks: 0a7fcab952f69660c41ac5448c229328831332d6ea15061aab
+Key = e0d526c6f5fe8edd2a1711d56eb2b64d21318a444479a9b9414bdcffd4c2d11d
+Nonce = 079299c73f038a7d4a74d41df0751f31
+Plaintext = 0a7fcab952f69660c41ac5448c229328831332d6ea15061aab
+Ciphertext = 740cdf68323c0adc1d5c6e32e1035e36295b8ed52c0c258e94
+
+# Test 11
+# Description: 26-byte long message to encrypt.
+# Decrypted blocks: f9a3aa9a2b3f98e0f35b5968dbb351a11debfa63d5d37d0ec2fe
+Key = e0d526c6f5fe8edd2a1711d56eb2b64d21318a444479a9b9414bdcffd4c2d11d
+Nonce = 079299c73f038a7d4a74d41df0751f31
+Plaintext = f9a3aa9a2b3f98e0f35b5968dbb351a11debfa63d5d37d0ec2fe
+Ciphertext = da785d24dc865ff15912e2a000124ab3ec7fc3e69eeac1a7b220
+
+# Test 12
+# Description: 27-byte long message to encrypt.
+# Decrypted blocks: 2e4347808c0a1028c89466e926d6481b75acff8a5defff3b1158eb
+Key = e0d526c6f5fe8edd2a1711d56eb2b64d21318a444479a9b9414bdcffd4c2d11d
+Nonce = 079299c73f038a7d4a74d41df0751f31
+Plaintext = 2e4347808c0a1028c89466e926d6481b75acff8a5defff3b1158eb
+Ciphertext = 7fd7fcb5dbe2aebad3195d1d4f0e569825ebe9c3418f6894fda94a
+
+# Test 13
+# Description: 28-byte long message to encrypt.
+# Decrypted blocks: 90c57662836f9ad0855d789739da0454a89c511a9411f5f78ed29a9f
+Key = e0d526c6f5fe8edd2a1711d56eb2b64d21318a444479a9b9414bdcffd4c2d11d
+Nonce = 079299c73f038a7d4a74d41df0751f31
+Plaintext = 90c57662836f9ad0855d789739da0454a89c511a9411f5f78ed29a9f
+Ciphertext = 4a242df643ed5f750cc93c3fc0c26054b88ede52cacfb981267c015f
+
+# Test 14
+# Description: 29-byte long message to encrypt.
+# Decrypted blocks: 9052bea238e80d0d051577a9f52df372dddad3631a90139c57836743ad
+Key = e0d526c6f5fe8edd2a1711d56eb2b64d21318a444479a9b9414bdcffd4c2d11d
+Nonce = 079299c73f038a7d4a74d41df0751f31
+Plaintext = 9052bea238e80d0d051577a9f52df372dddad3631a90139c57836743ad
+Ciphertext = 1aa2213800a39e5e656d11efa73939f163b31050ff6cad8bc3bd75b0ea
+
+# Test 15
+# Description: 30-byte long message to encrypt.
+# Decrypted blocks: d7d4e56b31752550b0fed31dc420b33b8a592ecccd75a566c7bf6f494246
+Key = e0d526c6f5fe8edd2a1711d56eb2b64d21318a444479a9b9414bdcffd4c2d11d
+Nonce = 079299c73f038a7d4a74d41df0751f31
+Plaintext = d7d4e56b31752550b0fed31dc420b33b8a592ecccd75a566c7bf6f494246
+Ciphertext = f6b20c1e93e94fcda44ed07d9e1d1564d101653a0319b85b7c852645fb84
+
+# Test 16
+# Description: 31-byte long message to encrypt.
+# Decrypted blocks: 7b4491cd8a4a1451373c20128991da1229142aeb3e105293a41e0cceb33937
+Key = e0d526c6f5fe8edd2a1711d56eb2b64d21318a444479a9b9414bdcffd4c2d11d
+Nonce = 079299c73f038a7d4a74d41df0751f31
+Plaintext = 7b4491cd8a4a1451373c20128991da1229142aeb3e105293a41e0cceb33937
+Ciphertext = 337966856323f021051369c839c339fa74e83bffdba676a7a6a8a8316af981
+
+# Test 17
+# Description: 32-byte long message to encrypt.
+# Decrypted blocks: 326800a2b46b5d2cd857c5b886a539bc8dae9addd368c717db9fd499c34034ae
+Key = e0d526c6f5fe8edd2a1711d56eb2b64d21318a444479a9b9414bdcffd4c2d11d
+Nonce = 079299c73f038a7d4a74d41df0751f31
+Plaintext = 326800a2b46b5d2cd857c5b886a539bc8dae9addd368c717db9fd499c34034ae
+Ciphertext = 08e4fc4a6482430c4b3907fa24ad885131c30512c45747b7bde4280553a60fdf
+

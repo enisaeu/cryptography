@@ -1,0 +1,139 @@
+[AES-192/CBC-CS/NoPadding]
+
+Valid = 1
+# Test 1
+# Description: 16-byte long message to encrypt.
+# Decrypted blocks: a1f41b17f269b23785b0762e7d793e4d
+Key = 4f68636f5adeb52c5ab10aa9ee3b49d7c677dae35dab8b68
+Nonce = ad145d9c142d2e58e81ecaab10751c09
+Plaintext = a1f41b17f269b23785b0762e7d793e4d
+Ciphertext = 97988d86afdf7e39b7450352216c3cdc
+
+# Test 2
+# Description: 17-byte long message to encrypt.
+# Decrypted blocks: e4647b2469f24a1d900490cb9bb8b87cee
+Key = 4f68636f5adeb52c5ab10aa9ee3b49d7c677dae35dab8b68
+Nonce = ad145d9c142d2e58e81ecaab10751c09
+Plaintext = e4647b2469f24a1d900490cb9bb8b87cee
+Ciphertext = 93326e374f223c671df8382dd4b8b768a8
+
+# Test 3
+# Description: 18-byte long message to encrypt.
+# Decrypted blocks: 4bee296888bb54671bf396c7cb81b28d1b74
+Key = 4f68636f5adeb52c5ab10aa9ee3b49d7c677dae35dab8b68
+Nonce = ad145d9c142d2e58e81ecaab10751c09
+Plaintext = 4bee296888bb54671bf396c7cb81b28d1b74
+Ciphertext = cc95972d1879fa7e411a602922a24529b20e
+
+# Test 4
+# Description: 19-byte long message to encrypt.
+# Decrypted blocks: 34e1bd4613277ee7c549126116e1a4ffeda742
+Key = 4f68636f5adeb52c5ab10aa9ee3b49d7c677dae35dab8b68
+Nonce = ad145d9c142d2e58e81ecaab10751c09
+Plaintext = 34e1bd4613277ee7c549126116e1a4ffeda742
+Ciphertext = df06238b4a65bfb0fac98220a1496f936c32e3
+
+# Test 5
+# Description: 20-byte long message to encrypt.
+# Decrypted blocks: f885aa210a9556af3e72774793d706483897bbf4
+Key = 4f68636f5adeb52c5ab10aa9ee3b49d7c677dae35dab8b68
+Nonce = ad145d9c142d2e58e81ecaab10751c09
+Plaintext = f885aa210a9556af3e72774793d706483897bbf4
+Ciphertext = 2789901dfbbe18894cc45cf49814333059b92d6d
+
+# Test 6
+# Description: 21-byte long message to encrypt.
+# Decrypted blocks: b7484347ad675e64454181f405826ac83f80adf092
+Key = 4f68636f5adeb52c5ab10aa9ee3b49d7c677dae35dab8b68
+Nonce = ad145d9c142d2e58e81ecaab10751c09
+Plaintext = b7484347ad675e64454181f405826ac83f80adf092
+Ciphertext = bb4d2bd7f527c6ff4dd715f9ef25fff84066bff4cf
+
+# Test 7
+# Description: 22-byte long message to encrypt.
+# Decrypted blocks: 517fba4d7572af8c9ee39625d54f6af0637a9a13ba25
+Key = 4f68636f5adeb52c5ab10aa9ee3b49d7c677dae35dab8b68
+Nonce = ad145d9c142d2e58e81ecaab10751c09
+Plaintext = 517fba4d7572af8c9ee39625d54f6af0637a9a13ba25
+Ciphertext = 2c62e7cfe4ce354b2ef6717d4155887031be51e22dbe
+
+# Test 8
+# Description: 23-byte long message to encrypt.
+# Decrypted blocks: 772e83bca39f0c3e1b7636b67de1062e80f295562e0ec6
+Key = 4f68636f5adeb52c5ab10aa9ee3b49d7c677dae35dab8b68
+Nonce = ad145d9c142d2e58e81ecaab10751c09
+Plaintext = 772e83bca39f0c3e1b7636b67de1062e80f295562e0ec6
+Ciphertext = 9b3f2b20267d6c5c4280038b43e97fda6e4f88a89105ec
+
+# Test 9
+# Description: 24-byte long message to encrypt.
+# Decrypted blocks: d5c6ddff509f088c83f422d19d92d02b4da7646af7fbede9
+Key = 4f68636f5adeb52c5ab10aa9ee3b49d7c677dae35dab8b68
+Nonce = ad145d9c142d2e58e81ecaab10751c09
+Plaintext = d5c6ddff509f088c83f422d19d92d02b4da7646af7fbede9
+Ciphertext = 8c77eeb752d58219943b73edcec9286f460bada68eecd865
+
+# Test 10
+# Description: 25-byte long message to encrypt.
+# Decrypted blocks: ffa2ac1f8afb2ddfe3ec2b96ee6758131436b12e183325a2bc
+Key = 4f68636f5adeb52c5ab10aa9ee3b49d7c677dae35dab8b68
+Nonce = ad145d9c142d2e58e81ecaab10751c09
+Plaintext = ffa2ac1f8afb2ddfe3ec2b96ee6758131436b12e183325a2bc
+Ciphertext = 57bc79724c36668fdb723c8af59391fe77fd4692638a88448e
+
+# Test 11
+# Description: 26-byte long message to encrypt.
+# Decrypted blocks: 7333237c8a07a401ec886b01bf06041cc89bd121646c43a3fd36
+Key = 4f68636f5adeb52c5ab10aa9ee3b49d7c677dae35dab8b68
+Nonce = ad145d9c142d2e58e81ecaab10751c09
+Plaintext = 7333237c8a07a401ec886b01bf06041cc89bd121646c43a3fd36
+Ciphertext = 0cb2f1a4cc0fcd216914f929c1c13fa832a93679c1ee0697c458
+
+# Test 12
+# Description: 27-byte long message to encrypt.
+# Decrypted blocks: a9c629486c62ccd1e5c1585054a8b3b51c00d9f7662916088f3d6b
+Key = 4f68636f5adeb52c5ab10aa9ee3b49d7c677dae35dab8b68
+Nonce = ad145d9c142d2e58e81ecaab10751c09
+Plaintext = a9c629486c62ccd1e5c1585054a8b3b51c00d9f7662916088f3d6b
+Ciphertext = 3e62a5af9f6b232f7816672aab5302f5850b767abd6e8aca13c08b
+
+# Test 13
+# Description: 28-byte long message to encrypt.
+# Decrypted blocks: 69b4e21bf78138568c25d13d6a08ece2e0ade91380eadf9fa39dbdb8
+Key = 4f68636f5adeb52c5ab10aa9ee3b49d7c677dae35dab8b68
+Nonce = ad145d9c142d2e58e81ecaab10751c09
+Plaintext = 69b4e21bf78138568c25d13d6a08ece2e0ade91380eadf9fa39dbdb8
+Ciphertext = 8750223276a48973ce5533189cf85b9fa45061c3453563b1c1d5e36d
+
+# Test 14
+# Description: 29-byte long message to encrypt.
+# Decrypted blocks: d035d4f40ca4d29073d0120bce8d20c5cd040ad68b9c30bd85b4bbda58
+Key = 4f68636f5adeb52c5ab10aa9ee3b49d7c677dae35dab8b68
+Nonce = ad145d9c142d2e58e81ecaab10751c09
+Plaintext = d035d4f40ca4d29073d0120bce8d20c5cd040ad68b9c30bd85b4bbda58
+Ciphertext = d8b0e0a3f3b8a3de0caca37ae59062646778691fb45139063e33c7ac57
+
+# Test 15
+# Description: 30-byte long message to encrypt.
+# Decrypted blocks: 7d856f575ca3b8edb999cb61e3f8357a5781d4999b1cc6d557e75ed876e8
+Key = 4f68636f5adeb52c5ab10aa9ee3b49d7c677dae35dab8b68
+Nonce = ad145d9c142d2e58e81ecaab10751c09
+Plaintext = 7d856f575ca3b8edb999cb61e3f8357a5781d4999b1cc6d557e75ed876e8
+Ciphertext = 185157d0eb44e3fb0234d12bf02f97ab58a9d9b7255dca82b7515f3237fc
+
+# Test 16
+# Description: 31-byte long message to encrypt.
+# Decrypted blocks: 00c7118876fdab8c1f704469c2e33875ff107147b56177e86a65192e164398
+Key = 4f68636f5adeb52c5ab10aa9ee3b49d7c677dae35dab8b68
+Nonce = ad145d9c142d2e58e81ecaab10751c09
+Plaintext = 00c7118876fdab8c1f704469c2e33875ff107147b56177e86a65192e164398
+Ciphertext = b86d9842bf3b603373f3f29c94401b0228c56d47dace8540d29970f67b485c
+
+# Test 17
+# Description: 32-byte long message to encrypt.
+# Decrypted blocks: 752879777992e05ecf086209146caaaec11056e13ce667817321e08ff2c75e0b
+Key = 4f68636f5adeb52c5ab10aa9ee3b49d7c677dae35dab8b68
+Nonce = ad145d9c142d2e58e81ecaab10751c09
+Plaintext = 752879777992e05ecf086209146caaaec11056e13ce667817321e08ff2c75e0b
+Ciphertext = 3e348962a421080b7135031723951b7982edce8c965fd3016b958e43bfaf7e90
+

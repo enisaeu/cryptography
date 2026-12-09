@@ -1,0 +1,75 @@
+[TripleDES/CBC-CS/NoPadding]
+
+Valid = 1
+# Test 1
+# Description: 8-byte long message to encrypt.
+# Decrypted blocks: 7580befb6772b646
+Key = 5a902b962ed790c3449f3a7147c3c0d7b75f28470cbb2744
+Nonce = 20bc72a371a11eb3
+Plaintext = 7580befb6772b646
+Ciphertext = 51eb1a2ccad70e9b
+
+# Test 2
+# Description: 9-byte long message to encrypt.
+# Decrypted blocks: c8f0a57d532cbfb04f
+Key = 5a902b962ed790c3449f3a7147c3c0d7b75f28470cbb2744
+Nonce = 20bc72a371a11eb3
+Plaintext = c8f0a57d532cbfb04f
+Ciphertext = 1288825b4f391af8a5
+
+# Test 3
+# Description: 10-byte long message to encrypt.
+# Decrypted blocks: af892afc51853b43e214
+Key = 5a902b962ed790c3449f3a7147c3c0d7b75f28470cbb2744
+Nonce = 20bc72a371a11eb3
+Plaintext = af892afc51853b43e214
+Ciphertext = 693790ba6dcb9f8cc6dc
+
+# Test 4
+# Description: 11-byte long message to encrypt.
+# Decrypted blocks: 1bba113de4f7b7837edaa6
+Key = 5a902b962ed790c3449f3a7147c3c0d7b75f28470cbb2744
+Nonce = 20bc72a371a11eb3
+Plaintext = 1bba113de4f7b7837edaa6
+Ciphertext = 99bf392940c645673d4524
+
+# Test 5
+# Description: 12-byte long message to encrypt.
+# Decrypted blocks: 508078ea8937422fcb10d529
+Key = 5a902b962ed790c3449f3a7147c3c0d7b75f28470cbb2744
+Nonce = 20bc72a371a11eb3
+Plaintext = 508078ea8937422fcb10d529
+Ciphertext = 16727066f796eef510200cfa
+
+# Test 6
+# Description: 13-byte long message to encrypt.
+# Decrypted blocks: 0065b34032a0b24072a254d6a0
+Key = 5a902b962ed790c3449f3a7147c3c0d7b75f28470cbb2744
+Nonce = 20bc72a371a11eb3
+Plaintext = 0065b34032a0b24072a254d6a0
+Ciphertext = 246979809a900e573d3b878935
+
+# Test 7
+# Description: 14-byte long message to encrypt.
+# Decrypted blocks: 86570b12fd5815bcd32af4b50e5a
+Key = 5a902b962ed790c3449f3a7147c3c0d7b75f28470cbb2744
+Nonce = 20bc72a371a11eb3
+Plaintext = 86570b12fd5815bcd32af4b50e5a
+Ciphertext = 079ca542021ff2251de630de26b0
+
+# Test 8
+# Description: 15-byte long message to encrypt.
+# Decrypted blocks: 5f237d9e1047bdb8b0f2b479282813
+Key = 5a902b962ed790c3449f3a7147c3c0d7b75f28470cbb2744
+Nonce = 20bc72a371a11eb3
+Plaintext = 5f237d9e1047bdb8b0f2b479282813
+Ciphertext = a8f612d47ae51b9561921aa625bc58
+
+# Test 9
+# Description: 16-byte long message to encrypt.
+# Decrypted blocks: 8e4d125b4935cc4734319fab23e02949
+Key = 5a902b962ed790c3449f3a7147c3c0d7b75f28470cbb2744
+Nonce = 20bc72a371a11eb3
+Plaintext = 8e4d125b4935cc4734319fab23e02949
+Ciphertext = 145ff8c5acecf1b89a6dffa5773683e9
+

@@ -1,0 +1,75 @@
+[TripleDES/CBC/OneAndZeros]
+
+Valid = 0
+# Test 1
+# Description: The byte number 0 (starting from the left) of the padding is incorrect.
+# Decrypted blocks: 0d05ce4b5c866489e63b7dc91a0b48bf8100000000000000
+Key = 27a58b695a425a17b435ddc0c3967bdee4cf3659db88d1ca
+Nonce = e684815b8a205abf
+Plaintext = 
+Ciphertext = c211c820e249ad8aa2ead56a7d4688f47ccd5d4e4118d939
+
+# Test 2
+# Description: The byte number 1 (starting from the left) of the padding is incorrect.
+# Decrypted blocks: 0d05ce4b5c866489e63b7dc91a0b48bf8001000000000000
+Key = 27a58b695a425a17b435ddc0c3967bdee4cf3659db88d1ca
+Nonce = e684815b8a205abf
+Plaintext = 
+Ciphertext = c211c820e249ad8aa2ead56a7d4688f459bae2ecdc7adfc5
+
+# Test 3
+# Description: The byte number 2 (starting from the left) of the padding is incorrect.
+# Decrypted blocks: 0d05ce4b5c866489e63b7dc91a0b48bf8000010000000000
+Key = 27a58b695a425a17b435ddc0c3967bdee4cf3659db88d1ca
+Nonce = e684815b8a205abf
+Plaintext = 
+Ciphertext = c211c820e249ad8aa2ead56a7d4688f43f19124137863864
+
+# Test 4
+# Description: The byte number 3 (starting from the left) of the padding is incorrect.
+# Decrypted blocks: 0d05ce4b5c866489e63b7dc91a0b48bf8000000100000000
+Key = 27a58b695a425a17b435ddc0c3967bdee4cf3659db88d1ca
+Nonce = e684815b8a205abf
+Plaintext = 
+Ciphertext = c211c820e249ad8aa2ead56a7d4688f4474536fdaa1ea61b
+
+# Test 5
+# Description: The byte number 4 (starting from the left) of the padding is incorrect.
+# Decrypted blocks: 0d05ce4b5c866489e63b7dc91a0b48bf8000000001000000
+Key = 27a58b695a425a17b435ddc0c3967bdee4cf3659db88d1ca
+Nonce = e684815b8a205abf
+Plaintext = 
+Ciphertext = c211c820e249ad8aa2ead56a7d4688f4ce6990124363de34
+
+# Test 6
+# Description: The byte number 5 (starting from the left) of the padding is incorrect.
+# Decrypted blocks: 0d05ce4b5c866489e63b7dc91a0b48bf8000000000010000
+Key = 27a58b695a425a17b435ddc0c3967bdee4cf3659db88d1ca
+Nonce = e684815b8a205abf
+Plaintext = 
+Ciphertext = c211c820e249ad8aa2ead56a7d4688f4dc072ecf26941aca
+
+# Test 7
+# Description: The byte number 6 (starting from the left) of the padding is incorrect.
+# Decrypted blocks: 0d05ce4b5c866489e63b7dc91a0b48bf8000000000000100
+Key = 27a58b695a425a17b435ddc0c3967bdee4cf3659db88d1ca
+Nonce = e684815b8a205abf
+Plaintext = 
+Ciphertext = c211c820e249ad8aa2ead56a7d4688f4601c55aa44a2ec32
+
+# Test 8
+# Description: The byte number 7 (starting from the left) of the padding is incorrect.
+# Decrypted blocks: 0d05ce4b5c866489e63b7dc91a0b48bf8000000000000001
+Key = 27a58b695a425a17b435ddc0c3967bdee4cf3659db88d1ca
+Nonce = e684815b8a205abf
+Plaintext = 
+Ciphertext = c211c820e249ad8aa2ead56a7d4688f408eda00bd80b7626
+
+# Test 9
+# Description: The decrypted blocks are formed of zero bytes. This is to test a possible overflow when all bytes are tested against the byte 0x80 or a byte different from 0x00.
+# Decrypted blocks: 0000000000000000
+Key = 594de75afafc3a3c0fd7ca951bc3a67e9fb112f5564dcc77
+Nonce = 31807411d7d84bf2
+Plaintext = 
+Ciphertext = f83acbf337dca15b
+

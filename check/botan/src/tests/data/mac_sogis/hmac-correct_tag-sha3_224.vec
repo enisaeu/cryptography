@@ -1,0 +1,201 @@
+[HMAC(SHA-3(224))]
+
+Correct = true
+# Test 1
+# Description: (Wycheproof) empty message
+Key = 7eef1e40253350eb9307cc6bd8ab8df434bc2faf7095e45b50ffdd64
+In = 
+Out = f2aa17e549253ac51a9332c5c2390fc0c5003c40bed255df439c3d05
+
+# Test 2
+# Description: (Wycheproof) short message
+Key = 8648ee936c6ebc5ae4bb48c1139a54e3ac5d897beec492dc4d740752
+In = 2e
+Out = e4bbe7b3a8f173736a1b1e58283040bd20090a772ba1d1fa1f0f02ce
+
+# Test 3
+# Description: (Wycheproof) short message
+Key = 2297d78cc45faf9b885b36ac80205cc08e1b730f264f23f4edbbb406
+In = 329f
+Out = ec7ef165239a3eea8ea6310c9b98f33aa036175be706fc0186a86ef9
+
+# Test 4
+# Description: (Wycheproof) short message
+Key = 0361a904f7cbd107a617614ab69d11208ee6d423b3ae90e2bb6d7e54
+In = e6e765
+Out = fcbcf9840d73b4143fbc2a988b801bea0212049e615dd0e5fd823b0a
+
+# Test 5
+# Description: (Wycheproof) short message
+Key = 264a8d2128e8fd0972d9acc66dc275b1286beeb0aff7ce8e97c7b96c
+In = 25838e50
+Out = edffc65c657d16730fe63bb6326ab7fd4366596ed6a62c26ae43d3d8
+
+# Test 6
+# Description: (Wycheproof) short message
+Key = 6dde8828f09b7aa981082aa116fca3b7341721c0440803f52cc9732e
+In = be81602da7
+Out = 6b349764a2d6cc6cc8ecdbbb2526d7cb9acfe2abe7057dae3755ad20
+
+# Test 7
+# Description: (Wycheproof) short message
+Key = 3ba156ffdc55d155bd085105aca64d13044db60c82cf2cd9d61d098f
+In = 69c76c8937a0
+Out = f0a6bc996be079f62c2c6a73337ce50013a05180a876d3363e07f12a
+
+# Test 8
+# Description: (Wycheproof) short message
+Key = 9c2739bae2a863fb0236466ba3408f4eec8d43206d56bb7aa2f8f75e
+In = aaf4c9146db948
+Out = a473dd1d6f34fb1cf2586d1bb5a414d232e7dcc7397a1ef1735fb46f
+
+# Test 9
+# Description: (Wycheproof) short message
+Key = 31d9cae2c3df064018209b121f9e883976ea757942ecda9d92fdadfd
+In = b844289529206f5a
+Out = 2e44f4d141c338a4c882be2c8d326dda3ab53dcb02536a2096392726
+
+# Test 10
+# Description: (Wycheproof) short message
+Key = 89a1b9e9004444c1d4e967570c21a05512d3f618ec168fc3e13ea5a2
+In = 6b42eb6d84e90c70c2
+Out = 56a078272a84a7dd98d9fd2551679b308f2ca0b8a31ec90448ffc2e4
+
+# Test 11
+# Description: (Wycheproof) short message
+Key = 4398731752fd7af1db86ebccbee0ad65eb5faf00ace6c9aa35441faa
+In = 1ae2e7d917c48026570d
+Out = 37e090b83d12e0663c9ea9037ed32ab67afbfe43783669e6f57544e4
+
+# Test 12
+# Description: (Wycheproof) short message
+Key = 339460d6bb26ca60ebcef10c38587b9e575c398491782ccf9e8f6803
+In = ca03eb4f37536b2377738e
+Out = ab81ecca201e69b7a6c11102943d141157865b6884b67da7593b6953
+
+# Test 13
+# Description: (Wycheproof) short message
+Key = 025f8380d10b8207b3623e4a90f79c3e753b1be6a35b88b68330a40c
+In = e57daef9ede4e915c3a9eece
+Out = a22d2b3586b2f574eb65798f18a04e763935c88be53963a2e904838a
+
+# Test 14
+# Description: (Wycheproof) short message
+Key = 0bdc5f51f8a1a35d75554be70efbcdf51e54f30fa4696f727431941f
+In = cc3dd1eb0690f7af09ad408f9c
+Out = 96d7cc8bae498a3345b05d399b126162e156920eddca40e6f488f5bc
+
+# Test 15
+# Description: (Wycheproof) short message
+Key = 5ada97d90a74a7d4a68c5464fff25a9b7fa2e75d6acf0a59f143a2e9
+In = 3fe4ede158af108e09f543e14ab7
+Out = c5c07816701eecfa1d61b5c11ed9ed1d11ec495f711ec9752e6787ba
+
+# Test 16
+# Description: (Wycheproof) short message
+Key = 007afe6b7c0701c30cb76b431afa3510c8b31d21cfe0bbaa5289cd08
+In = c2cf80005c591c1f737369fcc212f0
+Out = fb651bc4f41ab50d88849739529199519e33e948635e246235c81af3
+
+# Test 17
+# Description: (Wycheproof) 
+Key = 26491168a32ce8cbc4c0cd64107e4fcc432f07d59c992862e1e55b1e
+In = 15e51091b4f424ba1fdecb5e2fba11f6
+Out = 6ca3ae8f244120dee0b4c1d4db3dbed42564c04206fb47cfded97662
+
+# Test 18
+# Description: (Wycheproof) 
+Key = 6978b6c134dd6949832d65e4cb9c1e1dc36beae4a134907c80da0f44
+In = 6641d834b3fbfdb5d178007801f7b4e7b1
+Out = fffc90de02cf66f6c9dc4272faf6b5cdcb165b3295add1b359f504cd
+
+# Test 19
+# Description: (Wycheproof) 
+Key = 9f9fb280adf12e739548b1d676cb794d685b9104e63b619b055cb60f
+In = 91513dd6de40a1c23f8d1eb0ab8f5ea6f6835506ec750894
+Out = c49f485f16bbc63695ee3e5221d8b3dfda5b85aa461dbe925e44d18d
+
+# Test 20
+# Description: (Wycheproof) 
+Key = 3b1b16e6dd2e69559dbeb964e10fc94c068471b2374d3a2d24d2d466
+In = 8ecd55b56c668dcb8e8b1efd699c0e4a464204d29af140f87d3f5075495378a3
+Out = 9d849dee727eed22ae379f5bbd3f77a0f35d88f8f39a753013bdd4d0
+
+# Test 21
+# Description: (Wycheproof) long message
+Key = fc296398845063e661bdf36ff3615926eaccbf06947cd31e6677f710
+In = 62bd0ad75d64c554cb2cc109c6e4019fc601c61cabdf99f8de871edc17a301b4c1f55a15ed66f91eb4666dd08bc59c
+Out = 74dd2a6644c4ee035ae39ad8ff88c93003eeadb7ddc3042e69975816
+
+# Test 22
+# Description: (Wycheproof) long message
+Key = 6c98d1feafff9861351966bc6ed19ed467f9dc767fa0df6b56955554
+In = e99d51a1d9a25c5842501a5383133578c8debe501581b1610f7575519bbd26f01ab7cbe069bfd5df3699a2fea5b461a3
+Out = 66f22e75e9cb458aab043c45ac3914e51d4cb6bc4c9c9bc376b566d9
+
+# Test 23
+# Description: (Wycheproof) long message
+Key = 42a164f94e33d574118e0f8c938bbc2874bab219ee7a179f21e13b02
+In = e895639631f8b5d48e3ce00eb310bf129976ffced96a6f30a09d6ac1c291f73e93690526d86cc4d1a8e21c11f5a8979308
+Out = bf5f90d12aa12812778beea4cebe1972c715a04d90aa651f95fe58d2
+
+# Test 24
+# Description: (Wycheproof) long message
+Key = c1b5b91210667e72aa510346e1811358815a3330c5ed27a695c39451
+In = bf1086c3ea8b8840418c690c92152c73a6730bd1a0210c8b1d25c43a2193e739684f04a25a52cc305599f22ba6f70c8ed00d10b914a9522a25e06c471ebca2ff1bb4fa6799b85122020978dfa66ef12ed26ad38331b26eaf591afceac96d8c771eae50fb7f46242337dd0029f4813b53
+Out = 37d74bbc46661f0e2819bf745b136ab9a2ac5833b0b53ec4e25fc59a
+
+# Test 25
+# Description: (Wycheproof) long message
+Key = 4f09d14d40e475b68288c080668ebb1bc8c6be3191f6664d91a23fcd
+In = ae8b6ecc219b368d22fb596e42652d0bffee0b20d69cfd089ce3dc9303ba2f054ccaf5f5147c7968a028b140f5e3c9274eae2afc61c3bb6298dc598df77dec1cd2dd84212693b082b8132ad0f0b19f66db69fa7f6bf352b4feac724ce048440d2a42b44d53bb62fe2ab25f7f54bedf9ce7ddafd8e09330dacc6d52ee9b65f5
+Out = 8cf86ed44adb37c55b7a9be866b89b8fec1d772050b5424a5fa890d2
+
+# Test 26
+# Description: (Wycheproof) long message
+Key = 613f414cd94130bb8a6243e12eccd90836808428b4a7177867934da0
+In = f696b9063b64816a45064f48ca05ffe4d5cc3d0b3beb0dd4057b6ada994969bf039bfbb72ce197101cc4e4b3959b3702f045afb7fb3113c997606dcaf2aaab31e02ac6ee597dfc0f9143d0effedc9ae7ea10e7ddb1db860a91afec62c48ed9c0a6c10b4da1de748caf7f7a5e01799ac57090daf4e3352fe859c5131c205d262d
+Out = 0c8165ba519c38c931095d5d4cd13c8fb3035252896f26c058167fe0
+
+# Test 27
+# Description: (Wycheproof) long message
+Key = 5b88275307aaf691a0cf0c51f50553dda972d14f8afff98e62c2d972
+In = 57e4efbde1ce9fee2e29db19dfc6ba3bcb17f33765af7f20133bbd1910d542145c7def187a304517b8d8954454a90a717f67f9c8cc587965fd9b43f41ecc50b3458d8ce9f66b475f1eaef4a29ba89a3d58e5011c92acd1536fcd18abec29411b389b64f7f344777ed6deae32127abaa69a50ba22a11d6e59354f2ff0e3c3e3293cdc335411cf55b180bab59da36903a6fba91df34d2aadf7017ff49a4fbd73c9c74469f225dafc0a0c7048c2b824cc0cba8cad8aced11b8cdac3243cdb5b654f7a15ce2014e92ee287d06904d778512a1b1f5ec0c9b090b9ab439c44266b6be3d6a98947d26d079e4f7e849f3c6d93de98624e6c5f53ec02dbd368bc24a300
+Out = 9c62c309977641be25ede8f7cd227df71bbf1514d26c0df5ff3adfe7
+
+# Test 28
+# Description: (Wycheproof) short key
+Key = 77b0de54e893642caeac34bfd1ab
+In = 
+Out = ec98a3472919934900eccd3e0ec3ed6b9def6f324b02fd35e1938194
+
+# Test 29
+# Description: (Wycheproof) short key
+Key = 7346c7e4b118b24e51f4512f906a
+In = 506d4faf624f92965aa6b5c01e0c80a8
+Out = 09a4d9759d544b73bfd7a663adf5b13c0499073d861f9e1adea5df83
+
+# Test 30
+# Description: (Wycheproof) short key
+Key = caa864179f66e826a0ef3b5edbe3
+In = 73f64253706ce6b5094c24ee012ece9ac2495283dcd8c7f1114e81e4587d8ea4
+Out = 36db20b14b79d6294c9817d1aba325644f58526a1cda8f6f493711c3
+
+# Test 31
+# Description: (Wycheproof) long key
+Key = cfa639656cd49f8d70f0b1a5a056ab4fc0aeeebc91338d067f36c47b6012dc8d856b8abcc4e1abffc910aeaee21b4d366e907488ffd0ca55b36a621aee0b2e9f0c
+In = 
+Out = 75138f920397e8dc25abff1bbb844fb26a05f39f9456cf7157968b2b
+
+# Test 32
+# Description: (Wycheproof) long key
+Key = b36d3d47a4585b401fc64c98eff56243d4da78863063d814e88f370b92576406d447fcf3d129a1ede57ddc56ea3a0a1f100105a95e83138cdf45ecf2a5992acf90
+In = 15c75a64b04d097af2371af380079eb8
+Out = 0419e735f2ed98f26ef36f15c320a92512a4c3a53383d255464b70da
+
+# Test 33
+# Description: (Wycheproof) long key
+Key = cf78b991382db5e8666ccb2333fb672179b10a75cf9e5a7699ae640005e19772ef6499a3bc97f12e58e835bb0017bb3b2e64c6ab44a0d619dfa0363484d1c991e2
+In = f661e598f180f25dc6dd76db8a9e0e4c9c272b9665a6b1756560c723b8e08595
+Out = ca4610a8d081fc133fe6657700af54ee66fcda80f4bce0d4be110b51
+

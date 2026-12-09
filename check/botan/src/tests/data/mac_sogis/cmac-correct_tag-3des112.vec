@@ -1,0 +1,201 @@
+[CMAC(TripleDES)]
+
+Correct = true
+# Test 1
+# Description: Message containing 0 bytes.
+Key = ebf09966c6b4b821358ea00696cc7221
+In = 
+Out = ccc57347a61f7bad
+
+# Test 2
+# Description: Message containing 1 bytes.
+Key = ebf09966c6b4b821358ea00696cc7221
+In = 90
+Out = 9eeb4b3d99204cd8
+
+# Test 3
+# Description: Message containing 2 bytes.
+Key = ebf09966c6b4b821358ea00696cc7221
+In = 4e0c
+Out = 5f3236c6373ee250
+
+# Test 4
+# Description: Message containing 3 bytes.
+Key = ebf09966c6b4b821358ea00696cc7221
+In = 754d16
+Out = fe9ece3198ba0aa5
+
+# Test 5
+# Description: Message containing 4 bytes.
+Key = ebf09966c6b4b821358ea00696cc7221
+In = f6b63acc
+Out = a6ae4e21b27b8aa4
+
+# Test 6
+# Description: Message containing 5 bytes.
+Key = ebf09966c6b4b821358ea00696cc7221
+In = 9880adbae0
+Out = 1aad3945a25ba79b
+
+# Test 7
+# Description: Message containing 6 bytes.
+Key = ebf09966c6b4b821358ea00696cc7221
+In = 431779287645
+Out = ec408a18773aac5d
+
+# Test 8
+# Description: Message containing 7 bytes.
+Key = ebf09966c6b4b821358ea00696cc7221
+In = bc145b4bae25ee
+Out = 462eead73a24af27
+
+# Test 9
+# Description: Message containing 8 bytes.
+Key = ebf09966c6b4b821358ea00696cc7221
+In = f1ea7d5f03617069
+Out = 741f3a61943e6a92
+
+# Test 10
+# Description: Message containing 9 bytes.
+Key = ebf09966c6b4b821358ea00696cc7221
+In = ec11928d7d87c14c21
+Out = 20c39e59c6c26fab
+
+# Test 11
+# Description: Message containing 10 bytes.
+Key = ebf09966c6b4b821358ea00696cc7221
+In = 58c606cdad29e81e24a0
+Out = dcb4ca64bffb7664
+
+# Test 12
+# Description: Message containing 11 bytes.
+Key = ebf09966c6b4b821358ea00696cc7221
+In = d60e834c48aec9906d8373
+Out = 8c684942da45a666
+
+# Test 13
+# Description: Message containing 12 bytes.
+Key = ebf09966c6b4b821358ea00696cc7221
+In = 626494d323fd222fa2f26f1a
+Out = 5106dc27eca05d0a
+
+# Test 14
+# Description: Message containing 13 bytes.
+Key = ebf09966c6b4b821358ea00696cc7221
+In = f1d3ede028ad072162ae4bf412
+Out = a137f61edb9da815
+
+# Test 15
+# Description: Message containing 14 bytes.
+Key = ebf09966c6b4b821358ea00696cc7221
+In = 2e035163870831439ddb7649dbb2
+Out = 40b100ae03758ff5
+
+# Test 16
+# Description: Message containing 15 bytes.
+Key = ebf09966c6b4b821358ea00696cc7221
+In = 4e075cafa30cec4a5cd6cdd3d08088
+Out = 763d181541944233
+
+# Test 17
+# Description: Message containing 16 bytes.
+Key = ebf09966c6b4b821358ea00696cc7221
+In = 6bc1bee22e409f96e93d7e117393172a
+Out = 28a37090b5f63328
+
+# Test 18
+# Description: Message containing 17 bytes.
+Key = ebf09966c6b4b821358ea00696cc7221
+In = 382e0c59b4327b252b308021c7313b9602
+Out = 17e59caa77045d4a
+
+# Test 19
+# Description: Message containing 18 bytes.
+Key = ebf09966c6b4b821358ea00696cc7221
+In = dca940b8ff2ebdf14b12988876b1423ba8f5
+Out = 6bf43d86f525ca0a
+
+# Test 20
+# Description: Message containing 19 bytes.
+Key = ebf09966c6b4b821358ea00696cc7221
+In = ab685721d65dbcf9f1d671a7f70d2f88bc11c9
+Out = 3ea547faa59dbb01
+
+# Test 21
+# Description: Message containing 20 bytes.
+Key = ebf09966c6b4b821358ea00696cc7221
+In = 57753b2e23e08c85fe246777741982f5f197a151
+Out = 10957034c23e85eb
+
+# Test 22
+# Description: Message containing 21 bytes.
+Key = ebf09966c6b4b821358ea00696cc7221
+In = 89598c9382018395d8ad0f73e8e634eeec4e24a2af
+Out = 9fc449b34ca9a887
+
+# Test 23
+# Description: Message containing 22 bytes.
+Key = ebf09966c6b4b821358ea00696cc7221
+In = 4a56f2aaa59123f6b11c4b5028d3c475a3bc4d237525
+Out = 0a37691c25e04a76
+
+# Test 24
+# Description: Message containing 23 bytes.
+Key = ebf09966c6b4b821358ea00696cc7221
+In = e7cd89af9646eba307c162b9c19964695c1dd9a0344f9b
+Out = 816d547d2e605ae6
+
+# Test 25
+# Description: Message containing 24 bytes.
+Key = ebf09966c6b4b821358ea00696cc7221
+In = 992bfb9eaedb35ac1412794d86221684edcf58a4c015ecc3
+Out = c30aa4f9898a695e
+
+# Test 26
+# Description: Message containing 25 bytes.
+Key = ebf09966c6b4b821358ea00696cc7221
+In = a2f488b2bd952c5a2159ae33ff562629176447a4d916ebad7a
+Out = ee19b017d2a4b226
+
+# Test 27
+# Description: Message containing 26 bytes.
+Key = ebf09966c6b4b821358ea00696cc7221
+In = 7144c69f0914f5d369aaac30e824f2cb339c23fdb7f5e171bb58
+Out = 0d4d3e8449644448
+
+# Test 28
+# Description: Message containing 27 bytes.
+Key = ebf09966c6b4b821358ea00696cc7221
+In = 1c85e6d64fc885888acb427a124199ccf9ee8c5444b34ffb94d69a
+Out = 4cf8afed75f4aad4
+
+# Test 29
+# Description: Message containing 28 bytes.
+Key = ebf09966c6b4b821358ea00696cc7221
+In = 275b9bc4abe25796dc6b801a10c65ea7d582200c4d7ccb2ade3020b4
+Out = dbf4ab9cf68e3675
+
+# Test 30
+# Description: Message containing 29 bytes.
+Key = ebf09966c6b4b821358ea00696cc7221
+In = 354440b72d9152523b418334435ef4ff33af3c071c454af798a467ae90
+Out = 3b2c25e510c8422a
+
+# Test 31
+# Description: Message containing 30 bytes.
+Key = ebf09966c6b4b821358ea00696cc7221
+In = 73eb3d5f16e2fbc6b2498d72675ab249f7726bd628c5508a57003ad926fe
+Out = 48105704b1756178
+
+# Test 32
+# Description: Message containing 31 bytes.
+Key = ebf09966c6b4b821358ea00696cc7221
+In = bf87dc77167213df19f998601f911d221d383f1f6d41e573dd7dc7d11b89aa
+Out = a3ef1533c240aa35
+
+# Test 33
+# Description: Message containing 32 bytes.
+Key = ebf09966c6b4b821358ea00696cc7221
+In = dd1f4a1356aca83264d063bc080ed75bc09e739a113cf0835441c276dcf54255
+Out = eb3dd73047dc1835
+

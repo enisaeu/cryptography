@@ -1,0 +1,595 @@
+[TripleDES/CBC/PKCS7]
+
+Valid = 0
+# Test 1
+# Description: invalid ciphertext for 0-byte plaintext (Byte #0 of padding is incorrect)
+# Decrypted blocks: f708080808080808
+Key = d1e4c918e278d84b3ae8c0dd50aceef5
+Nonce = a397ca352ca51a6b
+Plaintext = 
+Ciphertext = c9d086d559e10df1
+
+# Test 2
+# Description: invalid ciphertext for 0-byte plaintext (Byte #1 of padding is incorrect)
+# Decrypted blocks: 08f7080808080808
+Key = d1e4c918e278d84b3ae8c0dd50aceef5
+Nonce = a397ca352ca51a6b
+Plaintext = 
+Ciphertext = ef34787395ffecce
+
+# Test 3
+# Description: invalid ciphertext for 0-byte plaintext (Byte #2 of padding is incorrect)
+# Decrypted blocks: 0808f70808080808
+Key = d1e4c918e278d84b3ae8c0dd50aceef5
+Nonce = a397ca352ca51a6b
+Plaintext = 
+Ciphertext = 02f1f9e1415fd31c
+
+# Test 4
+# Description: invalid ciphertext for 0-byte plaintext (Byte #3 of padding is incorrect)
+# Decrypted blocks: 080808f708080808
+Key = d1e4c918e278d84b3ae8c0dd50aceef5
+Nonce = a397ca352ca51a6b
+Plaintext = 
+Ciphertext = 8d8d08ab57ea9c46
+
+# Test 5
+# Description: invalid ciphertext for 0-byte plaintext (Byte #4 of padding is incorrect)
+# Decrypted blocks: 08080808f7080808
+Key = d1e4c918e278d84b3ae8c0dd50aceef5
+Nonce = a397ca352ca51a6b
+Plaintext = 
+Ciphertext = f106c47ec40dd6ec
+
+# Test 6
+# Description: invalid ciphertext for 0-byte plaintext (Byte #5 of padding is incorrect)
+# Decrypted blocks: 0808080808f70808
+Key = d1e4c918e278d84b3ae8c0dd50aceef5
+Nonce = a397ca352ca51a6b
+Plaintext = 
+Ciphertext = 47e8476fb5f34ba0
+
+# Test 7
+# Description: invalid ciphertext for 0-byte plaintext (Byte #6 of padding is incorrect)
+# Decrypted blocks: 080808080808f708
+Key = d1e4c918e278d84b3ae8c0dd50aceef5
+Nonce = a397ca352ca51a6b
+Plaintext = 
+Ciphertext = 7297703927628f52
+
+# Test 8
+# Description: invalid ciphertext for 0-byte plaintext (Byte #7 of padding is incorrect)
+# Decrypted blocks: 08080808080808f7
+Key = d1e4c918e278d84b3ae8c0dd50aceef5
+Nonce = a397ca352ca51a6b
+Plaintext = 
+Ciphertext = 9d2c81535d991a89
+
+# Test 9
+# Description: invalid ciphertext for 1-byte plaintext (Byte #0 of padding is incorrect)
+# Decrypted blocks: 40f8070707070707
+Key = 963f3ca6f6362dcad284fa226560f5dd
+Nonce = b5e0558c89922dce
+Plaintext = 
+Ciphertext = 74a12aa612786178
+
+# Test 10
+# Description: invalid ciphertext for 1-byte plaintext (Byte #1 of padding is incorrect)
+# Decrypted blocks: 4007f80707070707
+Key = 963f3ca6f6362dcad284fa226560f5dd
+Nonce = b5e0558c89922dce
+Plaintext = 
+Ciphertext = 70a9ae4ada9415ad
+
+# Test 11
+# Description: invalid ciphertext for 1-byte plaintext (Byte #2 of padding is incorrect)
+# Decrypted blocks: 400707f807070707
+Key = 963f3ca6f6362dcad284fa226560f5dd
+Nonce = b5e0558c89922dce
+Plaintext = 
+Ciphertext = 40fc64ec12628714
+
+# Test 12
+# Description: invalid ciphertext for 1-byte plaintext (Byte #3 of padding is incorrect)
+# Decrypted blocks: 40070707f8070707
+Key = 963f3ca6f6362dcad284fa226560f5dd
+Nonce = b5e0558c89922dce
+Plaintext = 
+Ciphertext = 0fdf9dbb76a35594
+
+# Test 13
+# Description: invalid ciphertext for 1-byte plaintext (Byte #4 of padding is incorrect)
+# Decrypted blocks: 4007070707f80707
+Key = 963f3ca6f6362dcad284fa226560f5dd
+Nonce = b5e0558c89922dce
+Plaintext = 
+Ciphertext = 64bdb189c739535b
+
+# Test 14
+# Description: invalid ciphertext for 1-byte plaintext (Byte #5 of padding is incorrect)
+# Decrypted blocks: 400707070707f807
+Key = 963f3ca6f6362dcad284fa226560f5dd
+Nonce = b5e0558c89922dce
+Plaintext = 
+Ciphertext = ea6917aa411f6b15
+
+# Test 15
+# Description: invalid ciphertext for 1-byte plaintext (Byte #6 of padding is incorrect)
+# Decrypted blocks: 40070707070707f8
+Key = 963f3ca6f6362dcad284fa226560f5dd
+Nonce = b5e0558c89922dce
+Plaintext = 
+Ciphertext = b37e6e2860639342
+
+# Test 16
+# Description: invalid ciphertext for 2-byte plaintext (Byte #0 of padding is incorrect)
+# Decrypted blocks: 84dbf90606060606
+Key = 771200ca422e277d091ddbb295ff8d2d
+Nonce = 5447e977f815f36c
+Plaintext = 
+Ciphertext = a4b42c6a552074fc
+
+# Test 17
+# Description: invalid ciphertext for 2-byte plaintext (Byte #1 of padding is incorrect)
+# Decrypted blocks: 84db06f906060606
+Key = 771200ca422e277d091ddbb295ff8d2d
+Nonce = 5447e977f815f36c
+Plaintext = 
+Ciphertext = 0015cfb6daf74c98
+
+# Test 18
+# Description: invalid ciphertext for 2-byte plaintext (Byte #2 of padding is incorrect)
+# Decrypted blocks: 84db0606f9060606
+Key = 771200ca422e277d091ddbb295ff8d2d
+Nonce = 5447e977f815f36c
+Plaintext = 
+Ciphertext = c6370d96e0e965fe
+
+# Test 19
+# Description: invalid ciphertext for 2-byte plaintext (Byte #3 of padding is incorrect)
+# Decrypted blocks: 84db060606f90606
+Key = 771200ca422e277d091ddbb295ff8d2d
+Nonce = 5447e977f815f36c
+Plaintext = 
+Ciphertext = fed2193cecd70a28
+
+# Test 20
+# Description: invalid ciphertext for 2-byte plaintext (Byte #4 of padding is incorrect)
+# Decrypted blocks: 84db06060606f906
+Key = 771200ca422e277d091ddbb295ff8d2d
+Nonce = 5447e977f815f36c
+Plaintext = 
+Ciphertext = 838904dbd2539969
+
+# Test 21
+# Description: invalid ciphertext for 2-byte plaintext (Byte #5 of padding is incorrect)
+# Decrypted blocks: 84db0606060606f9
+Key = 771200ca422e277d091ddbb295ff8d2d
+Nonce = 5447e977f815f36c
+Plaintext = 
+Ciphertext = 5e6c0997f232cb5b
+
+# Test 22
+# Description: invalid ciphertext for 3-byte plaintext (Byte #0 of padding is incorrect)
+# Decrypted blocks: 61b574fa05050505
+Key = d8cf2b8deb4d9a8444fcc6a3ff4b7e59
+Nonce = 6aaea251acf9c003
+Plaintext = 
+Ciphertext = f479353f7bd924bb
+
+# Test 23
+# Description: invalid ciphertext for 3-byte plaintext (Byte #1 of padding is incorrect)
+# Decrypted blocks: 61b57405fa050505
+Key = d8cf2b8deb4d9a8444fcc6a3ff4b7e59
+Nonce = 6aaea251acf9c003
+Plaintext = 
+Ciphertext = bdb497568e94a313
+
+# Test 24
+# Description: invalid ciphertext for 3-byte plaintext (Byte #2 of padding is incorrect)
+# Decrypted blocks: 61b5740505fa0505
+Key = d8cf2b8deb4d9a8444fcc6a3ff4b7e59
+Nonce = 6aaea251acf9c003
+Plaintext = 
+Ciphertext = 83aa77865f025224
+
+# Test 25
+# Description: invalid ciphertext for 3-byte plaintext (Byte #3 of padding is incorrect)
+# Decrypted blocks: 61b574050505fa05
+Key = d8cf2b8deb4d9a8444fcc6a3ff4b7e59
+Nonce = 6aaea251acf9c003
+Plaintext = 
+Ciphertext = 3fc9476082ba00a1
+
+# Test 26
+# Description: invalid ciphertext for 3-byte plaintext (Byte #4 of padding is incorrect)
+# Decrypted blocks: 61b57405050505fa
+Key = d8cf2b8deb4d9a8444fcc6a3ff4b7e59
+Nonce = 6aaea251acf9c003
+Plaintext = 
+Ciphertext = 8885d266e53f09c5
+
+# Test 27
+# Description: invalid ciphertext for 4-byte plaintext (Byte #0 of padding is incorrect)
+# Decrypted blocks: fe62ee5afb040404
+Key = 0c3a27247ec53a3af6b1c906635a1b84
+Nonce = 79da51ecaa4c25c3
+Plaintext = 
+Ciphertext = 57c98f07d54816bf
+
+# Test 28
+# Description: invalid ciphertext for 4-byte plaintext (Byte #1 of padding is incorrect)
+# Decrypted blocks: fe62ee5a04fb0404
+Key = 0c3a27247ec53a3af6b1c906635a1b84
+Nonce = 79da51ecaa4c25c3
+Plaintext = 
+Ciphertext = 44a91bf058893413
+
+# Test 29
+# Description: invalid ciphertext for 4-byte plaintext (Byte #2 of padding is incorrect)
+# Decrypted blocks: fe62ee5a0404fb04
+Key = 0c3a27247ec53a3af6b1c906635a1b84
+Nonce = 79da51ecaa4c25c3
+Plaintext = 
+Ciphertext = 57fbe36c3d78ed99
+
+# Test 30
+# Description: invalid ciphertext for 4-byte plaintext (Byte #3 of padding is incorrect)
+# Decrypted blocks: fe62ee5a040404fb
+Key = 0c3a27247ec53a3af6b1c906635a1b84
+Nonce = 79da51ecaa4c25c3
+Plaintext = 
+Ciphertext = a3b382a122815c3c
+
+# Test 31
+# Description: invalid ciphertext for 5-byte plaintext (Byte #0 of padding is incorrect)
+# Decrypted blocks: 78b5cba4ecfc0303
+Key = d2d1069ae8bdb20f41275fc6a91400fc
+Nonce = 80240b0d86c85887
+Plaintext = 
+Ciphertext = ca6ae89606577e89
+
+# Test 32
+# Description: invalid ciphertext for 5-byte plaintext (Byte #1 of padding is incorrect)
+# Decrypted blocks: 78b5cba4ec03fc03
+Key = d2d1069ae8bdb20f41275fc6a91400fc
+Nonce = 80240b0d86c85887
+Plaintext = 
+Ciphertext = 1e0dbbbe61e929bb
+
+# Test 33
+# Description: invalid ciphertext for 5-byte plaintext (Byte #2 of padding is incorrect)
+# Decrypted blocks: 78b5cba4ec0303fc
+Key = d2d1069ae8bdb20f41275fc6a91400fc
+Nonce = 80240b0d86c85887
+Plaintext = 
+Ciphertext = af7cd3609a4da321
+
+# Test 34
+# Description: invalid ciphertext for 6-byte plaintext (Byte #0 of padding is incorrect)
+# Decrypted blocks: 422a8a868e9dfd02
+Key = 829a2b5c7d55563699fa5f5a6a4811eb
+Nonce = 692634d6148dddbd
+Plaintext = 
+Ciphertext = 0f8fb6fbb4e9df9b
+
+# Test 35
+# Description: invalid ciphertext for 6-byte plaintext (Byte #1 of padding is incorrect)
+# Decrypted blocks: 422a8a868e9d02fd
+Key = 829a2b5c7d55563699fa5f5a6a4811eb
+Nonce = 692634d6148dddbd
+Plaintext = 
+Ciphertext = 1a7c00ef8605f6e0
+
+# Test 36
+# Description: invalid ciphertext for 7-byte plaintext (Byte #0 of padding is incorrect)
+# Decrypted blocks: 0ff2ba10fff6f6fe
+Key = 539953d1c58405171dde39a58d3948f9
+Nonce = eaf780ddf4718312
+Plaintext = 
+Ciphertext = fc4a11f2c90baa10
+
+# Test 37
+# Description: invalid ciphertext for 8-byte plaintext (Byte #0 of padding is incorrect)
+# Decrypted blocks: d099378ac3fb9d2ef708080808080808
+Key = 28bdc3d7afc082ca0530609595069f71
+Nonce = fc2adffc05f44f79
+Plaintext = 
+Ciphertext = 9d8cccb1f53b244115e5be3b77d85231
+
+# Test 38
+# Description: invalid ciphertext for 8-byte plaintext (Byte #1 of padding is incorrect)
+# Decrypted blocks: d099378ac3fb9d2e08f7080808080808
+Key = 28bdc3d7afc082ca0530609595069f71
+Nonce = fc2adffc05f44f79
+Plaintext = 
+Ciphertext = 9d8cccb1f53b244164c4e459fa6aea2f
+
+# Test 39
+# Description: invalid ciphertext for 8-byte plaintext (Byte #2 of padding is incorrect)
+# Decrypted blocks: d099378ac3fb9d2e0808f70808080808
+Key = 28bdc3d7afc082ca0530609595069f71
+Nonce = fc2adffc05f44f79
+Plaintext = 
+Ciphertext = 9d8cccb1f53b24416fda20f6f8a7a2e0
+
+# Test 40
+# Description: invalid ciphertext for 8-byte plaintext (Byte #3 of padding is incorrect)
+# Decrypted blocks: d099378ac3fb9d2e080808f708080808
+Key = 28bdc3d7afc082ca0530609595069f71
+Nonce = fc2adffc05f44f79
+Plaintext = 
+Ciphertext = 9d8cccb1f53b2441247c9fa94f6d7d85
+
+# Test 41
+# Description: invalid ciphertext for 8-byte plaintext (Byte #4 of padding is incorrect)
+# Decrypted blocks: d099378ac3fb9d2e08080808f7080808
+Key = 28bdc3d7afc082ca0530609595069f71
+Nonce = fc2adffc05f44f79
+Plaintext = 
+Ciphertext = 9d8cccb1f53b2441055ad0c1383cdb27
+
+# Test 42
+# Description: invalid ciphertext for 8-byte plaintext (Byte #5 of padding is incorrect)
+# Decrypted blocks: d099378ac3fb9d2e0808080808f70808
+Key = 28bdc3d7afc082ca0530609595069f71
+Nonce = fc2adffc05f44f79
+Plaintext = 
+Ciphertext = 9d8cccb1f53b244168aca7892a52cd46
+
+# Test 43
+# Description: invalid ciphertext for 8-byte plaintext (Byte #6 of padding is incorrect)
+# Decrypted blocks: d099378ac3fb9d2e080808080808f708
+Key = 28bdc3d7afc082ca0530609595069f71
+Nonce = fc2adffc05f44f79
+Plaintext = 
+Ciphertext = 9d8cccb1f53b24414cf1d2c3abb57aee
+
+# Test 44
+# Description: invalid ciphertext for 8-byte plaintext (Byte #7 of padding is incorrect)
+# Decrypted blocks: d099378ac3fb9d2e08080808080808f7
+Key = 28bdc3d7afc082ca0530609595069f71
+Nonce = fc2adffc05f44f79
+Plaintext = 
+Ciphertext = 9d8cccb1f53b24411e891c63e09f07c3
+
+# Test 45
+# Description: invalid ciphertext for 9-byte plaintext (Byte #0 of padding is incorrect)
+# Decrypted blocks: c57ef2d79589c41942f8070707070707
+Key = ccfc1bf053f6772244db5a3530e2bd77
+Nonce = 162b2a4fc869dcd0
+Plaintext = 
+Ciphertext = 72817e250db3f5e263d70950127541aa
+
+# Test 46
+# Description: invalid ciphertext for 9-byte plaintext (Byte #1 of padding is incorrect)
+# Decrypted blocks: c57ef2d79589c4194207f80707070707
+Key = ccfc1bf053f6772244db5a3530e2bd77
+Nonce = 162b2a4fc869dcd0
+Plaintext = 
+Ciphertext = 72817e250db3f5e21ec504bef62af1a9
+
+# Test 47
+# Description: invalid ciphertext for 9-byte plaintext (Byte #2 of padding is incorrect)
+# Decrypted blocks: c57ef2d79589c419420707f807070707
+Key = ccfc1bf053f6772244db5a3530e2bd77
+Nonce = 162b2a4fc869dcd0
+Plaintext = 
+Ciphertext = 72817e250db3f5e2dfc79e75c3ba5c9c
+
+# Test 48
+# Description: invalid ciphertext for 9-byte plaintext (Byte #3 of padding is incorrect)
+# Decrypted blocks: c57ef2d79589c41942070707f8070707
+Key = ccfc1bf053f6772244db5a3530e2bd77
+Nonce = 162b2a4fc869dcd0
+Plaintext = 
+Ciphertext = 72817e250db3f5e2c8b690d60b8ab768
+
+# Test 49
+# Description: invalid ciphertext for 9-byte plaintext (Byte #4 of padding is incorrect)
+# Decrypted blocks: c57ef2d79589c4194207070707f80707
+Key = ccfc1bf053f6772244db5a3530e2bd77
+Nonce = 162b2a4fc869dcd0
+Plaintext = 
+Ciphertext = 72817e250db3f5e2f92df53cb7ff8ab1
+
+# Test 50
+# Description: invalid ciphertext for 9-byte plaintext (Byte #5 of padding is incorrect)
+# Decrypted blocks: c57ef2d79589c419420707070707f807
+Key = ccfc1bf053f6772244db5a3530e2bd77
+Nonce = 162b2a4fc869dcd0
+Plaintext = 
+Ciphertext = 72817e250db3f5e22be7afd10b7c3f98
+
+# Test 51
+# Description: invalid ciphertext for 9-byte plaintext (Byte #6 of padding is incorrect)
+# Decrypted blocks: c57ef2d79589c41942070707070707f8
+Key = ccfc1bf053f6772244db5a3530e2bd77
+Nonce = 162b2a4fc869dcd0
+Plaintext = 
+Ciphertext = 72817e250db3f5e2fc82c133d652168a
+
+# Test 52
+# Description: invalid ciphertext for 10-byte plaintext (Byte #0 of padding is incorrect)
+# Decrypted blocks: d6e590cefc71c8eb4f23f90606060606
+Key = fa485f7bf5905fbeaf71a9be5c2dc61d
+Nonce = edb3f0f8d4e907e7
+Plaintext = 
+Ciphertext = e2906f377bdd677b27179d64af318b21
+
+# Test 53
+# Description: invalid ciphertext for 10-byte plaintext (Byte #1 of padding is incorrect)
+# Decrypted blocks: d6e590cefc71c8eb4f2306f906060606
+Key = fa485f7bf5905fbeaf71a9be5c2dc61d
+Nonce = edb3f0f8d4e907e7
+Plaintext = 
+Ciphertext = e2906f377bdd677bf346e7894d7d208e
+
+# Test 54
+# Description: invalid ciphertext for 10-byte plaintext (Byte #2 of padding is incorrect)
+# Decrypted blocks: d6e590cefc71c8eb4f230606f9060606
+Key = fa485f7bf5905fbeaf71a9be5c2dc61d
+Nonce = edb3f0f8d4e907e7
+Plaintext = 
+Ciphertext = e2906f377bdd677b641d6e501615489d
+
+# Test 55
+# Description: invalid ciphertext for 10-byte plaintext (Byte #3 of padding is incorrect)
+# Decrypted blocks: d6e590cefc71c8eb4f23060606f90606
+Key = fa485f7bf5905fbeaf71a9be5c2dc61d
+Nonce = edb3f0f8d4e907e7
+Plaintext = 
+Ciphertext = e2906f377bdd677bc1cd349676a0b588
+
+# Test 56
+# Description: invalid ciphertext for 10-byte plaintext (Byte #4 of padding is incorrect)
+# Decrypted blocks: d6e590cefc71c8eb4f2306060606f906
+Key = fa485f7bf5905fbeaf71a9be5c2dc61d
+Nonce = edb3f0f8d4e907e7
+Plaintext = 
+Ciphertext = e2906f377bdd677bfd49ef93e96761e7
+
+# Test 57
+# Description: invalid ciphertext for 10-byte plaintext (Byte #5 of padding is incorrect)
+# Decrypted blocks: d6e590cefc71c8eb4f230606060606f9
+Key = fa485f7bf5905fbeaf71a9be5c2dc61d
+Nonce = edb3f0f8d4e907e7
+Plaintext = 
+Ciphertext = e2906f377bdd677b57ff16456912ec95
+
+# Test 58
+# Description: invalid ciphertext for 11-byte plaintext (Byte #0 of padding is incorrect)
+# Decrypted blocks: d6dcb0c07e63921be92dcafa05050505
+Key = 4b1ec32833f65cc91d744e17aac9395a
+Nonce = ac1b9ff053f787a2
+Plaintext = 
+Ciphertext = 898defc8415773cd221a7977dd2b23bb
+
+# Test 59
+# Description: invalid ciphertext for 11-byte plaintext (Byte #1 of padding is incorrect)
+# Decrypted blocks: d6dcb0c07e63921be92dca05fa050505
+Key = 4b1ec32833f65cc91d744e17aac9395a
+Nonce = ac1b9ff053f787a2
+Plaintext = 
+Ciphertext = 898defc8415773cd455998b9a9cfeac6
+
+# Test 60
+# Description: invalid ciphertext for 11-byte plaintext (Byte #2 of padding is incorrect)
+# Decrypted blocks: d6dcb0c07e63921be92dca0505fa0505
+Key = 4b1ec32833f65cc91d744e17aac9395a
+Nonce = ac1b9ff053f787a2
+Plaintext = 
+Ciphertext = 898defc8415773cd540fcde6fc674275
+
+# Test 61
+# Description: invalid ciphertext for 11-byte plaintext (Byte #3 of padding is incorrect)
+# Decrypted blocks: d6dcb0c07e63921be92dca050505fa05
+Key = 4b1ec32833f65cc91d744e17aac9395a
+Nonce = ac1b9ff053f787a2
+Plaintext = 
+Ciphertext = 898defc8415773cd30d350b8ad28df61
+
+# Test 62
+# Description: invalid ciphertext for 11-byte plaintext (Byte #4 of padding is incorrect)
+# Decrypted blocks: d6dcb0c07e63921be92dca05050505fa
+Key = 4b1ec32833f65cc91d744e17aac9395a
+Nonce = ac1b9ff053f787a2
+Plaintext = 
+Ciphertext = 898defc8415773cd0603df0c98c97a88
+
+# Test 63
+# Description: invalid ciphertext for 12-byte plaintext (Byte #0 of padding is incorrect)
+# Decrypted blocks: c04e65e6157104f7585e474efb040404
+Key = d12ea09c0c186f82359336b411a60088
+Nonce = e408186f4fd592e9
+Plaintext = 
+Ciphertext = 249310f389553e9893b07bc347486a41
+
+# Test 64
+# Description: invalid ciphertext for 12-byte plaintext (Byte #1 of padding is incorrect)
+# Decrypted blocks: c04e65e6157104f7585e474e04fb0404
+Key = d12ea09c0c186f82359336b411a60088
+Nonce = e408186f4fd592e9
+Plaintext = 
+Ciphertext = 249310f389553e98d22778c1086b02f0
+
+# Test 65
+# Description: invalid ciphertext for 12-byte plaintext (Byte #2 of padding is incorrect)
+# Decrypted blocks: c04e65e6157104f7585e474e0404fb04
+Key = d12ea09c0c186f82359336b411a60088
+Nonce = e408186f4fd592e9
+Plaintext = 
+Ciphertext = 249310f389553e98c7e5a3c003074d85
+
+# Test 66
+# Description: invalid ciphertext for 12-byte plaintext (Byte #3 of padding is incorrect)
+# Decrypted blocks: c04e65e6157104f7585e474e040404fb
+Key = d12ea09c0c186f82359336b411a60088
+Nonce = e408186f4fd592e9
+Plaintext = 
+Ciphertext = 249310f389553e98a634c594e5aa8781
+
+# Test 67
+# Description: invalid ciphertext for 13-byte plaintext (Byte #0 of padding is incorrect)
+# Decrypted blocks: c7827be241cfd9df792e21852efc0303
+Key = 33ca88c9f395fc0581879c3cf9d43f1e
+Nonce = 9431d16dd6185d26
+Plaintext = 
+Ciphertext = c292d3db27f9916da710736d3eb10fdd
+
+# Test 68
+# Description: invalid ciphertext for 13-byte plaintext (Byte #1 of padding is incorrect)
+# Decrypted blocks: c7827be241cfd9df792e21852e03fc03
+Key = 33ca88c9f395fc0581879c3cf9d43f1e
+Nonce = 9431d16dd6185d26
+Plaintext = 
+Ciphertext = c292d3db27f9916d898a5895480509a8
+
+# Test 69
+# Description: invalid ciphertext for 13-byte plaintext (Byte #2 of padding is incorrect)
+# Decrypted blocks: c7827be241cfd9df792e21852e0303fc
+Key = 33ca88c9f395fc0581879c3cf9d43f1e
+Nonce = 9431d16dd6185d26
+Plaintext = 
+Ciphertext = c292d3db27f9916deee752c74c3ff488
+
+# Test 70
+# Description: invalid ciphertext for 14-byte plaintext (Byte #0 of padding is incorrect)
+# Decrypted blocks: 9a27cb81551a41eef3f7b0bd42e0fd02
+Key = 5003ee826c8b2db80687556ca30582a9
+Nonce = a962aa042fabfe1f
+Plaintext = 
+Ciphertext = 9c6f15c93067da83a3210972d5b5de91
+
+# Test 71
+# Description: invalid ciphertext for 14-byte plaintext (Byte #1 of padding is incorrect)
+# Decrypted blocks: 9a27cb81551a41eef3f7b0bd42e002fd
+Key = 5003ee826c8b2db80687556ca30582a9
+Nonce = a962aa042fabfe1f
+Plaintext = 
+Ciphertext = 9c6f15c93067da83fe222710bf563ce0
+
+# Test 72
+# Description: invalid ciphertext for 15-byte plaintext (Byte #0 of padding is incorrect)
+# Decrypted blocks: c8b4f73fa21125516867f98a2afa3bfe
+Key = 4236edcaf9af74050c4181969096dbb8
+Nonce = 490dc4b34b009a65
+Plaintext = 
+Ciphertext = e57634e66b6b11c18c4b2205d11a10f8
+
+# Test 73
+# Description: Each byte of the decrypted block is larger than the block size. This is to test a possible overflow when the end of the decrypted blocks buffer is reached.
+# Decrypted blocks: 0909090909090909
+Key = a56cb82ed4cac06af5aa27f0e22ba9f0
+Nonce = 956eff31db0a4845
+Plaintext = 
+Ciphertext = 26d289984f88d0f0
+
+# Test 74
+# Description: The padding length is equal to one block size plus one, as well as the padding length included in each byte of the padding.
+# Decrypted blocks: bac733e485d191090909090909090909
+Key = b25fca5587cf3acc5c8db7bb9a3a3587
+Nonce = 28dbd061fb8c4c91
+Plaintext = 
+Ciphertext = 5f18e8bd0e50359fb2df17b088cdc31c
+

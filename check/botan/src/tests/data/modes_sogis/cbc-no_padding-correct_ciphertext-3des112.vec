@@ -1,0 +1,67 @@
+[TripleDES/CBC/NoPadding]
+
+Valid = 1
+# Test 1
+# Description: Message of 0 bytes.
+# Decrypted blocks: 
+Key = 996ca91441b23fc59a6671271e22ca42
+Nonce = b33806cc409c8997
+Plaintext = 
+Ciphertext = 
+
+# Test 2
+# Description: Message of 8 bytes.
+# Decrypted blocks: 1498ceb6e3034716
+Key = 786030b45639e1e15a240a475ceda96c
+Nonce = 228cda06ce677b46
+Plaintext = 1498ceb6e3034716
+Ciphertext = 5e7e640427eec24c
+
+# Test 3
+# Description: Message of 16 bytes.
+# Decrypted blocks: 9182db8eec5b7212d312fff73ba74d3b
+Key = 358b99f01ed818fcbb937dc37e471bd7
+Nonce = 6c9fd14870da8a0f
+Plaintext = 9182db8eec5b7212d312fff73ba74d3b
+Ciphertext = 47877b073eeedc25044797d0cef6978e
+
+# Test 4
+# Description: Message of 24 bytes.
+# Decrypted blocks: be24009ab35eba56c124a87c91933ca3e33a706b95bef1bd
+Key = f0c67eed82560a00a0e26ad1692e0c28
+Nonce = de5d17ba5b0c614a
+Plaintext = be24009ab35eba56c124a87c91933ca3e33a706b95bef1bd
+Ciphertext = fedc21c5d9933f3302d39caaaa0ca5ba63cbbdc2fbe140d4
+
+# Test 5
+# Description: Message of 32 bytes.
+# Decrypted blocks: ee41e7930a4beedba3d9fe32386379f62f90e69bc58558cf155f56dfadaacc08
+Key = 8bbd449f122bd112810fbd9f6c87822d
+Nonce = f7c9db11e07f239d
+Plaintext = ee41e7930a4beedba3d9fe32386379f62f90e69bc58558cf155f56dfadaacc08
+Ciphertext = 93152ca06a266dfc3a58c06e851c517b1116cbc052b9bb6148cb22ad1419c981
+
+# Test 6
+# Description: Message of 40 bytes.
+# Decrypted blocks: 3a23af93d7437603eb8f7b17faeeb0e1e42adab21be83b7c6d65d13012aa3e11967b843390c6f03e
+Key = 33609f99e2be74f66fe874d7b70a5a7b
+Nonce = 9688b0c6401b3126
+Plaintext = 3a23af93d7437603eb8f7b17faeeb0e1e42adab21be83b7c6d65d13012aa3e11967b843390c6f03e
+Ciphertext = 89a2779b059ec2f514aca3e432db5da17c400526d8d818b1eaa73df57d9705a539cf3c5062b01144
+
+# Test 7
+# Description: Message of 48 bytes.
+# Decrypted blocks: f51712cf9e2d8350c7aeb50e541da13812e6aeee6f66536a2a85736c7baf0aafb7be3d38b144b230b89f073ef25dc810
+Key = 9f9c8860be7e1ea984e7746cb8fcac1b
+Nonce = 5335cb60ed3b16d8
+Plaintext = f51712cf9e2d8350c7aeb50e541da13812e6aeee6f66536a2a85736c7baf0aafb7be3d38b144b230b89f073ef25dc810
+Ciphertext = 500c80a872d354e78bb69c21758adfcbc3b19c58a82fd408106911de9fc924f2b8701706c8f494903994f2d1b6001ca6
+
+# Test 8
+# Description: Message of 56 bytes.
+# Decrypted blocks: f39beceaa3277281c749a7b36b18a6f947e84e4ac52187ff5a78bab4bd60a2d6ce56bbb7c8317c2c177c2298723eade7f80280fd2afce227
+Key = 63841d4e3cdd331e6087cf354e11c9fc
+Nonce = ef4bdbf905ae0fa3
+Plaintext = f39beceaa3277281c749a7b36b18a6f947e84e4ac52187ff5a78bab4bd60a2d6ce56bbb7c8317c2c177c2298723eade7f80280fd2afce227
+Ciphertext = 11d68e642b7210f5f46d38cda5ff0c7904cc39683259e2ec0473e482e4c4d9cbcebdfe3ad26f492a5ff23495e3e896d66939955fe3dd9270
+

@@ -1,0 +1,1587 @@
+[CMAC(TripleDES)]
+
+Correct = false
+# Test 1
+# Description: Invalid tag for message containing 0 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 
+Out = 5616b662469b901a
+
+# Test 2
+# Description: Invalid tag for message containing 0 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 
+Out = a9e9b662469b901a
+
+# Test 3
+# Description: Invalid tag for message containing 0 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 
+Out = a9164962469b901a
+
+# Test 4
+# Description: Invalid tag for message containing 0 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 
+Out = a916b69d469b901a
+
+# Test 5
+# Description: Invalid tag for message containing 0 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 
+Out = a916b662b99b901a
+
+# Test 6
+# Description: Invalid tag for message containing 0 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 
+Out = a916b6624664901a
+
+# Test 7
+# Description: Invalid tag for message containing 0 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 
+Out = a916b662469b6f1a
+
+# Test 8
+# Description: Invalid tag for message containing 0 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 
+Out = a916b662469b90e5
+
+# Test 9
+# Description: Invalid tag for message containing 1 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 94
+Out = 16166ea23b36babe
+
+# Test 10
+# Description: Invalid tag for message containing 1 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 94
+Out = e9e96ea23b36babe
+
+# Test 11
+# Description: Invalid tag for message containing 1 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 94
+Out = e91691a23b36babe
+
+# Test 12
+# Description: Invalid tag for message containing 1 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 94
+Out = e9166e5d3b36babe
+
+# Test 13
+# Description: Invalid tag for message containing 1 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 94
+Out = e9166ea2c436babe
+
+# Test 14
+# Description: Invalid tag for message containing 1 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 94
+Out = e9166ea23bc9babe
+
+# Test 15
+# Description: Invalid tag for message containing 1 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 94
+Out = e9166ea23b3645be
+
+# Test 16
+# Description: Invalid tag for message containing 1 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 94
+Out = e9166ea23b36ba41
+
+# Test 17
+# Description: Invalid tag for message containing 2 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 7046
+Out = 47f5d3e2d8366737
+
+# Test 18
+# Description: Invalid tag for message containing 2 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 7046
+Out = b80ad3e2d8366737
+
+# Test 19
+# Description: Invalid tag for message containing 2 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 7046
+Out = b8f52ce2d8366737
+
+# Test 20
+# Description: Invalid tag for message containing 2 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 7046
+Out = b8f5d31dd8366737
+
+# Test 21
+# Description: Invalid tag for message containing 2 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 7046
+Out = b8f5d3e227366737
+
+# Test 22
+# Description: Invalid tag for message containing 2 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 7046
+Out = b8f5d3e2d8c96737
+
+# Test 23
+# Description: Invalid tag for message containing 2 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 7046
+Out = b8f5d3e2d8369837
+
+# Test 24
+# Description: Invalid tag for message containing 2 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 7046
+Out = b8f5d3e2d83667c8
+
+# Test 25
+# Description: Invalid tag for message containing 3 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 7d77f6
+Out = 01c406e43fc25d43
+
+# Test 26
+# Description: Invalid tag for message containing 3 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 7d77f6
+Out = fe3b06e43fc25d43
+
+# Test 27
+# Description: Invalid tag for message containing 3 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 7d77f6
+Out = fec4f9e43fc25d43
+
+# Test 28
+# Description: Invalid tag for message containing 3 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 7d77f6
+Out = fec4061b3fc25d43
+
+# Test 29
+# Description: Invalid tag for message containing 3 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 7d77f6
+Out = fec406e4c0c25d43
+
+# Test 30
+# Description: Invalid tag for message containing 3 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 7d77f6
+Out = fec406e43f3d5d43
+
+# Test 31
+# Description: Invalid tag for message containing 3 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 7d77f6
+Out = fec406e43fc2a243
+
+# Test 32
+# Description: Invalid tag for message containing 3 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 7d77f6
+Out = fec406e43fc25dbc
+
+# Test 33
+# Description: Invalid tag for message containing 4 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 62e67d97
+Out = ee2ec50533bedb34
+
+# Test 34
+# Description: Invalid tag for message containing 4 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 62e67d97
+Out = 11d1c50533bedb34
+
+# Test 35
+# Description: Invalid tag for message containing 4 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 62e67d97
+Out = 112e3a0533bedb34
+
+# Test 36
+# Description: Invalid tag for message containing 4 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 62e67d97
+Out = 112ec5fa33bedb34
+
+# Test 37
+# Description: Invalid tag for message containing 4 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 62e67d97
+Out = 112ec505ccbedb34
+
+# Test 38
+# Description: Invalid tag for message containing 4 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 62e67d97
+Out = 112ec5053341db34
+
+# Test 39
+# Description: Invalid tag for message containing 4 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 62e67d97
+Out = 112ec50533be2434
+
+# Test 40
+# Description: Invalid tag for message containing 4 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 62e67d97
+Out = 112ec50533bedbcb
+
+# Test 41
+# Description: Invalid tag for message containing 5 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = f1a66335eb
+Out = 5a593ee02a108aa0
+
+# Test 42
+# Description: Invalid tag for message containing 5 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = f1a66335eb
+Out = a5a63ee02a108aa0
+
+# Test 43
+# Description: Invalid tag for message containing 5 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = f1a66335eb
+Out = a559c1e02a108aa0
+
+# Test 44
+# Description: Invalid tag for message containing 5 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = f1a66335eb
+Out = a5593e1f2a108aa0
+
+# Test 45
+# Description: Invalid tag for message containing 5 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = f1a66335eb
+Out = a5593ee0d5108aa0
+
+# Test 46
+# Description: Invalid tag for message containing 5 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = f1a66335eb
+Out = a5593ee02aef8aa0
+
+# Test 47
+# Description: Invalid tag for message containing 5 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = f1a66335eb
+Out = a5593ee02a1075a0
+
+# Test 48
+# Description: Invalid tag for message containing 5 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = f1a66335eb
+Out = a5593ee02a108a5f
+
+# Test 49
+# Description: Invalid tag for message containing 6 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 89ebf21a3e75
+Out = acdcb200692061ad
+
+# Test 50
+# Description: Invalid tag for message containing 6 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 89ebf21a3e75
+Out = 5323b200692061ad
+
+# Test 51
+# Description: Invalid tag for message containing 6 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 89ebf21a3e75
+Out = 53dc4d00692061ad
+
+# Test 52
+# Description: Invalid tag for message containing 6 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 89ebf21a3e75
+Out = 53dcb2ff692061ad
+
+# Test 53
+# Description: Invalid tag for message containing 6 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 89ebf21a3e75
+Out = 53dcb200962061ad
+
+# Test 54
+# Description: Invalid tag for message containing 6 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 89ebf21a3e75
+Out = 53dcb20069df61ad
+
+# Test 55
+# Description: Invalid tag for message containing 6 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 89ebf21a3e75
+Out = 53dcb20069209ead
+
+# Test 56
+# Description: Invalid tag for message containing 6 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 89ebf21a3e75
+Out = 53dcb20069206152
+
+# Test 57
+# Description: Invalid tag for message containing 7 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 38e5a10c3eea53
+Out = b4dfb5923ec9f443
+
+# Test 58
+# Description: Invalid tag for message containing 7 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 38e5a10c3eea53
+Out = 4b20b5923ec9f443
+
+# Test 59
+# Description: Invalid tag for message containing 7 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 38e5a10c3eea53
+Out = 4bdf4a923ec9f443
+
+# Test 60
+# Description: Invalid tag for message containing 7 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 38e5a10c3eea53
+Out = 4bdfb56d3ec9f443
+
+# Test 61
+# Description: Invalid tag for message containing 7 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 38e5a10c3eea53
+Out = 4bdfb592c1c9f443
+
+# Test 62
+# Description: Invalid tag for message containing 7 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 38e5a10c3eea53
+Out = 4bdfb5923e36f443
+
+# Test 63
+# Description: Invalid tag for message containing 7 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 38e5a10c3eea53
+Out = 4bdfb5923ec90b43
+
+# Test 64
+# Description: Invalid tag for message containing 7 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 38e5a10c3eea53
+Out = 4bdfb5923ec9f4bc
+
+# Test 65
+# Description: Invalid tag for message containing 8 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = a59ab1dfa40bcd6d
+Out = c8fddcb40361ed97
+
+# Test 66
+# Description: Invalid tag for message containing 8 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = a59ab1dfa40bcd6d
+Out = 3702dcb40361ed97
+
+# Test 67
+# Description: Invalid tag for message containing 8 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = a59ab1dfa40bcd6d
+Out = 37fd23b40361ed97
+
+# Test 68
+# Description: Invalid tag for message containing 8 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = a59ab1dfa40bcd6d
+Out = 37fddc4b0361ed97
+
+# Test 69
+# Description: Invalid tag for message containing 8 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = a59ab1dfa40bcd6d
+Out = 37fddcb4fc61ed97
+
+# Test 70
+# Description: Invalid tag for message containing 8 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = a59ab1dfa40bcd6d
+Out = 37fddcb4039eed97
+
+# Test 71
+# Description: Invalid tag for message containing 8 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = a59ab1dfa40bcd6d
+Out = 37fddcb403611297
+
+# Test 72
+# Description: Invalid tag for message containing 8 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = a59ab1dfa40bcd6d
+Out = 37fddcb40361ed68
+
+# Test 73
+# Description: Invalid tag for message containing 9 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 421d38694a01c51a90
+Out = 64e0641eb1fe101d
+
+# Test 74
+# Description: Invalid tag for message containing 9 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 421d38694a01c51a90
+Out = 9b1f641eb1fe101d
+
+# Test 75
+# Description: Invalid tag for message containing 9 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 421d38694a01c51a90
+Out = 9be09b1eb1fe101d
+
+# Test 76
+# Description: Invalid tag for message containing 9 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 421d38694a01c51a90
+Out = 9be064e1b1fe101d
+
+# Test 77
+# Description: Invalid tag for message containing 9 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 421d38694a01c51a90
+Out = 9be0641e4efe101d
+
+# Test 78
+# Description: Invalid tag for message containing 9 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 421d38694a01c51a90
+Out = 9be0641eb101101d
+
+# Test 79
+# Description: Invalid tag for message containing 9 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 421d38694a01c51a90
+Out = 9be0641eb1feef1d
+
+# Test 80
+# Description: Invalid tag for message containing 9 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 421d38694a01c51a90
+Out = 9be0641eb1fe10e2
+
+# Test 81
+# Description: Invalid tag for message containing 10 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 52a0728dff9422aaa6f3
+Out = d84fb2e44cc95af0
+
+# Test 82
+# Description: Invalid tag for message containing 10 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 52a0728dff9422aaa6f3
+Out = 27b0b2e44cc95af0
+
+# Test 83
+# Description: Invalid tag for message containing 10 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 52a0728dff9422aaa6f3
+Out = 274f4de44cc95af0
+
+# Test 84
+# Description: Invalid tag for message containing 10 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 52a0728dff9422aaa6f3
+Out = 274fb21b4cc95af0
+
+# Test 85
+# Description: Invalid tag for message containing 10 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 52a0728dff9422aaa6f3
+Out = 274fb2e4b3c95af0
+
+# Test 86
+# Description: Invalid tag for message containing 10 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 52a0728dff9422aaa6f3
+Out = 274fb2e44c365af0
+
+# Test 87
+# Description: Invalid tag for message containing 10 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 52a0728dff9422aaa6f3
+Out = 274fb2e44cc9a5f0
+
+# Test 88
+# Description: Invalid tag for message containing 10 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 52a0728dff9422aaa6f3
+Out = 274fb2e44cc95a0f
+
+# Test 89
+# Description: Invalid tag for message containing 11 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = c575218cbc21d3d2ab37ad
+Out = 23c05f3c9ea14722
+
+# Test 90
+# Description: Invalid tag for message containing 11 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = c575218cbc21d3d2ab37ad
+Out = dc3f5f3c9ea14722
+
+# Test 91
+# Description: Invalid tag for message containing 11 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = c575218cbc21d3d2ab37ad
+Out = dcc0a03c9ea14722
+
+# Test 92
+# Description: Invalid tag for message containing 11 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = c575218cbc21d3d2ab37ad
+Out = dcc05fc39ea14722
+
+# Test 93
+# Description: Invalid tag for message containing 11 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = c575218cbc21d3d2ab37ad
+Out = dcc05f3c61a14722
+
+# Test 94
+# Description: Invalid tag for message containing 11 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = c575218cbc21d3d2ab37ad
+Out = dcc05f3c9e5e4722
+
+# Test 95
+# Description: Invalid tag for message containing 11 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = c575218cbc21d3d2ab37ad
+Out = dcc05f3c9ea1b822
+
+# Test 96
+# Description: Invalid tag for message containing 11 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = c575218cbc21d3d2ab37ad
+Out = dcc05f3c9ea147dd
+
+# Test 97
+# Description: Invalid tag for message containing 12 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 853a5e865463c68abb0c4c7e
+Out = ec6a5aa39eebb1ee
+
+# Test 98
+# Description: Invalid tag for message containing 12 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 853a5e865463c68abb0c4c7e
+Out = 13955aa39eebb1ee
+
+# Test 99
+# Description: Invalid tag for message containing 12 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 853a5e865463c68abb0c4c7e
+Out = 136aa5a39eebb1ee
+
+# Test 100
+# Description: Invalid tag for message containing 12 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 853a5e865463c68abb0c4c7e
+Out = 136a5a5c9eebb1ee
+
+# Test 101
+# Description: Invalid tag for message containing 12 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 853a5e865463c68abb0c4c7e
+Out = 136a5aa361ebb1ee
+
+# Test 102
+# Description: Invalid tag for message containing 12 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 853a5e865463c68abb0c4c7e
+Out = 136a5aa39e14b1ee
+
+# Test 103
+# Description: Invalid tag for message containing 12 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 853a5e865463c68abb0c4c7e
+Out = 136a5aa39eeb4eee
+
+# Test 104
+# Description: Invalid tag for message containing 12 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 853a5e865463c68abb0c4c7e
+Out = 136a5aa39eebb111
+
+# Test 105
+# Description: Invalid tag for message containing 13 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 77baedd10b2f80dbd9fbc1054f
+Out = 69db10169c099e08
+
+# Test 106
+# Description: Invalid tag for message containing 13 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 77baedd10b2f80dbd9fbc1054f
+Out = 962410169c099e08
+
+# Test 107
+# Description: Invalid tag for message containing 13 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 77baedd10b2f80dbd9fbc1054f
+Out = 96dbef169c099e08
+
+# Test 108
+# Description: Invalid tag for message containing 13 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 77baedd10b2f80dbd9fbc1054f
+Out = 96db10e99c099e08
+
+# Test 109
+# Description: Invalid tag for message containing 13 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 77baedd10b2f80dbd9fbc1054f
+Out = 96db101663099e08
+
+# Test 110
+# Description: Invalid tag for message containing 13 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 77baedd10b2f80dbd9fbc1054f
+Out = 96db10169cf69e08
+
+# Test 111
+# Description: Invalid tag for message containing 13 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 77baedd10b2f80dbd9fbc1054f
+Out = 96db10169c096108
+
+# Test 112
+# Description: Invalid tag for message containing 13 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 77baedd10b2f80dbd9fbc1054f
+Out = 96db10169c099ef7
+
+# Test 113
+# Description: Invalid tag for message containing 14 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 1a731e78e55b250dc5b926a9dcf9
+Out = 190b1822e623172b
+
+# Test 114
+# Description: Invalid tag for message containing 14 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 1a731e78e55b250dc5b926a9dcf9
+Out = e6f41822e623172b
+
+# Test 115
+# Description: Invalid tag for message containing 14 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 1a731e78e55b250dc5b926a9dcf9
+Out = e60be722e623172b
+
+# Test 116
+# Description: Invalid tag for message containing 14 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 1a731e78e55b250dc5b926a9dcf9
+Out = e60b18dde623172b
+
+# Test 117
+# Description: Invalid tag for message containing 14 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 1a731e78e55b250dc5b926a9dcf9
+Out = e60b18221923172b
+
+# Test 118
+# Description: Invalid tag for message containing 14 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 1a731e78e55b250dc5b926a9dcf9
+Out = e60b1822e6dc172b
+
+# Test 119
+# Description: Invalid tag for message containing 14 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 1a731e78e55b250dc5b926a9dcf9
+Out = e60b1822e623e82b
+
+# Test 120
+# Description: Invalid tag for message containing 14 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 1a731e78e55b250dc5b926a9dcf9
+Out = e60b1822e62317d4
+
+# Test 121
+# Description: Invalid tag for message containing 15 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 70be82186d2abe9a9a2433607c969d
+Out = 87205b9b4112720b
+
+# Test 122
+# Description: Invalid tag for message containing 15 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 70be82186d2abe9a9a2433607c969d
+Out = 78df5b9b4112720b
+
+# Test 123
+# Description: Invalid tag for message containing 15 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 70be82186d2abe9a9a2433607c969d
+Out = 7820a49b4112720b
+
+# Test 124
+# Description: Invalid tag for message containing 15 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 70be82186d2abe9a9a2433607c969d
+Out = 78205b644112720b
+
+# Test 125
+# Description: Invalid tag for message containing 15 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 70be82186d2abe9a9a2433607c969d
+Out = 78205b9bbe12720b
+
+# Test 126
+# Description: Invalid tag for message containing 15 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 70be82186d2abe9a9a2433607c969d
+Out = 78205b9b41ed720b
+
+# Test 127
+# Description: Invalid tag for message containing 15 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 70be82186d2abe9a9a2433607c969d
+Out = 78205b9b41128d0b
+
+# Test 128
+# Description: Invalid tag for message containing 15 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 70be82186d2abe9a9a2433607c969d
+Out = 78205b9b411272f4
+
+# Test 129
+# Description: Invalid tag for message containing 16 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 6ac634a1991c3c97424897e6755bafeb
+Out = 80c8d139419b8fa0
+
+# Test 130
+# Description: Invalid tag for message containing 16 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 6ac634a1991c3c97424897e6755bafeb
+Out = 7f37d139419b8fa0
+
+# Test 131
+# Description: Invalid tag for message containing 16 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 6ac634a1991c3c97424897e6755bafeb
+Out = 7fc82e39419b8fa0
+
+# Test 132
+# Description: Invalid tag for message containing 16 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 6ac634a1991c3c97424897e6755bafeb
+Out = 7fc8d1c6419b8fa0
+
+# Test 133
+# Description: Invalid tag for message containing 16 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 6ac634a1991c3c97424897e6755bafeb
+Out = 7fc8d139be9b8fa0
+
+# Test 134
+# Description: Invalid tag for message containing 16 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 6ac634a1991c3c97424897e6755bafeb
+Out = 7fc8d13941648fa0
+
+# Test 135
+# Description: Invalid tag for message containing 16 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 6ac634a1991c3c97424897e6755bafeb
+Out = 7fc8d139419b70a0
+
+# Test 136
+# Description: Invalid tag for message containing 16 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 6ac634a1991c3c97424897e6755bafeb
+Out = 7fc8d139419b8f5f
+
+# Test 137
+# Description: Invalid tag for message containing 17 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 192c03a4fa58a35ae82208dff1f9f54fe0
+Out = 3c5014f740dcf7d5
+
+# Test 138
+# Description: Invalid tag for message containing 17 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 192c03a4fa58a35ae82208dff1f9f54fe0
+Out = c3af14f740dcf7d5
+
+# Test 139
+# Description: Invalid tag for message containing 17 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 192c03a4fa58a35ae82208dff1f9f54fe0
+Out = c350ebf740dcf7d5
+
+# Test 140
+# Description: Invalid tag for message containing 17 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 192c03a4fa58a35ae82208dff1f9f54fe0
+Out = c350140840dcf7d5
+
+# Test 141
+# Description: Invalid tag for message containing 17 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 192c03a4fa58a35ae82208dff1f9f54fe0
+Out = c35014f7bfdcf7d5
+
+# Test 142
+# Description: Invalid tag for message containing 17 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 192c03a4fa58a35ae82208dff1f9f54fe0
+Out = c35014f74023f7d5
+
+# Test 143
+# Description: Invalid tag for message containing 17 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 192c03a4fa58a35ae82208dff1f9f54fe0
+Out = c35014f740dc08d5
+
+# Test 144
+# Description: Invalid tag for message containing 17 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 192c03a4fa58a35ae82208dff1f9f54fe0
+Out = c35014f740dcf72a
+
+# Test 145
+# Description: Invalid tag for message containing 18 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 77e2b8d938b1890f4103600bfd3b32d2b1c3
+Out = 40efb83ba7c11d03
+
+# Test 146
+# Description: Invalid tag for message containing 18 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 77e2b8d938b1890f4103600bfd3b32d2b1c3
+Out = bf10b83ba7c11d03
+
+# Test 147
+# Description: Invalid tag for message containing 18 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 77e2b8d938b1890f4103600bfd3b32d2b1c3
+Out = bfef473ba7c11d03
+
+# Test 148
+# Description: Invalid tag for message containing 18 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 77e2b8d938b1890f4103600bfd3b32d2b1c3
+Out = bfefb8c4a7c11d03
+
+# Test 149
+# Description: Invalid tag for message containing 18 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 77e2b8d938b1890f4103600bfd3b32d2b1c3
+Out = bfefb83b58c11d03
+
+# Test 150
+# Description: Invalid tag for message containing 18 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 77e2b8d938b1890f4103600bfd3b32d2b1c3
+Out = bfefb83ba73e1d03
+
+# Test 151
+# Description: Invalid tag for message containing 18 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 77e2b8d938b1890f4103600bfd3b32d2b1c3
+Out = bfefb83ba7c1e203
+
+# Test 152
+# Description: Invalid tag for message containing 18 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 77e2b8d938b1890f4103600bfd3b32d2b1c3
+Out = bfefb83ba7c11dfc
+
+# Test 153
+# Description: Invalid tag for message containing 19 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 58370deec73a2ecbb74bb599347b768234fba1
+Out = fa9ff5edb8f29564
+
+# Test 154
+# Description: Invalid tag for message containing 19 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 58370deec73a2ecbb74bb599347b768234fba1
+Out = 0560f5edb8f29564
+
+# Test 155
+# Description: Invalid tag for message containing 19 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 58370deec73a2ecbb74bb599347b768234fba1
+Out = 059f0aedb8f29564
+
+# Test 156
+# Description: Invalid tag for message containing 19 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 58370deec73a2ecbb74bb599347b768234fba1
+Out = 059ff512b8f29564
+
+# Test 157
+# Description: Invalid tag for message containing 19 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 58370deec73a2ecbb74bb599347b768234fba1
+Out = 059ff5ed47f29564
+
+# Test 158
+# Description: Invalid tag for message containing 19 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 58370deec73a2ecbb74bb599347b768234fba1
+Out = 059ff5edb80d9564
+
+# Test 159
+# Description: Invalid tag for message containing 19 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 58370deec73a2ecbb74bb599347b768234fba1
+Out = 059ff5edb8f26a64
+
+# Test 160
+# Description: Invalid tag for message containing 19 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 58370deec73a2ecbb74bb599347b768234fba1
+Out = 059ff5edb8f2959b
+
+# Test 161
+# Description: Invalid tag for message containing 20 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 32f5f421f7773cb3a6ddb8516e1bcc50158d1cb6
+Out = f435b84b35566df6
+
+# Test 162
+# Description: Invalid tag for message containing 20 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 32f5f421f7773cb3a6ddb8516e1bcc50158d1cb6
+Out = 0bcab84b35566df6
+
+# Test 163
+# Description: Invalid tag for message containing 20 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 32f5f421f7773cb3a6ddb8516e1bcc50158d1cb6
+Out = 0b35474b35566df6
+
+# Test 164
+# Description: Invalid tag for message containing 20 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 32f5f421f7773cb3a6ddb8516e1bcc50158d1cb6
+Out = 0b35b8b435566df6
+
+# Test 165
+# Description: Invalid tag for message containing 20 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 32f5f421f7773cb3a6ddb8516e1bcc50158d1cb6
+Out = 0b35b84bca566df6
+
+# Test 166
+# Description: Invalid tag for message containing 20 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 32f5f421f7773cb3a6ddb8516e1bcc50158d1cb6
+Out = 0b35b84b35a96df6
+
+# Test 167
+# Description: Invalid tag for message containing 20 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 32f5f421f7773cb3a6ddb8516e1bcc50158d1cb6
+Out = 0b35b84b355692f6
+
+# Test 168
+# Description: Invalid tag for message containing 20 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 32f5f421f7773cb3a6ddb8516e1bcc50158d1cb6
+Out = 0b35b84b35566d09
+
+# Test 169
+# Description: Invalid tag for message containing 21 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = c1fec3d1fdc74040a35437d71a9c6db7eddd9619a4
+Out = feaa6e9a3f9d4d8f
+
+# Test 170
+# Description: Invalid tag for message containing 21 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = c1fec3d1fdc74040a35437d71a9c6db7eddd9619a4
+Out = 01556e9a3f9d4d8f
+
+# Test 171
+# Description: Invalid tag for message containing 21 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = c1fec3d1fdc74040a35437d71a9c6db7eddd9619a4
+Out = 01aa919a3f9d4d8f
+
+# Test 172
+# Description: Invalid tag for message containing 21 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = c1fec3d1fdc74040a35437d71a9c6db7eddd9619a4
+Out = 01aa6e653f9d4d8f
+
+# Test 173
+# Description: Invalid tag for message containing 21 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = c1fec3d1fdc74040a35437d71a9c6db7eddd9619a4
+Out = 01aa6e9ac09d4d8f
+
+# Test 174
+# Description: Invalid tag for message containing 21 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = c1fec3d1fdc74040a35437d71a9c6db7eddd9619a4
+Out = 01aa6e9a3f624d8f
+
+# Test 175
+# Description: Invalid tag for message containing 21 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = c1fec3d1fdc74040a35437d71a9c6db7eddd9619a4
+Out = 01aa6e9a3f9db28f
+
+# Test 176
+# Description: Invalid tag for message containing 21 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = c1fec3d1fdc74040a35437d71a9c6db7eddd9619a4
+Out = 01aa6e9a3f9d4d70
+
+# Test 177
+# Description: Invalid tag for message containing 22 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = b7ecb4a8115e4ad039d0da49334eb0c908f8716d3939
+Out = 4c908033f8370592
+
+# Test 178
+# Description: Invalid tag for message containing 22 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = b7ecb4a8115e4ad039d0da49334eb0c908f8716d3939
+Out = b36f8033f8370592
+
+# Test 179
+# Description: Invalid tag for message containing 22 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = b7ecb4a8115e4ad039d0da49334eb0c908f8716d3939
+Out = b3907f33f8370592
+
+# Test 180
+# Description: Invalid tag for message containing 22 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = b7ecb4a8115e4ad039d0da49334eb0c908f8716d3939
+Out = b39080ccf8370592
+
+# Test 181
+# Description: Invalid tag for message containing 22 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = b7ecb4a8115e4ad039d0da49334eb0c908f8716d3939
+Out = b390803307370592
+
+# Test 182
+# Description: Invalid tag for message containing 22 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = b7ecb4a8115e4ad039d0da49334eb0c908f8716d3939
+Out = b3908033f8c80592
+
+# Test 183
+# Description: Invalid tag for message containing 22 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = b7ecb4a8115e4ad039d0da49334eb0c908f8716d3939
+Out = b3908033f837fa92
+
+# Test 184
+# Description: Invalid tag for message containing 22 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = b7ecb4a8115e4ad039d0da49334eb0c908f8716d3939
+Out = b3908033f837056d
+
+# Test 185
+# Description: Invalid tag for message containing 23 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = cdbaadcff2c5448044541ad412ec82ed7c19ded67bf42a
+Out = 127c87ba38b9c22c
+
+# Test 186
+# Description: Invalid tag for message containing 23 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = cdbaadcff2c5448044541ad412ec82ed7c19ded67bf42a
+Out = ed8387ba38b9c22c
+
+# Test 187
+# Description: Invalid tag for message containing 23 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = cdbaadcff2c5448044541ad412ec82ed7c19ded67bf42a
+Out = ed7c78ba38b9c22c
+
+# Test 188
+# Description: Invalid tag for message containing 23 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = cdbaadcff2c5448044541ad412ec82ed7c19ded67bf42a
+Out = ed7c874538b9c22c
+
+# Test 189
+# Description: Invalid tag for message containing 23 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = cdbaadcff2c5448044541ad412ec82ed7c19ded67bf42a
+Out = ed7c87bac7b9c22c
+
+# Test 190
+# Description: Invalid tag for message containing 23 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = cdbaadcff2c5448044541ad412ec82ed7c19ded67bf42a
+Out = ed7c87ba3846c22c
+
+# Test 191
+# Description: Invalid tag for message containing 23 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = cdbaadcff2c5448044541ad412ec82ed7c19ded67bf42a
+Out = ed7c87ba38b93d2c
+
+# Test 192
+# Description: Invalid tag for message containing 23 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = cdbaadcff2c5448044541ad412ec82ed7c19ded67bf42a
+Out = ed7c87ba38b9c2d3
+
+# Test 193
+# Description: Invalid tag for message containing 24 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 01aa4c3cfc3d76028a4997a4c4065d923bef923272b81ee7
+Out = 453445aea10ebd79
+
+# Test 194
+# Description: Invalid tag for message containing 24 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 01aa4c3cfc3d76028a4997a4c4065d923bef923272b81ee7
+Out = bacb45aea10ebd79
+
+# Test 195
+# Description: Invalid tag for message containing 24 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 01aa4c3cfc3d76028a4997a4c4065d923bef923272b81ee7
+Out = ba34baaea10ebd79
+
+# Test 196
+# Description: Invalid tag for message containing 24 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 01aa4c3cfc3d76028a4997a4c4065d923bef923272b81ee7
+Out = ba344551a10ebd79
+
+# Test 197
+# Description: Invalid tag for message containing 24 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 01aa4c3cfc3d76028a4997a4c4065d923bef923272b81ee7
+Out = ba3445ae5e0ebd79
+
+# Test 198
+# Description: Invalid tag for message containing 24 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 01aa4c3cfc3d76028a4997a4c4065d923bef923272b81ee7
+Out = ba3445aea1f1bd79
+
+# Test 199
+# Description: Invalid tag for message containing 24 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 01aa4c3cfc3d76028a4997a4c4065d923bef923272b81ee7
+Out = ba3445aea10e4279
+
+# Test 200
+# Description: Invalid tag for message containing 24 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 01aa4c3cfc3d76028a4997a4c4065d923bef923272b81ee7
+Out = ba3445aea10ebd86
+
+# Test 201
+# Description: Invalid tag for message containing 25 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = e005bb543f1b307e1ce616151985fafb8109b539080a964b19
+Out = 9aaf8254af2d58d2
+
+# Test 202
+# Description: Invalid tag for message containing 25 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = e005bb543f1b307e1ce616151985fafb8109b539080a964b19
+Out = 65508254af2d58d2
+
+# Test 203
+# Description: Invalid tag for message containing 25 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = e005bb543f1b307e1ce616151985fafb8109b539080a964b19
+Out = 65af7d54af2d58d2
+
+# Test 204
+# Description: Invalid tag for message containing 25 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = e005bb543f1b307e1ce616151985fafb8109b539080a964b19
+Out = 65af82abaf2d58d2
+
+# Test 205
+# Description: Invalid tag for message containing 25 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = e005bb543f1b307e1ce616151985fafb8109b539080a964b19
+Out = 65af8254502d58d2
+
+# Test 206
+# Description: Invalid tag for message containing 25 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = e005bb543f1b307e1ce616151985fafb8109b539080a964b19
+Out = 65af8254afd258d2
+
+# Test 207
+# Description: Invalid tag for message containing 25 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = e005bb543f1b307e1ce616151985fafb8109b539080a964b19
+Out = 65af8254af2da7d2
+
+# Test 208
+# Description: Invalid tag for message containing 25 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = e005bb543f1b307e1ce616151985fafb8109b539080a964b19
+Out = 65af8254af2d582d
+
+# Test 209
+# Description: Invalid tag for message containing 26 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 633f30546b0d228e5d062904d8f6b16d6a9305c3e0b1dbd25177
+Out = 05cdef3971e92038
+
+# Test 210
+# Description: Invalid tag for message containing 26 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 633f30546b0d228e5d062904d8f6b16d6a9305c3e0b1dbd25177
+Out = fa32ef3971e92038
+
+# Test 211
+# Description: Invalid tag for message containing 26 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 633f30546b0d228e5d062904d8f6b16d6a9305c3e0b1dbd25177
+Out = facd103971e92038
+
+# Test 212
+# Description: Invalid tag for message containing 26 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 633f30546b0d228e5d062904d8f6b16d6a9305c3e0b1dbd25177
+Out = facdefc671e92038
+
+# Test 213
+# Description: Invalid tag for message containing 26 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 633f30546b0d228e5d062904d8f6b16d6a9305c3e0b1dbd25177
+Out = facdef398ee92038
+
+# Test 214
+# Description: Invalid tag for message containing 26 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 633f30546b0d228e5d062904d8f6b16d6a9305c3e0b1dbd25177
+Out = facdef3971162038
+
+# Test 215
+# Description: Invalid tag for message containing 26 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 633f30546b0d228e5d062904d8f6b16d6a9305c3e0b1dbd25177
+Out = facdef3971e9df38
+
+# Test 216
+# Description: Invalid tag for message containing 26 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 633f30546b0d228e5d062904d8f6b16d6a9305c3e0b1dbd25177
+Out = facdef3971e920c7
+
+# Test 217
+# Description: Invalid tag for message containing 27 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 7f8d18d146160a7446168a6bad697f6506d1464bcebfc41179b518
+Out = dba50ac22eec2482
+
+# Test 218
+# Description: Invalid tag for message containing 27 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 7f8d18d146160a7446168a6bad697f6506d1464bcebfc41179b518
+Out = 245a0ac22eec2482
+
+# Test 219
+# Description: Invalid tag for message containing 27 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 7f8d18d146160a7446168a6bad697f6506d1464bcebfc41179b518
+Out = 24a5f5c22eec2482
+
+# Test 220
+# Description: Invalid tag for message containing 27 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 7f8d18d146160a7446168a6bad697f6506d1464bcebfc41179b518
+Out = 24a50a3d2eec2482
+
+# Test 221
+# Description: Invalid tag for message containing 27 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 7f8d18d146160a7446168a6bad697f6506d1464bcebfc41179b518
+Out = 24a50ac2d1ec2482
+
+# Test 222
+# Description: Invalid tag for message containing 27 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 7f8d18d146160a7446168a6bad697f6506d1464bcebfc41179b518
+Out = 24a50ac22e132482
+
+# Test 223
+# Description: Invalid tag for message containing 27 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 7f8d18d146160a7446168a6bad697f6506d1464bcebfc41179b518
+Out = 24a50ac22eecdb82
+
+# Test 224
+# Description: Invalid tag for message containing 27 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 7f8d18d146160a7446168a6bad697f6506d1464bcebfc41179b518
+Out = 24a50ac22eec247d
+
+# Test 225
+# Description: Invalid tag for message containing 28 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 169d0c89c7c74e4d59002f87937c26d95ada7a35c7165412a7bc7a3d
+Out = 90017b0ba3ef44be
+
+# Test 226
+# Description: Invalid tag for message containing 28 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 169d0c89c7c74e4d59002f87937c26d95ada7a35c7165412a7bc7a3d
+Out = 6ffe7b0ba3ef44be
+
+# Test 227
+# Description: Invalid tag for message containing 28 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 169d0c89c7c74e4d59002f87937c26d95ada7a35c7165412a7bc7a3d
+Out = 6f01840ba3ef44be
+
+# Test 228
+# Description: Invalid tag for message containing 28 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 169d0c89c7c74e4d59002f87937c26d95ada7a35c7165412a7bc7a3d
+Out = 6f017bf4a3ef44be
+
+# Test 229
+# Description: Invalid tag for message containing 28 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 169d0c89c7c74e4d59002f87937c26d95ada7a35c7165412a7bc7a3d
+Out = 6f017b0b5cef44be
+
+# Test 230
+# Description: Invalid tag for message containing 28 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 169d0c89c7c74e4d59002f87937c26d95ada7a35c7165412a7bc7a3d
+Out = 6f017b0ba31044be
+
+# Test 231
+# Description: Invalid tag for message containing 28 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 169d0c89c7c74e4d59002f87937c26d95ada7a35c7165412a7bc7a3d
+Out = 6f017b0ba3efbbbe
+
+# Test 232
+# Description: Invalid tag for message containing 28 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 169d0c89c7c74e4d59002f87937c26d95ada7a35c7165412a7bc7a3d
+Out = 6f017b0ba3ef4441
+
+# Test 233
+# Description: Invalid tag for message containing 29 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 12b357ab795fc141635d0d7a00cd857a9b0bc5b6814bcbf036142929dd
+Out = c38935238e14a0e3
+
+# Test 234
+# Description: Invalid tag for message containing 29 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 12b357ab795fc141635d0d7a00cd857a9b0bc5b6814bcbf036142929dd
+Out = 3c7635238e14a0e3
+
+# Test 235
+# Description: Invalid tag for message containing 29 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 12b357ab795fc141635d0d7a00cd857a9b0bc5b6814bcbf036142929dd
+Out = 3c89ca238e14a0e3
+
+# Test 236
+# Description: Invalid tag for message containing 29 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 12b357ab795fc141635d0d7a00cd857a9b0bc5b6814bcbf036142929dd
+Out = 3c8935dc8e14a0e3
+
+# Test 237
+# Description: Invalid tag for message containing 29 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 12b357ab795fc141635d0d7a00cd857a9b0bc5b6814bcbf036142929dd
+Out = 3c8935237114a0e3
+
+# Test 238
+# Description: Invalid tag for message containing 29 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 12b357ab795fc141635d0d7a00cd857a9b0bc5b6814bcbf036142929dd
+Out = 3c8935238eeba0e3
+
+# Test 239
+# Description: Invalid tag for message containing 29 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 12b357ab795fc141635d0d7a00cd857a9b0bc5b6814bcbf036142929dd
+Out = 3c8935238e145fe3
+
+# Test 240
+# Description: Invalid tag for message containing 29 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 12b357ab795fc141635d0d7a00cd857a9b0bc5b6814bcbf036142929dd
+Out = 3c8935238e14a01c
+
+# Test 241
+# Description: Invalid tag for message containing 30 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 7eee5785a236cdad10044c33fbce69f7b5eae8f8c4e84c02ab29d4ab251d
+Out = 275f2c27f00ec8c7
+
+# Test 242
+# Description: Invalid tag for message containing 30 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 7eee5785a236cdad10044c33fbce69f7b5eae8f8c4e84c02ab29d4ab251d
+Out = d8a02c27f00ec8c7
+
+# Test 243
+# Description: Invalid tag for message containing 30 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 7eee5785a236cdad10044c33fbce69f7b5eae8f8c4e84c02ab29d4ab251d
+Out = d85fd327f00ec8c7
+
+# Test 244
+# Description: Invalid tag for message containing 30 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 7eee5785a236cdad10044c33fbce69f7b5eae8f8c4e84c02ab29d4ab251d
+Out = d85f2cd8f00ec8c7
+
+# Test 245
+# Description: Invalid tag for message containing 30 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 7eee5785a236cdad10044c33fbce69f7b5eae8f8c4e84c02ab29d4ab251d
+Out = d85f2c270f0ec8c7
+
+# Test 246
+# Description: Invalid tag for message containing 30 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 7eee5785a236cdad10044c33fbce69f7b5eae8f8c4e84c02ab29d4ab251d
+Out = d85f2c27f0f1c8c7
+
+# Test 247
+# Description: Invalid tag for message containing 30 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 7eee5785a236cdad10044c33fbce69f7b5eae8f8c4e84c02ab29d4ab251d
+Out = d85f2c27f00e37c7
+
+# Test 248
+# Description: Invalid tag for message containing 30 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 7eee5785a236cdad10044c33fbce69f7b5eae8f8c4e84c02ab29d4ab251d
+Out = d85f2c27f00ec838
+
+# Test 249
+# Description: Invalid tag for message containing 31 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 4bf8745eb0b18d2f343d6ccf5afc5b14d0fdb13d51b7f0338548b1eb5d009d
+Out = cc605cdcd3d1e6df
+
+# Test 250
+# Description: Invalid tag for message containing 31 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 4bf8745eb0b18d2f343d6ccf5afc5b14d0fdb13d51b7f0338548b1eb5d009d
+Out = 339f5cdcd3d1e6df
+
+# Test 251
+# Description: Invalid tag for message containing 31 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 4bf8745eb0b18d2f343d6ccf5afc5b14d0fdb13d51b7f0338548b1eb5d009d
+Out = 3360a3dcd3d1e6df
+
+# Test 252
+# Description: Invalid tag for message containing 31 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 4bf8745eb0b18d2f343d6ccf5afc5b14d0fdb13d51b7f0338548b1eb5d009d
+Out = 33605c23d3d1e6df
+
+# Test 253
+# Description: Invalid tag for message containing 31 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 4bf8745eb0b18d2f343d6ccf5afc5b14d0fdb13d51b7f0338548b1eb5d009d
+Out = 33605cdc2cd1e6df
+
+# Test 254
+# Description: Invalid tag for message containing 31 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 4bf8745eb0b18d2f343d6ccf5afc5b14d0fdb13d51b7f0338548b1eb5d009d
+Out = 33605cdcd32ee6df
+
+# Test 255
+# Description: Invalid tag for message containing 31 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 4bf8745eb0b18d2f343d6ccf5afc5b14d0fdb13d51b7f0338548b1eb5d009d
+Out = 33605cdcd3d119df
+
+# Test 256
+# Description: Invalid tag for message containing 31 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 4bf8745eb0b18d2f343d6ccf5afc5b14d0fdb13d51b7f0338548b1eb5d009d
+Out = 33605cdcd3d1e620
+
+# Test 257
+# Description: Invalid tag for message containing 32 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 8b75bec71997b9a9785d69e8ad96a3fbb7aaf46118f48f165c9922dc77065105
+Out = e30d98490d1378e0
+
+# Test 258
+# Description: Invalid tag for message containing 32 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 8b75bec71997b9a9785d69e8ad96a3fbb7aaf46118f48f165c9922dc77065105
+Out = 1cf298490d1378e0
+
+# Test 259
+# Description: Invalid tag for message containing 32 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 8b75bec71997b9a9785d69e8ad96a3fbb7aaf46118f48f165c9922dc77065105
+Out = 1c0d67490d1378e0
+
+# Test 260
+# Description: Invalid tag for message containing 32 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 8b75bec71997b9a9785d69e8ad96a3fbb7aaf46118f48f165c9922dc77065105
+Out = 1c0d98b60d1378e0
+
+# Test 261
+# Description: Invalid tag for message containing 32 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 8b75bec71997b9a9785d69e8ad96a3fbb7aaf46118f48f165c9922dc77065105
+Out = 1c0d9849f21378e0
+
+# Test 262
+# Description: Invalid tag for message containing 32 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 8b75bec71997b9a9785d69e8ad96a3fbb7aaf46118f48f165c9922dc77065105
+Out = 1c0d98490dec78e0
+
+# Test 263
+# Description: Invalid tag for message containing 32 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 8b75bec71997b9a9785d69e8ad96a3fbb7aaf46118f48f165c9922dc77065105
+Out = 1c0d98490d1387e0
+
+# Test 264
+# Description: Invalid tag for message containing 32 bytes.
+Key = 59c52b17488b2d2bff1d817dac3335db99537e1dbd8e0059
+In = 8b75bec71997b9a9785d69e8ad96a3fbb7aaf46118f48f165c9922dc77065105
+Out = 1c0d98490d13781f
+

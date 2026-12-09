@@ -1,0 +1,327 @@
+[HMAC(SHA-160)]
+
+Correct = false
+# Test 1
+# Description: (Wycheproof) Flipped bit 0 in tag
+Key = 000102030405060708090a0b0c0d0e0f10111213
+In = 
+Out = 07e8ad50fc1035823661d979e2968968cecd03d9
+
+# Test 2
+# Description: (Wycheproof) Flipped bit 0 in tag
+Key = 000102030405060708090a0b0c0d0e0f10111213
+In = 000102030405060708090a0b0c0d0e0f
+Out = e5641600cedd7e12063deaea0788785f56113520
+
+# Test 3
+# Description: (Wycheproof) Flipped bit 1 in tag
+Key = 000102030405060708090a0b0c0d0e0f10111213
+In = 
+Out = 04e8ad50fc1035823661d979e2968968cecd03d9
+
+# Test 4
+# Description: (Wycheproof) Flipped bit 1 in tag
+Key = 000102030405060708090a0b0c0d0e0f10111213
+In = 000102030405060708090a0b0c0d0e0f
+Out = e6641600cedd7e12063deaea0788785f56113520
+
+# Test 5
+# Description: (Wycheproof) Flipped bit 7 in tag
+Key = 000102030405060708090a0b0c0d0e0f10111213
+In = 
+Out = 86e8ad50fc1035823661d979e2968968cecd03d9
+
+# Test 6
+# Description: (Wycheproof) Flipped bit 7 in tag
+Key = 000102030405060708090a0b0c0d0e0f10111213
+In = 000102030405060708090a0b0c0d0e0f
+Out = 64641600cedd7e12063deaea0788785f56113520
+
+# Test 7
+# Description: (Wycheproof) Flipped bit 8 in tag
+Key = 000102030405060708090a0b0c0d0e0f10111213
+In = 
+Out = 06e9ad50fc1035823661d979e2968968cecd03d9
+
+# Test 8
+# Description: (Wycheproof) Flipped bit 8 in tag
+Key = 000102030405060708090a0b0c0d0e0f10111213
+In = 000102030405060708090a0b0c0d0e0f
+Out = e4651600cedd7e12063deaea0788785f56113520
+
+# Test 9
+# Description: (Wycheproof) Flipped bit 31 in tag
+Key = 000102030405060708090a0b0c0d0e0f10111213
+In = 
+Out = 06e8add0fc1035823661d979e2968968cecd03d9
+
+# Test 10
+# Description: (Wycheproof) Flipped bit 31 in tag
+Key = 000102030405060708090a0b0c0d0e0f10111213
+In = 000102030405060708090a0b0c0d0e0f
+Out = e4641680cedd7e12063deaea0788785f56113520
+
+# Test 11
+# Description: (Wycheproof) Flipped bit 32 in tag
+Key = 000102030405060708090a0b0c0d0e0f10111213
+In = 
+Out = 06e8ad50fd1035823661d979e2968968cecd03d9
+
+# Test 12
+# Description: (Wycheproof) Flipped bit 32 in tag
+Key = 000102030405060708090a0b0c0d0e0f10111213
+In = 000102030405060708090a0b0c0d0e0f
+Out = e4641600cfdd7e12063deaea0788785f56113520
+
+# Test 13
+# Description: (Wycheproof) Flipped bit 33 in tag
+Key = 000102030405060708090a0b0c0d0e0f10111213
+In = 
+Out = 06e8ad50fe1035823661d979e2968968cecd03d9
+
+# Test 14
+# Description: (Wycheproof) Flipped bit 33 in tag
+Key = 000102030405060708090a0b0c0d0e0f10111213
+In = 000102030405060708090a0b0c0d0e0f
+Out = e4641600ccdd7e12063deaea0788785f56113520
+
+# Test 15
+# Description: (Wycheproof) Flipped bit 63 in tag
+Key = 000102030405060708090a0b0c0d0e0f10111213
+In = 
+Out = 06e8ad50fc1035023661d979e2968968cecd03d9
+
+# Test 16
+# Description: (Wycheproof) Flipped bit 63 in tag
+Key = 000102030405060708090a0b0c0d0e0f10111213
+In = 000102030405060708090a0b0c0d0e0f
+Out = e4641600cedd7e92063deaea0788785f56113520
+
+# Test 17
+# Description: (Wycheproof) Flipped bit 64 in tag
+Key = 000102030405060708090a0b0c0d0e0f10111213
+In = 
+Out = 06e8ad50fc1035823761d979e2968968cecd03d9
+
+# Test 18
+# Description: (Wycheproof) Flipped bit 64 in tag
+Key = 000102030405060708090a0b0c0d0e0f10111213
+In = 000102030405060708090a0b0c0d0e0f
+Out = e4641600cedd7e12073deaea0788785f56113520
+
+# Test 19
+# Description: (Wycheproof) Flipped bit 71 in tag
+Key = 000102030405060708090a0b0c0d0e0f10111213
+In = 
+Out = 06e8ad50fc103582b661d979e2968968cecd03d9
+
+# Test 20
+# Description: (Wycheproof) Flipped bit 71 in tag
+Key = 000102030405060708090a0b0c0d0e0f10111213
+In = 000102030405060708090a0b0c0d0e0f
+Out = e4641600cedd7e12863deaea0788785f56113520
+
+# Test 21
+# Description: (Wycheproof) Flipped bit 77 in tag
+Key = 000102030405060708090a0b0c0d0e0f10111213
+In = 
+Out = 06e8ad50fc1035823641d979e2968968cecd03d9
+
+# Test 22
+# Description: (Wycheproof) Flipped bit 77 in tag
+Key = 000102030405060708090a0b0c0d0e0f10111213
+In = 000102030405060708090a0b0c0d0e0f
+Out = e4641600cedd7e12061deaea0788785f56113520
+
+# Test 23
+# Description: (Wycheproof) Flipped bit 80 in tag
+Key = 000102030405060708090a0b0c0d0e0f10111213
+In = 
+Out = 06e8ad50fc1035823661d879e2968968cecd03d9
+
+# Test 24
+# Description: (Wycheproof) Flipped bit 80 in tag
+Key = 000102030405060708090a0b0c0d0e0f10111213
+In = 000102030405060708090a0b0c0d0e0f
+Out = e4641600cedd7e12063debea0788785f56113520
+
+# Test 25
+# Description: (Wycheproof) Flipped bit 96 in tag
+Key = 000102030405060708090a0b0c0d0e0f10111213
+In = 
+Out = 06e8ad50fc1035823661d979e3968968cecd03d9
+
+# Test 26
+# Description: (Wycheproof) Flipped bit 96 in tag
+Key = 000102030405060708090a0b0c0d0e0f10111213
+In = 000102030405060708090a0b0c0d0e0f
+Out = e4641600cedd7e12063deaea0688785f56113520
+
+# Test 27
+# Description: (Wycheproof) Flipped bit 97 in tag
+Key = 000102030405060708090a0b0c0d0e0f10111213
+In = 
+Out = 06e8ad50fc1035823661d979e0968968cecd03d9
+
+# Test 28
+# Description: (Wycheproof) Flipped bit 97 in tag
+Key = 000102030405060708090a0b0c0d0e0f10111213
+In = 000102030405060708090a0b0c0d0e0f
+Out = e4641600cedd7e12063deaea0588785f56113520
+
+# Test 29
+# Description: (Wycheproof) Flipped bit 103 in tag
+Key = 000102030405060708090a0b0c0d0e0f10111213
+In = 
+Out = 06e8ad50fc1035823661d97962968968cecd03d9
+
+# Test 30
+# Description: (Wycheproof) Flipped bit 103 in tag
+Key = 000102030405060708090a0b0c0d0e0f10111213
+In = 000102030405060708090a0b0c0d0e0f
+Out = e4641600cedd7e12063deaea8788785f56113520
+
+# Test 31
+# Description: (Wycheproof) Flipped bit 152 in tag
+Key = 000102030405060708090a0b0c0d0e0f10111213
+In = 
+Out = 06e8ad50fc1035823661d979e2968968cecd03d8
+
+# Test 32
+# Description: (Wycheproof) Flipped bit 152 in tag
+Key = 000102030405060708090a0b0c0d0e0f10111213
+In = 000102030405060708090a0b0c0d0e0f
+Out = e4641600cedd7e12063deaea0788785f56113521
+
+# Test 33
+# Description: (Wycheproof) Flipped bit 153 in tag
+Key = 000102030405060708090a0b0c0d0e0f10111213
+In = 
+Out = 06e8ad50fc1035823661d979e2968968cecd03db
+
+# Test 34
+# Description: (Wycheproof) Flipped bit 153 in tag
+Key = 000102030405060708090a0b0c0d0e0f10111213
+In = 000102030405060708090a0b0c0d0e0f
+Out = e4641600cedd7e12063deaea0788785f56113522
+
+# Test 35
+# Description: (Wycheproof) Flipped bit 158 in tag
+Key = 000102030405060708090a0b0c0d0e0f10111213
+In = 
+Out = 06e8ad50fc1035823661d979e2968968cecd0399
+
+# Test 36
+# Description: (Wycheproof) Flipped bit 158 in tag
+Key = 000102030405060708090a0b0c0d0e0f10111213
+In = 000102030405060708090a0b0c0d0e0f
+Out = e4641600cedd7e12063deaea0788785f56113560
+
+# Test 37
+# Description: (Wycheproof) Flipped bit 159 in tag
+Key = 000102030405060708090a0b0c0d0e0f10111213
+In = 
+Out = 06e8ad50fc1035823661d979e2968968cecd0359
+
+# Test 38
+# Description: (Wycheproof) Flipped bit 159 in tag
+Key = 000102030405060708090a0b0c0d0e0f10111213
+In = 000102030405060708090a0b0c0d0e0f
+Out = e4641600cedd7e12063deaea0788785f561135a0
+
+# Test 39
+# Description: (Wycheproof) Flipped bits 0 and 64 in tag
+Key = 000102030405060708090a0b0c0d0e0f10111213
+In = 
+Out = 07e8ad50fc1035823761d979e2968968cecd03d9
+
+# Test 40
+# Description: (Wycheproof) Flipped bits 0 and 64 in tag
+Key = 000102030405060708090a0b0c0d0e0f10111213
+In = 000102030405060708090a0b0c0d0e0f
+Out = e5641600cedd7e12073deaea0788785f56113520
+
+# Test 41
+# Description: (Wycheproof) Flipped bits 31 and 63 in tag
+Key = 000102030405060708090a0b0c0d0e0f10111213
+In = 
+Out = 06e8add0fc1035023661d979e2968968cecd03d9
+
+# Test 42
+# Description: (Wycheproof) Flipped bits 31 and 63 in tag
+Key = 000102030405060708090a0b0c0d0e0f10111213
+In = 000102030405060708090a0b0c0d0e0f
+Out = e4641680cedd7e92063deaea0788785f56113520
+
+# Test 43
+# Description: (Wycheproof) Flipped bits 63 and 127 in tag
+Key = 000102030405060708090a0b0c0d0e0f10111213
+In = 
+Out = 06e8ad50fc1035023661d979e29689e8cecd03d9
+
+# Test 44
+# Description: (Wycheproof) Flipped bits 63 and 127 in tag
+Key = 000102030405060708090a0b0c0d0e0f10111213
+In = 000102030405060708090a0b0c0d0e0f
+Out = e4641600cedd7e92063deaea078878df56113520
+
+# Test 45
+# Description: (Wycheproof) all bits of tag flipped
+Key = 000102030405060708090a0b0c0d0e0f10111213
+In = 
+Out = f91752af03efca7dc99e26861d6976973132fc26
+
+# Test 46
+# Description: (Wycheproof) all bits of tag flipped
+Key = 000102030405060708090a0b0c0d0e0f10111213
+In = 000102030405060708090a0b0c0d0e0f
+Out = 1b9be9ff312281edf9c21515f87787a0a9eecadf
+
+# Test 47
+# Description: (Wycheproof) Tag changed to all zero
+Key = 000102030405060708090a0b0c0d0e0f10111213
+In = 
+Out = 0000000000000000000000000000000000000000
+
+# Test 48
+# Description: (Wycheproof) Tag changed to all zero
+Key = 000102030405060708090a0b0c0d0e0f10111213
+In = 000102030405060708090a0b0c0d0e0f
+Out = 0000000000000000000000000000000000000000
+
+# Test 49
+# Description: (Wycheproof) tag changed to all 1
+Key = 000102030405060708090a0b0c0d0e0f10111213
+In = 
+Out = ffffffffffffffffffffffffffffffffffffffff
+
+# Test 50
+# Description: (Wycheproof) tag changed to all 1
+Key = 000102030405060708090a0b0c0d0e0f10111213
+In = 000102030405060708090a0b0c0d0e0f
+Out = ffffffffffffffffffffffffffffffffffffffff
+
+# Test 51
+# Description: (Wycheproof) msbs changed in tag
+Key = 000102030405060708090a0b0c0d0e0f10111213
+In = 
+Out = 86682dd07c90b502b6e159f9621609e84e4d8359
+
+# Test 52
+# Description: (Wycheproof) msbs changed in tag
+Key = 000102030405060708090a0b0c0d0e0f10111213
+In = 000102030405060708090a0b0c0d0e0f
+Out = 64e496804e5dfe9286bd6a6a8708f8dfd691b5a0
+
+# Test 53
+# Description: (Wycheproof) lsbs changed in tag
+Key = 000102030405060708090a0b0c0d0e0f10111213
+In = 
+Out = 07e9ac51fd1134833760d878e3978869cfcc02d8
+
+# Test 54
+# Description: (Wycheproof) lsbs changed in tag
+Key = 000102030405060708090a0b0c0d0e0f10111213
+In = 000102030405060708090a0b0c0d0e0f
+Out = e5651701cfdc7f13073cebeb0689795e57103421
+
