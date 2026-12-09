@@ -1,0 +1,890 @@
+{
+    "test 0001": {
+        "debug_information": {
+            "decrypted_blocks": "f708080808080808",
+            "test_description": "invalid ciphertext for 0-byte plaintext (Byte #0 of padding is incorrect)"
+        },
+        "inputs": {
+            "ciphertext": "c9d086d559e10df1",
+            "iv": "a397ca352ca51a6b",
+            "key": "d1cb20ce2f36253bd306e515bbfa"
+        },
+        "outputs": {}
+    },
+    "test 0002": {
+        "debug_information": {
+            "decrypted_blocks": "08f7080808080808",
+            "test_description": "invalid ciphertext for 0-byte plaintext (Byte #1 of padding is incorrect)"
+        },
+        "inputs": {
+            "ciphertext": "ef34787395ffecce",
+            "iv": "a397ca352ca51a6b",
+            "key": "d1cb20ce2f36253bd306e515bbfa"
+        },
+        "outputs": {}
+    },
+    "test 0003": {
+        "debug_information": {
+            "decrypted_blocks": "0808f70808080808",
+            "test_description": "invalid ciphertext for 0-byte plaintext (Byte #2 of padding is incorrect)"
+        },
+        "inputs": {
+            "ciphertext": "02f1f9e1415fd31c",
+            "iv": "a397ca352ca51a6b",
+            "key": "d1cb20ce2f36253bd306e515bbfa"
+        },
+        "outputs": {}
+    },
+    "test 0004": {
+        "debug_information": {
+            "decrypted_blocks": "080808f708080808",
+            "test_description": "invalid ciphertext for 0-byte plaintext (Byte #3 of padding is incorrect)"
+        },
+        "inputs": {
+            "ciphertext": "8d8d08ab57ea9c46",
+            "iv": "a397ca352ca51a6b",
+            "key": "d1cb20ce2f36253bd306e515bbfa"
+        },
+        "outputs": {}
+    },
+    "test 0005": {
+        "debug_information": {
+            "decrypted_blocks": "08080808f7080808",
+            "test_description": "invalid ciphertext for 0-byte plaintext (Byte #4 of padding is incorrect)"
+        },
+        "inputs": {
+            "ciphertext": "f106c47ec40dd6ec",
+            "iv": "a397ca352ca51a6b",
+            "key": "d1cb20ce2f36253bd306e515bbfa"
+        },
+        "outputs": {}
+    },
+    "test 0006": {
+        "debug_information": {
+            "decrypted_blocks": "0808080808f70808",
+            "test_description": "invalid ciphertext for 0-byte plaintext (Byte #5 of padding is incorrect)"
+        },
+        "inputs": {
+            "ciphertext": "47e8476fb5f34ba0",
+            "iv": "a397ca352ca51a6b",
+            "key": "d1cb20ce2f36253bd306e515bbfa"
+        },
+        "outputs": {}
+    },
+    "test 0007": {
+        "debug_information": {
+            "decrypted_blocks": "080808080808f708",
+            "test_description": "invalid ciphertext for 0-byte plaintext (Byte #6 of padding is incorrect)"
+        },
+        "inputs": {
+            "ciphertext": "7297703927628f52",
+            "iv": "a397ca352ca51a6b",
+            "key": "d1cb20ce2f36253bd306e515bbfa"
+        },
+        "outputs": {}
+    },
+    "test 0008": {
+        "debug_information": {
+            "decrypted_blocks": "08080808080808f7",
+            "test_description": "invalid ciphertext for 0-byte plaintext (Byte #7 of padding is incorrect)"
+        },
+        "inputs": {
+            "ciphertext": "9d2c81535d991a89",
+            "iv": "a397ca352ca51a6b",
+            "key": "d1cb20ce2f36253bd306e515bbfa"
+        },
+        "outputs": {}
+    },
+    "test 0009": {
+        "debug_information": {
+            "decrypted_blocks": "40f8070707070707",
+            "test_description": "invalid ciphertext for 1-byte plaintext (Byte #0 of padding is incorrect)"
+        },
+        "inputs": {
+            "ciphertext": "74a12aa612786178",
+            "iv": "b5e0558c89922dce",
+            "key": "967cf53f66cb65d30be9164c3d6e"
+        },
+        "outputs": {}
+    },
+    "test 0010": {
+        "debug_information": {
+            "decrypted_blocks": "4007f80707070707",
+            "test_description": "invalid ciphertext for 1-byte plaintext (Byte #1 of padding is incorrect)"
+        },
+        "inputs": {
+            "ciphertext": "70a9ae4ada9415ad",
+            "iv": "b5e0558c89922dce",
+            "key": "967cf53f66cb65d30be9164c3d6e"
+        },
+        "outputs": {}
+    },
+    "test 0011": {
+        "debug_information": {
+            "decrypted_blocks": "400707f807070707",
+            "test_description": "invalid ciphertext for 1-byte plaintext (Byte #2 of padding is incorrect)"
+        },
+        "inputs": {
+            "ciphertext": "40fc64ec12628714",
+            "iv": "b5e0558c89922dce",
+            "key": "967cf53f66cb65d30be9164c3d6e"
+        },
+        "outputs": {}
+    },
+    "test 0012": {
+        "debug_information": {
+            "decrypted_blocks": "40070707f8070707",
+            "test_description": "invalid ciphertext for 1-byte plaintext (Byte #3 of padding is incorrect)"
+        },
+        "inputs": {
+            "ciphertext": "0fdf9dbb76a35594",
+            "iv": "b5e0558c89922dce",
+            "key": "967cf53f66cb65d30be9164c3d6e"
+        },
+        "outputs": {}
+    },
+    "test 0013": {
+        "debug_information": {
+            "decrypted_blocks": "4007070707f80707",
+            "test_description": "invalid ciphertext for 1-byte plaintext (Byte #4 of padding is incorrect)"
+        },
+        "inputs": {
+            "ciphertext": "64bdb189c739535b",
+            "iv": "b5e0558c89922dce",
+            "key": "967cf53f66cb65d30be9164c3d6e"
+        },
+        "outputs": {}
+    },
+    "test 0014": {
+        "debug_information": {
+            "decrypted_blocks": "400707070707f807",
+            "test_description": "invalid ciphertext for 1-byte plaintext (Byte #5 of padding is incorrect)"
+        },
+        "inputs": {
+            "ciphertext": "ea6917aa411f6b15",
+            "iv": "b5e0558c89922dce",
+            "key": "967cf53f66cb65d30be9164c3d6e"
+        },
+        "outputs": {}
+    },
+    "test 0015": {
+        "debug_information": {
+            "decrypted_blocks": "40070707070707f8",
+            "test_description": "invalid ciphertext for 1-byte plaintext (Byte #6 of padding is incorrect)"
+        },
+        "inputs": {
+            "ciphertext": "b37e6e2860639342",
+            "iv": "b5e0558c89922dce",
+            "key": "967cf53f66cb65d30be9164c3d6e"
+        },
+        "outputs": {}
+    },
+    "test 0016": {
+        "debug_information": {
+            "decrypted_blocks": "84dbf90606060606",
+            "test_description": "invalid ciphertext for 2-byte plaintext (Byte #0 of padding is incorrect)"
+        },
+        "inputs": {
+            "ciphertext": "a4b42c6a552074fc",
+            "iv": "5447e977f815f36c",
+            "key": "7624065425c9be083b6d995fe316"
+        },
+        "outputs": {}
+    },
+    "test 0017": {
+        "debug_information": {
+            "decrypted_blocks": "84db06f906060606",
+            "test_description": "invalid ciphertext for 2-byte plaintext (Byte #1 of padding is incorrect)"
+        },
+        "inputs": {
+            "ciphertext": "0015cfb6daf74c98",
+            "iv": "5447e977f815f36c",
+            "key": "7624065425c9be083b6d995fe316"
+        },
+        "outputs": {}
+    },
+    "test 0018": {
+        "debug_information": {
+            "decrypted_blocks": "84db0606f9060606",
+            "test_description": "invalid ciphertext for 2-byte plaintext (Byte #2 of padding is incorrect)"
+        },
+        "inputs": {
+            "ciphertext": "c6370d96e0e965fe",
+            "iv": "5447e977f815f36c",
+            "key": "7624065425c9be083b6d995fe316"
+        },
+        "outputs": {}
+    },
+    "test 0019": {
+        "debug_information": {
+            "decrypted_blocks": "84db060606f90606",
+            "test_description": "invalid ciphertext for 2-byte plaintext (Byte #3 of padding is incorrect)"
+        },
+        "inputs": {
+            "ciphertext": "fed2193cecd70a28",
+            "iv": "5447e977f815f36c",
+            "key": "7624065425c9be083b6d995fe316"
+        },
+        "outputs": {}
+    },
+    "test 0020": {
+        "debug_information": {
+            "decrypted_blocks": "84db06060606f906",
+            "test_description": "invalid ciphertext for 2-byte plaintext (Byte #4 of padding is incorrect)"
+        },
+        "inputs": {
+            "ciphertext": "838904dbd2539969",
+            "iv": "5447e977f815f36c",
+            "key": "7624065425c9be083b6d995fe316"
+        },
+        "outputs": {}
+    },
+    "test 0021": {
+        "debug_information": {
+            "decrypted_blocks": "84db0606060606f9",
+            "test_description": "invalid ciphertext for 2-byte plaintext (Byte #5 of padding is incorrect)"
+        },
+        "inputs": {
+            "ciphertext": "5e6c0997f232cb5b",
+            "iv": "5447e977f815f36c",
+            "key": "7624065425c9be083b6d995fe316"
+        },
+        "outputs": {}
+    },
+    "test 0022": {
+        "debug_information": {
+            "decrypted_blocks": "61b574fa05050505",
+            "test_description": "invalid ciphertext for 3-byte plaintext (Byte #0 of padding is incorrect)"
+        },
+        "inputs": {
+            "ciphertext": "f479353f7bd924bb",
+            "iv": "6aaea251acf9c003",
+            "key": "d99cac6ea9a6c245fb1d1fe95fac"
+        },
+        "outputs": {}
+    },
+    "test 0023": {
+        "debug_information": {
+            "decrypted_blocks": "61b57405fa050505",
+            "test_description": "invalid ciphertext for 3-byte plaintext (Byte #1 of padding is incorrect)"
+        },
+        "inputs": {
+            "ciphertext": "bdb497568e94a313",
+            "iv": "6aaea251acf9c003",
+            "key": "d99cac6ea9a6c245fb1d1fe95fac"
+        },
+        "outputs": {}
+    },
+    "test 0024": {
+        "debug_information": {
+            "decrypted_blocks": "61b5740505fa0505",
+            "test_description": "invalid ciphertext for 3-byte plaintext (Byte #2 of padding is incorrect)"
+        },
+        "inputs": {
+            "ciphertext": "83aa77865f025224",
+            "iv": "6aaea251acf9c003",
+            "key": "d99cac6ea9a6c245fb1d1fe95fac"
+        },
+        "outputs": {}
+    },
+    "test 0025": {
+        "debug_information": {
+            "decrypted_blocks": "61b574050505fa05",
+            "test_description": "invalid ciphertext for 3-byte plaintext (Byte #3 of padding is incorrect)"
+        },
+        "inputs": {
+            "ciphertext": "3fc9476082ba00a1",
+            "iv": "6aaea251acf9c003",
+            "key": "d99cac6ea9a6c245fb1d1fe95fac"
+        },
+        "outputs": {}
+    },
+    "test 0026": {
+        "debug_information": {
+            "decrypted_blocks": "61b57405050505fa",
+            "test_description": "invalid ciphertext for 3-byte plaintext (Byte #4 of padding is incorrect)"
+        },
+        "inputs": {
+            "ciphertext": "8885d266e53f09c5",
+            "iv": "6aaea251acf9c003",
+            "key": "d99cac6ea9a6c245fb1d1fe95fac"
+        },
+        "outputs": {}
+    },
+    "test 0027": {
+        "debug_information": {
+            "decrypted_blocks": "fe62ee5afb040404",
+            "test_description": "invalid ciphertext for 4-byte plaintext (Byte #0 of padding is incorrect)"
+        },
+        "inputs": {
+            "ciphertext": "57c98f07d54816bf",
+            "iv": "79da51ecaa4c25c3",
+            "key": "0c749927f88e9df76320362b46c2"
+        },
+        "outputs": {}
+    },
+    "test 0028": {
+        "debug_information": {
+            "decrypted_blocks": "fe62ee5a04fb0404",
+            "test_description": "invalid ciphertext for 4-byte plaintext (Byte #1 of padding is incorrect)"
+        },
+        "inputs": {
+            "ciphertext": "44a91bf058893413",
+            "iv": "79da51ecaa4c25c3",
+            "key": "0c749927f88e9df76320362b46c2"
+        },
+        "outputs": {}
+    },
+    "test 0029": {
+        "debug_information": {
+            "decrypted_blocks": "fe62ee5a0404fb04",
+            "test_description": "invalid ciphertext for 4-byte plaintext (Byte #2 of padding is incorrect)"
+        },
+        "inputs": {
+            "ciphertext": "57fbe36c3d78ed99",
+            "iv": "79da51ecaa4c25c3",
+            "key": "0c749927f88e9df76320362b46c2"
+        },
+        "outputs": {}
+    },
+    "test 0030": {
+        "debug_information": {
+            "decrypted_blocks": "fe62ee5a040404fb",
+            "test_description": "invalid ciphertext for 4-byte plaintext (Byte #3 of padding is incorrect)"
+        },
+        "inputs": {
+            "ciphertext": "a3b382a122815c3c",
+            "iv": "79da51ecaa4c25c3",
+            "key": "0c749927f88e9df76320362b46c2"
+        },
+        "outputs": {}
+    },
+    "test 0031": {
+        "debug_information": {
+            "decrypted_blocks": "78b5cba4ecfc0303",
+            "test_description": "invalid ciphertext for 5-byte plaintext (Byte #0 of padding is incorrect)"
+        },
+        "inputs": {
+            "ciphertext": "ca6ae89606577e89",
+            "iv": "80240b0d86c85887",
+            "key": "d3a01cde97ac87404d7e3a82807e"
+        },
+        "outputs": {}
+    },
+    "test 0032": {
+        "debug_information": {
+            "decrypted_blocks": "78b5cba4ec03fc03",
+            "test_description": "invalid ciphertext for 5-byte plaintext (Byte #1 of padding is incorrect)"
+        },
+        "inputs": {
+            "ciphertext": "1e0dbbbe61e929bb",
+            "iv": "80240b0d86c85887",
+            "key": "d3a01cde97ac87404d7e3a82807e"
+        },
+        "outputs": {}
+    },
+    "test 0033": {
+        "debug_information": {
+            "decrypted_blocks": "78b5cba4ec0303fc",
+            "test_description": "invalid ciphertext for 5-byte plaintext (Byte #2 of padding is incorrect)"
+        },
+        "inputs": {
+            "ciphertext": "af7cd3609a4da321",
+            "iv": "80240b0d86c85887",
+            "key": "d3a01cde97ac87404d7e3a82807e"
+        },
+        "outputs": {}
+    },
+    "test 0034": {
+        "debug_information": {
+            "decrypted_blocks": "422a8a868e9dfd02",
+            "test_description": "invalid ciphertext for 6-byte plaintext (Byte #0 of padding is incorrect)"
+        },
+        "inputs": {
+            "ciphertext": "0f8fb6fbb4e9df9b",
+            "iv": "692634d6148dddbd",
+            "key": "8334aae7ca959b99f57ad6a90475"
+        },
+        "outputs": {}
+    },
+    "test 0035": {
+        "debug_information": {
+            "decrypted_blocks": "422a8a868e9d02fd",
+            "test_description": "invalid ciphertext for 6-byte plaintext (Byte #1 of padding is incorrect)"
+        },
+        "inputs": {
+            "ciphertext": "1a7c00ef8605f6e0",
+            "iv": "692634d6148dddbd",
+            "key": "8334aae7ca959b99f57ad6a90475"
+        },
+        "outputs": {}
+    },
+    "test 0036": {
+        "debug_information": {
+            "decrypted_blocks": "0ff2ba10fff6f6fe",
+            "test_description": "invalid ciphertext for 7-byte plaintext (Byte #0 of padding is incorrect)"
+        },
+        "inputs": {
+            "ciphertext": "fc4a11f2c90baa10",
+            "iv": "eaf780ddf4718312",
+            "key": "53314e8c50810b1dbce528c7127c"
+        },
+        "outputs": {}
+    },
+    "test 0037": {
+        "debug_information": {
+            "decrypted_blocks": "d099378ac3fb9d2ef708080808080808",
+            "test_description": "invalid ciphertext for 8-byte plaintext (Byte #0 of padding is incorrect)"
+        },
+        "inputs": {
+            "ciphertext": "9d8cccb1f53b244115e5be3b77d85231",
+            "iv": "fc2adffc05f44f79",
+            "key": "297b0ebaf820e5046184a940e7b8"
+        },
+        "outputs": {}
+    },
+    "test 0038": {
+        "debug_information": {
+            "decrypted_blocks": "d099378ac3fb9d2e08f7080808080808",
+            "test_description": "invalid ciphertext for 8-byte plaintext (Byte #1 of padding is incorrect)"
+        },
+        "inputs": {
+            "ciphertext": "9d8cccb1f53b244164c4e459fa6aea2f",
+            "iv": "fc2adffc05f44f79",
+            "key": "297b0ebaf820e5046184a940e7b8"
+        },
+        "outputs": {}
+    },
+    "test 0039": {
+        "debug_information": {
+            "decrypted_blocks": "d099378ac3fb9d2e0808f70808080808",
+            "test_description": "invalid ciphertext for 8-byte plaintext (Byte #2 of padding is incorrect)"
+        },
+        "inputs": {
+            "ciphertext": "9d8cccb1f53b24416fda20f6f8a7a2e0",
+            "iv": "fc2adffc05f44f79",
+            "key": "297b0ebaf820e5046184a940e7b8"
+        },
+        "outputs": {}
+    },
+    "test 0040": {
+        "debug_information": {
+            "decrypted_blocks": "d099378ac3fb9d2e080808f708080808",
+            "test_description": "invalid ciphertext for 8-byte plaintext (Byte #3 of padding is incorrect)"
+        },
+        "inputs": {
+            "ciphertext": "9d8cccb1f53b2441247c9fa94f6d7d85",
+            "iv": "fc2adffc05f44f79",
+            "key": "297b0ebaf820e5046184a940e7b8"
+        },
+        "outputs": {}
+    },
+    "test 0041": {
+        "debug_information": {
+            "decrypted_blocks": "d099378ac3fb9d2e08080808f7080808",
+            "test_description": "invalid ciphertext for 8-byte plaintext (Byte #4 of padding is incorrect)"
+        },
+        "inputs": {
+            "ciphertext": "9d8cccb1f53b2441055ad0c1383cdb27",
+            "iv": "fc2adffc05f44f79",
+            "key": "297b0ebaf820e5046184a940e7b8"
+        },
+        "outputs": {}
+    },
+    "test 0042": {
+        "debug_information": {
+            "decrypted_blocks": "d099378ac3fb9d2e0808080808f70808",
+            "test_description": "invalid ciphertext for 8-byte plaintext (Byte #5 of padding is incorrect)"
+        },
+        "inputs": {
+            "ciphertext": "9d8cccb1f53b244168aca7892a52cd46",
+            "iv": "fc2adffc05f44f79",
+            "key": "297b0ebaf820e5046184a940e7b8"
+        },
+        "outputs": {}
+    },
+    "test 0043": {
+        "debug_information": {
+            "decrypted_blocks": "d099378ac3fb9d2e080808080808f708",
+            "test_description": "invalid ciphertext for 8-byte plaintext (Byte #6 of padding is incorrect)"
+        },
+        "inputs": {
+            "ciphertext": "9d8cccb1f53b24414cf1d2c3abb57aee",
+            "iv": "fc2adffc05f44f79",
+            "key": "297b0ebaf820e5046184a940e7b8"
+        },
+        "outputs": {}
+    },
+    "test 0044": {
+        "debug_information": {
+            "decrypted_blocks": "d099378ac3fb9d2e08080808080808f7",
+            "test_description": "invalid ciphertext for 8-byte plaintext (Byte #7 of padding is incorrect)"
+        },
+        "inputs": {
+            "ciphertext": "9d8cccb1f53b24411e891c63e09f07c3",
+            "iv": "fc2adffc05f44f79",
+            "key": "297b0ebaf820e5046184a940e7b8"
+        },
+        "outputs": {}
+    },
+    "test 0045": {
+        "debug_information": {
+            "decrypted_blocks": "c57ef2d79589c41942f8070707070707",
+            "test_description": "invalid ciphertext for 9-byte plaintext (Byte #0 of padding is incorrect)"
+        },
+        "inputs": {
+            "ciphertext": "72817e250db3f5e263d70950127541aa",
+            "iv": "162b2a4fc869dcd0",
+            "key": "cdf86f853edd9145b569a31c6f3b"
+        },
+        "outputs": {}
+    },
+    "test 0046": {
+        "debug_information": {
+            "decrypted_blocks": "c57ef2d79589c4194207f80707070707",
+            "test_description": "invalid ciphertext for 9-byte plaintext (Byte #1 of padding is incorrect)"
+        },
+        "inputs": {
+            "ciphertext": "72817e250db3f5e21ec504bef62af1a9",
+            "iv": "162b2a4fc869dcd0",
+            "key": "cdf86f853edd9145b569a31c6f3b"
+        },
+        "outputs": {}
+    },
+    "test 0047": {
+        "debug_information": {
+            "decrypted_blocks": "c57ef2d79589c419420707f807070707",
+            "test_description": "invalid ciphertext for 9-byte plaintext (Byte #2 of padding is incorrect)"
+        },
+        "inputs": {
+            "ciphertext": "72817e250db3f5e2dfc79e75c3ba5c9c",
+            "iv": "162b2a4fc869dcd0",
+            "key": "cdf86f853edd9145b569a31c6f3b"
+        },
+        "outputs": {}
+    },
+    "test 0048": {
+        "debug_information": {
+            "decrypted_blocks": "c57ef2d79589c41942070707f8070707",
+            "test_description": "invalid ciphertext for 9-byte plaintext (Byte #3 of padding is incorrect)"
+        },
+        "inputs": {
+            "ciphertext": "72817e250db3f5e2c8b690d60b8ab768",
+            "iv": "162b2a4fc869dcd0",
+            "key": "cdf86f853edd9145b569a31c6f3b"
+        },
+        "outputs": {}
+    },
+    "test 0049": {
+        "debug_information": {
+            "decrypted_blocks": "c57ef2d79589c4194207070707f80707",
+            "test_description": "invalid ciphertext for 9-byte plaintext (Byte #4 of padding is incorrect)"
+        },
+        "inputs": {
+            "ciphertext": "72817e250db3f5e2f92df53cb7ff8ab1",
+            "iv": "162b2a4fc869dcd0",
+            "key": "cdf86f853edd9145b569a31c6f3b"
+        },
+        "outputs": {}
+    },
+    "test 0050": {
+        "debug_information": {
+            "decrypted_blocks": "c57ef2d79589c419420707070707f807",
+            "test_description": "invalid ciphertext for 9-byte plaintext (Byte #5 of padding is incorrect)"
+        },
+        "inputs": {
+            "ciphertext": "72817e250db3f5e22be7afd10b7c3f98",
+            "iv": "162b2a4fc869dcd0",
+            "key": "cdf86f853edd9145b569a31c6f3b"
+        },
+        "outputs": {}
+    },
+    "test 0051": {
+        "debug_information": {
+            "decrypted_blocks": "c57ef2d79589c41942070707070707f8",
+            "test_description": "invalid ciphertext for 9-byte plaintext (Byte #6 of padding is incorrect)"
+        },
+        "inputs": {
+            "ciphertext": "72817e250db3f5e2fc82c133d652168a",
+            "iv": "162b2a4fc869dcd0",
+            "key": "cdf86f853edd9145b569a31c6f3b"
+        },
+        "outputs": {}
+    },
+    "test 0052": {
+        "debug_information": {
+            "decrypted_blocks": "d6e590cefc71c8eb4f23f90606060606",
+            "test_description": "invalid ciphertext for 10-byte plaintext (Byte #0 of padding is incorrect)"
+        },
+        "inputs": {
+            "ciphertext": "e2906f377bdd677b27179d64af318b21",
+            "iv": "edb3f0f8d4e907e7",
+            "key": "fa917bdf5217dfaee2a5f5c5b18e"
+        },
+        "outputs": {}
+    },
+    "test 0053": {
+        "debug_information": {
+            "decrypted_blocks": "d6e590cefc71c8eb4f2306f906060606",
+            "test_description": "invalid ciphertext for 10-byte plaintext (Byte #1 of padding is incorrect)"
+        },
+        "inputs": {
+            "ciphertext": "e2906f377bdd677bf346e7894d7d208e",
+            "iv": "edb3f0f8d4e907e7",
+            "key": "fa917bdf5217dfaee2a5f5c5b18e"
+        },
+        "outputs": {}
+    },
+    "test 0054": {
+        "debug_information": {
+            "decrypted_blocks": "d6e590cefc71c8eb4f230606f9060606",
+            "test_description": "invalid ciphertext for 10-byte plaintext (Byte #2 of padding is incorrect)"
+        },
+        "inputs": {
+            "ciphertext": "e2906f377bdd677b641d6e501615489d",
+            "iv": "edb3f0f8d4e907e7",
+            "key": "fa917bdf5217dfaee2a5f5c5b18e"
+        },
+        "outputs": {}
+    },
+    "test 0055": {
+        "debug_information": {
+            "decrypted_blocks": "d6e590cefc71c8eb4f23060606f90606",
+            "test_description": "invalid ciphertext for 10-byte plaintext (Byte #3 of padding is incorrect)"
+        },
+        "inputs": {
+            "ciphertext": "e2906f377bdd677bc1cd349676a0b588",
+            "iv": "edb3f0f8d4e907e7",
+            "key": "fa917bdf5217dfaee2a5f5c5b18e"
+        },
+        "outputs": {}
+    },
+    "test 0056": {
+        "debug_information": {
+            "decrypted_blocks": "d6e590cefc71c8eb4f2306060606f906",
+            "test_description": "invalid ciphertext for 10-byte plaintext (Byte #4 of padding is incorrect)"
+        },
+        "inputs": {
+            "ciphertext": "e2906f377bdd677bfd49ef93e96761e7",
+            "iv": "edb3f0f8d4e907e7",
+            "key": "fa917bdf5217dfaee2a5f5c5b18e"
+        },
+        "outputs": {}
+    },
+    "test 0057": {
+        "debug_information": {
+            "decrypted_blocks": "d6e590cefc71c8eb4f230606060606f9",
+            "test_description": "invalid ciphertext for 10-byte plaintext (Byte #5 of padding is incorrect)"
+        },
+        "inputs": {
+            "ciphertext": "e2906f377bdd677b57ff16456912ec95",
+            "iv": "edb3f0f8d4e907e7",
+            "key": "fa917bdf5217dfaee2a5f5c5b18e"
+        },
+        "outputs": {}
+    },
+    "test 0058": {
+        "debug_information": {
+            "decrypted_blocks": "d6dcb0c07e63921be92dcafa05050505",
+            "test_description": "invalid ciphertext for 11-byte plaintext (Byte #0 of padding is incorrect)"
+        },
+        "inputs": {
+            "ciphertext": "898defc8415773cd221a7977dd2b23bb",
+            "iv": "ac1b9ff053f787a2",
+            "key": "4a3f09433ed7641ce938bab90e2d"
+        },
+        "outputs": {}
+    },
+    "test 0059": {
+        "debug_information": {
+            "decrypted_blocks": "d6dcb0c07e63921be92dca05fa050505",
+            "test_description": "invalid ciphertext for 11-byte plaintext (Byte #1 of padding is incorrect)"
+        },
+        "inputs": {
+            "ciphertext": "898defc8415773cd455998b9a9cfeac6",
+            "iv": "ac1b9ff053f787a2",
+            "key": "4a3f09433ed7641ce938bab90e2d"
+        },
+        "outputs": {}
+    },
+    "test 0060": {
+        "debug_information": {
+            "decrypted_blocks": "d6dcb0c07e63921be92dca0505fa0505",
+            "test_description": "invalid ciphertext for 11-byte plaintext (Byte #2 of padding is incorrect)"
+        },
+        "inputs": {
+            "ciphertext": "898defc8415773cd540fcde6fc674275",
+            "iv": "ac1b9ff053f787a2",
+            "key": "4a3f09433ed7641ce938bab90e2d"
+        },
+        "outputs": {}
+    },
+    "test 0061": {
+        "debug_information": {
+            "decrypted_blocks": "d6dcb0c07e63921be92dca050505fa05",
+            "test_description": "invalid ciphertext for 11-byte plaintext (Byte #3 of padding is incorrect)"
+        },
+        "inputs": {
+            "ciphertext": "898defc8415773cd30d350b8ad28df61",
+            "iv": "ac1b9ff053f787a2",
+            "key": "4a3f09433ed7641ce938bab90e2d"
+        },
+        "outputs": {}
+    },
+    "test 0062": {
+        "debug_information": {
+            "decrypted_blocks": "d6dcb0c07e63921be92dca05050505fa",
+            "test_description": "invalid ciphertext for 11-byte plaintext (Byte #4 of padding is incorrect)"
+        },
+        "inputs": {
+            "ciphertext": "898defc8415773cd0603df0c98c97a88",
+            "iv": "ac1b9ff053f787a2",
+            "key": "4a3f09433ed7641ce938bab90e2d"
+        },
+        "outputs": {}
+    },
+    "test 0063": {
+        "debug_information": {
+            "decrypted_blocks": "c04e65e6157104f7585e474efb040404",
+            "test_description": "invalid ciphertext for 12-byte plaintext (Byte #0 of padding is incorrect)"
+        },
+        "inputs": {
+            "ciphertext": "249310f389553e9893b07bc347486a41",
+            "iv": "e408186f4fd592e9",
+            "key": "d05e84e0c31bc13524dda114c044"
+        },
+        "outputs": {}
+    },
+    "test 0064": {
+        "debug_information": {
+            "decrypted_blocks": "c04e65e6157104f7585e474e04fb0404",
+            "test_description": "invalid ciphertext for 12-byte plaintext (Byte #1 of padding is incorrect)"
+        },
+        "inputs": {
+            "ciphertext": "249310f389553e98d22778c1086b02f0",
+            "iv": "e408186f4fd592e9",
+            "key": "d05e84e0c31bc13524dda114c044"
+        },
+        "outputs": {}
+    },
+    "test 0065": {
+        "debug_information": {
+            "decrypted_blocks": "c04e65e6157104f7585e474e0404fb04",
+            "test_description": "invalid ciphertext for 12-byte plaintext (Byte #2 of padding is incorrect)"
+        },
+        "inputs": {
+            "ciphertext": "249310f389553e98c7e5a3c003074d85",
+            "iv": "e408186f4fd592e9",
+            "key": "d05e84e0c31bc13524dda114c044"
+        },
+        "outputs": {}
+    },
+    "test 0066": {
+        "debug_information": {
+            "decrypted_blocks": "c04e65e6157104f7585e474e040404fb",
+            "test_description": "invalid ciphertext for 12-byte plaintext (Byte #3 of padding is incorrect)"
+        },
+        "inputs": {
+            "ciphertext": "249310f389553e98a634c594e5aa8781",
+            "iv": "e408186f4fd592e9",
+            "key": "d05e84e0c31bc13524dda114c044"
+        },
+        "outputs": {}
+    },
+    "test 0067": {
+        "debug_information": {
+            "decrypted_blocks": "c7827be241cfd9df792e21852efc0303",
+            "test_description": "invalid ciphertext for 13-byte plaintext (Byte #0 of padding is incorrect)"
+        },
+        "inputs": {
+            "ciphertext": "c292d3db27f9916da710736d3eb10fdd",
+            "iv": "9431d16dd6185d26",
+            "key": "3396264f32bf02810e71ef9a8f8f"
+        },
+        "outputs": {}
+    },
+    "test 0068": {
+        "debug_information": {
+            "decrypted_blocks": "c7827be241cfd9df792e21852e03fc03",
+            "test_description": "invalid ciphertext for 13-byte plaintext (Byte #1 of padding is incorrect)"
+        },
+        "inputs": {
+            "ciphertext": "c292d3db27f9916d898a5895480509a8",
+            "iv": "9431d16dd6185d26",
+            "key": "3396264f32bf02810e71ef9a8f8f"
+        },
+        "outputs": {}
+    },
+    "test 0069": {
+        "debug_information": {
+            "decrypted_blocks": "c7827be241cfd9df792e21852e0303fc",
+            "test_description": "invalid ciphertext for 13-byte plaintext (Byte #2 of padding is incorrect)"
+        },
+        "inputs": {
+            "ciphertext": "c292d3db27f9916deee752c74c3ff488",
+            "iv": "9431d16dd6185d26",
+            "key": "3396264f32bf02810e71ef9a8f8f"
+        },
+        "outputs": {}
+    },
+    "test 0070": {
+        "debug_information": {
+            "decrypted_blocks": "9a27cb81551a41eef3f7b0bd42e0fd02",
+            "test_description": "invalid ciphertext for 14-byte plaintext (Byte #0 of padding is incorrect)"
+        },
+        "inputs": {
+            "ciphertext": "9c6f15c93067da83a3210972d5b5de91",
+            "iv": "a962aa042fabfe1f",
+            "key": "5007bc16d14b5c070d536a20a0d4"
+        },
+        "outputs": {}
+    },
+    "test 0071": {
+        "debug_information": {
+            "decrypted_blocks": "9a27cb81551a41eef3f7b0bd42e002fd",
+            "test_description": "invalid ciphertext for 14-byte plaintext (Byte #1 of padding is incorrect)"
+        },
+        "inputs": {
+            "ciphertext": "9c6f15c93067da83fe222710bf563ce0",
+            "iv": "a962aa042fabfe1f",
+            "key": "5007bc16d14b5c070d536a20a0d4"
+        },
+        "outputs": {}
+    },
+    "test 0072": {
+        "debug_information": {
+            "decrypted_blocks": "c8b4f73fa21125516867f98a2afa3bfe",
+            "test_description": "invalid ciphertext for 15-byte plaintext (Byte #0 of padding is incorrect)"
+        },
+        "inputs": {
+            "ciphertext": "e57634e66b6b11c18c4b2205d11a10f8",
+            "iv": "490dc4b34b009a65",
+            "key": "426fb65f95dd020c8204b912f6dc"
+        },
+        "outputs": {}
+    },
+    "test 0073": {
+        "debug_information": {
+            "decrypted_blocks": "0909090909090909",
+            "test_description": "Each byte of the decrypted block is larger than the block size. This is to test a possible overflow when the end of the decrypted blocks buffer is reached."
+        },
+        "inputs": {
+            "ciphertext": "26d289984f88d0f0",
+            "iv": "956eff31db0a4845",
+            "key": "a4dae17d597035f5549f8e256a78"
+        },
+        "outputs": {}
+    },
+    "test 0074": {
+        "debug_information": {
+            "decrypted_blocks": "bac733e485d191090909090909090909",
+            "test_description": "The padding length is equal to one block size plus one, as well as the padding length included in each byte of the padding."
+        },
+        "inputs": {
+            "ciphertext": "5f18e8bd0e50359fb2df17b088cdc31c",
+            "iv": "28dbd061fb8c4c91",
+            "key": "b2bf2aa879cee65d1addd9a74d43"
+        },
+        "outputs": {}
+    }
+}
